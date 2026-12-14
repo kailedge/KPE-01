@@ -43,8 +43,22 @@ PROTOCOL = [
     ("uart_tx", "programs/uart_tx.kpe", 200000, "verification/protocol/uart_tx_check.py", "csv", ["0xA5"]),
     ("uart_rx", "programs/uart_rx.kpe", 200000, "verification/protocol/uart_rx_check.py", "capture", ["0xA5"]),
     ("spi_master", "programs/spi_master.kpe", 200000, "verification/protocol/spi_master_check.py", "capture", ["0xA5", "0x3C"]),
+    ("spi_mode1", "programs/spi_master_mode1.kpe", 200000, "verification/protocol/spi_mode_check.py", "capture", ["1", "0xA5", "0x3C"]),
+    ("spi_mode2", "programs/spi_master_mode2.kpe", 200000, "verification/protocol/spi_mode_check.py", "capture", ["2", "0xA5", "0x3C"]),
+    ("spi_mode3", "programs/spi_master_mode3.kpe", 200000, "verification/protocol/spi_mode_check.py", "capture", ["3", "0xA5", "0x3C"]),
     ("i2c_master", "programs/i2c_master.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5"]),
     ("ps2_device", "programs/ps2_device.kpe", 200000, "verification/protocol/ps2_check.py", "csv", ["0x1C"]),
+]
+
+# Each SPI program judged against every mode it was not written for. A checker
+# that cannot fail is a defect, and the only way to show this one can tell the
+# four modes apart is to require it to reject the wrong pairing. All twelve are
+# run on every build, not one of them as an example.
+SPI_MODES = [
+    ("spi_master", "programs/spi_master.kpe", 0),
+    ("spi_mode1", "programs/spi_master_mode1.kpe", 1),
+    ("spi_mode2", "programs/spi_master_mode2.kpe", 2),
+    ("spi_mode3", "programs/spi_master_mode3.kpe", 3),
 ]
 
 # Sources the assembler must reject, with the reason each is illegal. The ISA
@@ -516,6 +530,34 @@ def main():
         else:
             print("PROTOCOL %s: %s" % (name, [l.strip() for l in r.stdout.splitlines() if l.strip()][-1]))
 
+    # ---- SPI mode discrimination ----
+    # The positive runs above show each program does the right thing in its own
+    # mode. This shows the checker is not accepting any of them for the wrong
+    # reason: every program must be rejected under every other mode.
+    mode_failures = []
+    mode_ran = 0
+    for name, kpe, own_mode in SPI_MODES:
+        hexf = os.path.join(BUILD, "proto_%s.hex" % name)
+        if not os.path.exists(hexf):
+            continue
+        for m in (0, 1, 2, 3):
+            if m == own_mode:
+                continue
+            r = subprocess.run([sys.executable,
+                                os.path.join(ROOT, "verification/protocol/spi_mode_check.py"),
+                                CAPTURE, hexf, os.path.join(BUILD, "wrong_mode.csv"),
+                                "200000", str(m), "0xA5", "0x3C"],
+                               capture_output=True, text=True)
+            mode_ran += 1
+            if r.returncode == 0:
+                mode_failures.append(("%s as mode %d" % (name, m),
+                                      "the checker accepted a program written for mode %d"
+                                      % own_mode))
+    print("SPI MODE DISCRIMINATION: %d wrong pairings, %d failures"
+          % (mode_ran, len(mode_failures)))
+    for name, msg in mode_failures:
+        print("  FAIL %s: %s" % (name, msg))
+
     # ---- commit-length sweep, both simulators ----
     # A commit ACK that only reaches the host for short programs was a real
     # defect here, so every length from 1 to 32 words is committed through the
@@ -576,6 +618,8 @@ def main():
 
     summary = dict(
         protocol_runs=proto_ran, protocol_failures=len(proto_failures),
+        spi_mode_pairings=mode_ran, spi_mode_failures=len(mode_failures),
+        spi_mode_failure_detail=mode_failures,
         len_sweep_runs=sweep_runs, len_sweep_failures=len(sweep_failures),
         directed_cases=len(cases), directed_assertions=d_checks,
         directed_failures=len(directed_failures),
@@ -594,7 +638,7 @@ def main():
         json.dump(summary, f, indent=2)
 
     ok = not (directed_failures or model_failures or random_failures or v_failures
-              or sweep_failures or proto_failures or asm_failures)
+              or sweep_failures or proto_failures or asm_failures or mode_failures)
     print()
     print("RESULT: %s" % ("ALL PASS" if ok else "FAILURES PRESENT"))
     return 0 if ok else 1
