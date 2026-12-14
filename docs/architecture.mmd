@@ -1,0 +1,36 @@
+%%{init: {"flowchart": {"nodeSpacing": 14, "rankSpacing": 18, "padding": 5, "wrappingWidth": 130}, "themeVariables": {"fontSize": "16px"}}}%%
+%% KPE-01 Rev 0.4 architecture. Generated from the module list in src/ and the
+%% RTL that exists, not from the Rev 0.2 diagram. The outer box is the chip
+%% boundary and the pin groups are named on it.
+%% Render with:
+%%   npx mmdc -i docs/architecture.mmd -o docs/architecture.png -b white -s 3
+flowchart LR
+
+  subgraph BOUNDARY["tt_um_kpe01 &mdash; 43 pins"]
+    direction TB
+
+    LOADER["<b>kpe01_loader</b><br/>config mode<br/>uio0-3<br/>frame engine<br/>MAGIC LOAD<br/>READBACK<br/>COMMIT<br/>CRC-16, ACK"]
+
+    subgraph CORE["kpe01_core"]
+      INP["<b>sync</b><br/>2-stage<br/>16 channels"]
+      EDGE["<b>edge detect</b><br/>S_EDGE only<br/>not in the<br/>instruction<br/>path"]
+      SEQ["<b>sequencer</b><br/>FETCH EXEC<br/>WAIT EDGE<br/>HALT<br/>15 opcodes"]
+      MEM["<b>progmem_ff</b><br/>128 &times; 32<br/>flip-flops"]
+      ALU["<b>alu</b> + regs<br/>8 &times; 8-bit<br/>8 ops, Z"]
+      PM["<b>pin mode</b><br/>in, push-pull<br/>open drain"]
+    end
+  end
+
+  SRAM["<b>progmem_sram</b><br/>PRESENT<br/>NOT<br/>INSTANTIATED"]
+
+  INP --> SEQ
+  EDGE --> SEQ
+  SEQ --> MEM
+  SEQ --> ALU
+  SEQ --> PM
+  LOADER -->|"loads"| MEM
+  LOADER -->|"releases"| PM
+  MEM -.-> SRAM
+
+  classDef absent stroke-dasharray: 5 5,stroke:#999,color:#666
+  class SRAM absent
