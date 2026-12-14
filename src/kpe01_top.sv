@@ -94,10 +94,13 @@ module kpe01_top (
 
   // ---- core -----------------------------------------------------------
   logic [7:0]  core_pins_out, core_bout, core_boe;
+  // The open-drain state of each pad is real design information, not a debug
+  // signal: the pins are masked with it below, so it has to exist in the
+  // submission build too.
+  logic [7:0]  core_od;
   logic        core_halted, core_error;
 `ifdef KPE_DEBUG_PORTS
   logic [PCW-1:0] core_pc;
-  logic [7:0]  core_od;
   logic        core_zf;
   logic [2:0]  core_state;
   logic [63:0] core_regs;
@@ -156,9 +159,10 @@ module kpe01_top (
     .pins_in(ui_in), .pins_out(core_pins_out),
     .bidir_in(uio_in), .bidir_out(core_bout),
     .bidir_oe(core_boe),
+    .bidir_open_drain(core_od),
 `ifdef KPE_DEBUG_PORTS
     .debug_pc(core_pc), .debug_state(core_state),
-    .bidir_open_drain(core_od), .z_flag(core_zf),
+    .z_flag(core_zf),
     .debug_regs(core_regs), .debug_watchdog(core_wd),
 `endif
     .halted(core_halted), .error(core_error)
@@ -172,7 +176,13 @@ module kpe01_top (
       uio_oe  = ena ? 8'b0000_1000 : 8'h00;
       uo_out  = 8'h00;
     end else begin
-      uio_out = core_bout;
+      // An open-drain pad is masked to zero here as well as in the core. The
+      // core already writes zero whenever a pad is driven in open-drain mode,
+      // but a pad can be switched to open drain while it is still holding a one
+      // from push-pull mode, and then the core's data bit would drive the line
+      // high. Masking at the pins makes "open drain never drives high" true
+      // structurally rather than by argument about instruction order.
+      uio_out = core_bout & ~core_od;
       uio_oe  = ena ? core_boe : 8'h00;
       uo_out  = core_pins_out;
     end

@@ -43,11 +43,11 @@ module kpe01_core #(
   input  logic [7:0] bidir_in,
   output logic [7:0] bidir_out,
   output logic [7:0] bidir_oe,
-`ifdef KPE_DEBUG_PORTS
-  // Observation only: which pads are in open-drain mode. The model tracks this
-  // too, so the differential suite compares it.
+  // Which pads are in open-drain mode. This is design information, not a debug
+  // signal: the top masks the pad outputs with it so that an open-drain pad can
+  // never drive a line high, even if it was left holding a one when the mode
+  // changed. The model tracks it too, so the differential suite compares it.
   output logic [7:0] bidir_open_drain,
-`endif
 
   // Observation outputs.
 `ifdef KPE_DEBUG_PORTS
@@ -111,13 +111,15 @@ module kpe01_core #(
   logic        br_take;
   assign br_take = (opcode == kpe01_pkg::OP_BRANCH_Z) ? z_flag : ~z_flag;
 
-`ifdef KPE_DEBUG_PORTS
   // Open-drain state is exactly bidir_mode == PM_OPEN_DRAIN, so it is derived
-  // rather than kept as a second copy that could drift.
+  // rather than kept as a second copy that could drift. It is driven in every
+  // build because the top masks the pad outputs with it.
   genvar gi;
   generate for (gi = 0; gi < 8; gi = gi + 1) begin : g_od
     assign bidir_open_drain[gi] = (bidir_mode[gi] == kpe01_pkg::PM_OPEN_DRAIN);
   end endgenerate
+
+`ifdef KPE_DEBUG_PORTS
   assign debug_pc      = pc;
   // debug_state reports architectural state. S_FETCH2 is a pipeline wait for the
   // SRAM macro's synchronous read, not something a program can observe, so it is

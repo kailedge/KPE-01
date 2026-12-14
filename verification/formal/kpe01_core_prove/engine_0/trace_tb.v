@@ -8,10 +8,8 @@ module testbench(input clock, output reg genclock);
 `endif
   reg genclock = 1;
   reg [31:0] cycle = 0;
-  reg [0:0] PI_rst_n;
   wire [0:0] PI_clk = clock;
   kpe01_formal UUT (
-    .rst_n(PI_rst_n),
     .clk(PI_clk)
   );
 `ifndef VERILATOR
@@ -31,58 +29,75 @@ module testbench(input clock, output reg genclock);
 `ifndef VERILATOR
     #1;
 `endif
-    // UUT.$auto$async2sync.\cc:107:execute$6199  = 1'b0;
-    // UUT.$auto$async2sync.\cc:116:execute$6203  = 1'b1;
-    // UUT.$auto$async2sync.\cc:116:execute$6209  = 1'b1;
-    UUT._witness_.anyinit_flatten_dut__procdff_5797 = 8'b10000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5802 = 8'b10000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5807 = 1'b0;
-    UUT._witness_.anyinit_flatten_dut__procdff_5822 = 3'b000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5827 = 7'b0000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5832 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5837 = 16'b0000000000000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5842 = 16'b0000000000000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5847 = 5'b00000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5852 = 1'b0;
-    UUT._witness_.anyinit_flatten_dut__procdff_5857 = 16'b0000000000000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5862 = 16'b0000000000000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5872 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5877 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5882 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5887 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5892 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5897 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5902 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5907 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_5912 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5917 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5922 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5927 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5932 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5937 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5942 = 2'b00;
-    UUT._witness_.anyinit_flatten_dut__procdff_5947 = 2'b10;
-    UUT._witness_.anyinit_flatten_dut__procdff_6087 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_6092 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_6097 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_6102 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_6107 = 8'b00000000;
-    UUT._witness_.anyinit_flatten_dut__procdff_6112 = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:107:execute$6222  = 1'b0;
+    // UUT.$auto$async2sync.\cc:116:execute$6226  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$6232  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$6238  = 1'b1;
+    // UUT.$auto$async2sync.\cc:116:execute$6244  = 1'b1;
+    // UUT.$auto$async2sync.\cc:253:execute$6158  = 1'b0;
+    // UUT.$auto$async2sync.\cc:253:execute$6160  = 3'b000;
+    // UUT.$auto$async2sync.\cc:253:execute$6162  = 7'b0000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6164  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6166  = 16'b0000000000000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6168  = 16'b0000000000000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6170  = 5'b00000;
+    // UUT.$auto$async2sync.\cc:253:execute$6172  = 1'b0;
+    // UUT.$auto$async2sync.\cc:253:execute$6174  = 16'b0000000000000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6176  = 16'b0000000000000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6178  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6180  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6182  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6184  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6186  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6188  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6190  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6192  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6194  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6196  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6198  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6200  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6202  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6204  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6206  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6208  = 2'b00;
+    // UUT.$auto$async2sync.\cc:253:execute$6210  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6212  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6214  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6216  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6218  = 8'b00000000;
+    // UUT.$auto$async2sync.\cc:253:execute$6220  = 8'b00000000;
+    UUT.f_past_valid = 1'b0;
     UUT.past_halt = 1'b0;
     UUT.past_rst = 1'b0;
+    UUT.past_runoff = 1'b0;
     UUT.past_start = 1'b0;
+    UUT.rst_cnt = 2'b00;
     UUT.dut.g_ff_store.u_progmem.mem[7'b0000000] = 32'b00000000000000000000000000000000;
 
     // state 0
-    PI_rst_n = 1'b1;
   end
   always @(posedge clock) begin
     // state 1
     if (cycle == 0) begin
-      PI_rst_n <= 1'b0;
     end
 
-    genclock <= cycle < 1;
+    // state 2
+    if (cycle == 1) begin
+    end
+
+    // state 3
+    if (cycle == 2) begin
+    end
+
+    // state 4
+    if (cycle == 3) begin
+    end
+
+    // state 5
+    if (cycle == 4) begin
+    end
+
+    genclock <= cycle < 5;
     cycle <= cycle + 1;
   end
 endmodule

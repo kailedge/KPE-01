@@ -32,38 +32,36 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 
         +----------Local Count, excluding submodules.
         | 
-      704 wires
-     3660 wire bits
-      176 public wires
-     1326 public wire bits
-        2 ports
-        2 port bits
-      742 cells
-        3   $add
-        6   $and
-       37   $anyinit
-      103   $anyseq
-        2   $assert
+      681 wires
+     3336 wire bits
+      143 public wires
+     1053 public wire bits
+        1 ports
+        1 port bits
+      715 cells
+        4   $add
+        3   $and
+      104   $anyseq
+        4   $assert
         1   $assume
-       59   $eq
-        3   $ff
-        2   $ge
+       53   $eq
+       43   $ff
+        3   $ge
         1   $gt
         2   $le
-       13   $logic_and
-       18   $logic_not
-        6   $logic_or
-        7   $lt
+       18   $logic_and
+       17   $logic_not
+        8   $logic_or
+        8   $lt
         1   $mem_v2
-      411   $mux
-        1   $neg
-        6   $not
-        6   $or
-       29   $pmux
+      389   $mux
+        2   $ne
+        4   $not
+        1   $or
+       28   $pmux
         2   $reduce_bool
         5   $reduce_or
         3   $scopeinfo
-        4   $shift
         4   $shiftx
         1   $shl
         1   $shr
@@ -77,6 +75,6 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 6.2. Executing DEMUXMAP pass.
 Creating SMT-LIBv2 representation of module kpe01_formal.
 
-End of script. Logfile hash: 9e9111c69d, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 20.15 MB peak
+End of script. Logfile hash: 5c67eb13a4, time: 0.01s, user: 0.02s, system: 0.00s, MEM: 20.05 MB peak
 Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
-Time spent: 70% 2x write_smt2 (0 sec), 23% 2x read_rtlil (0 sec), ...
+Time spent: 69% 2x write_smt2 (0 sec), 24% 2x read_rtlil (0 sec), ...

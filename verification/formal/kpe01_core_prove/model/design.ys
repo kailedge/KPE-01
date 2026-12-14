@@ -1,5 +1,5 @@
 # running in verification/formal/kpe01_core_prove/src/
-read_verilog -sv -formal -DKPE_DEBUG_PORTS -DSKIP_PC_RANGE kpe01_pkg.sv kpe01_alu.sv kpe01_progmem_ff.sv kpe01_core.sv kpe01_core_formal.sv
+read_verilog -sv -formal -DKPE_DEBUG_PORTS kpe01_pkg.sv kpe01_alu.sv kpe01_progmem_ff.sv kpe01_core.sv kpe01_core_formal.sv
 prep -top kpe01_formal -flatten
 hierarchy -smtcheck
 rename -witness

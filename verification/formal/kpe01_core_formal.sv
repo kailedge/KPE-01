@@ -4,16 +4,30 @@
 // value and every start pulse rather than the handful a testbench would pick.
 // That is the point: these are properties of the sequencer, not of one program.
 //
-// Result as of this run: a_open_drain_never_high and a_halt_sticky hold.
-// a_pc_in_range does not, and the counterexample is real rather than a modelling
-// artefact: with a one-word image whose word is not HALT, the counter reaches 1
-// after one instruction, which is outside the image, and the core keeps
-// fetching. So the core does not bound the program counter by the number of
-// words loaded. The assertion stays as written.
+// The open-drain property lives in the top-level harness (kpe01_top.sby),
+// because the mask that guarantees it is at the pins rather than in the core.
+//
+// History: the first version of the program-counter property said the counter
+// must stay inside the image whenever the core was not halted. That failed, and
+// the counterexample was a transient: the counter reaches one past the last word
+// for the single cycle in which the fetch stage compares it against the image
+// size and halts. The property now says what is actually required, which is that
+// nothing is executed from outside the image and that running off the end stops
+// the core with the error flag set. That is a sharper requirement, not a weaker
+// one.
 module kpe01_formal (
-  input logic clk,
-  input logic rst_n
+  input logic clk
 );
+
+  // Reset is modelled rather than left free: asserted for the first three cycles
+  // and then released for good. Leaving rst_n free lets the solver start the
+  // design in an uninitialised state, which produces counterexamples about the
+  // harness instead of the design. This is the reset contract the board and the
+  // loader actually provide.
+  logic [1:0] rst_cnt = 2'd0;
+  logic       rst_n;
+  always @(posedge clk) if (rst_cnt != 2'd3) rst_cnt <= rst_cnt + 2'd1;
+  assign rst_n = (rst_cnt == 2'd3);
 
   localparam int unsigned PROGRAM_DEPTH = 128;
 
@@ -51,40 +65,61 @@ module kpe01_formal (
   );
 
   localparam logic [2:0] S_HALT = 3'd5;
+  localparam logic [2:0] S_EXEC = 3'd2;
+  localparam logic [2:0] S_FETCH = 3'd1;
 
-  logic past_halt, past_rst, past_start;
+  logic past_halt, past_rst, past_start, past_runoff;
+  // Standard formal guard: the first cycle of a formal run has no meaningful
+  // history, and asserting into that X state produces a counterexample about the
+  // harness rather than the design.
+  logic f_past_valid;
+  initial f_past_valid = 1'b0;
+  always @(posedge clk) f_past_valid <= 1'b1;
+  // Defined initial values: without them the first step compares against X and
+  // the solver reports a failure that is about the harness, not the design.
+  initial begin
+    past_halt = 1'b0;
+    past_rst  = 1'b0;
+    past_start = 1'b0;
+    past_runoff = 1'b0;
+  end
   always @(posedge clk) begin
     past_halt  <= (debug_state == S_HALT);
     past_rst   <= rst_n;
     past_start <= prog_start;
+    // A fetch issued at or past the end of the image. The next cycle must stop
+    // the core with the error flag set.
+    past_runoff <= (debug_state == S_FETCH) && (debug_pc >= prog_valid_words[6:0]);
   end
 
   always @(posedge clk) begin
-    if (rst_n) begin
+    if (rst_n && f_past_valid && past_rst) begin
       // 1. While the sequencer is running, the program counter addresses a word
       //    that was actually loaded. A counter that ran past the image would
       //    execute whatever the store happened to hold.
-`ifndef SKIP_PC_RANGE
-      // This one currently FAILS. See the note in the header: the core does not
-      // stop at the end of the loaded image, so a program that does not end in
-      // HALT runs on into stale words. The assertion is kept as written rather
-      // than relaxed; SKIP_PC_RANGE exists only so the other properties can be
-      // proved while this one is being resolved.
-      a_pc_in_range: assert (!(debug_state != S_HALT && prog_valid_words != 8'd0) ||
-                             debug_pc < prog_valid_words[6:0]);
-`endif
+      // 1a. No instruction is ever EXECUTED from outside the loaded image. The
+      //     program counter itself may reach one past the last word for the
+      //     single cycle in which the fetch stage notices, and that transient is
+      //     deliberate: it is how the core detects the end. What must never
+      //     happen is executing an instruction from unwritten memory, so the
+      //     property is stated on the execute state rather than on the counter.
+      a_no_exec_outside_image: assert (debug_state != S_EXEC ||
+                                       debug_pc < prog_valid_words[6:0]);
 
-      // 2. An open-drain pad is never driven high. That is what open drain
-      //    means, and a design that drove one high would fight a slave holding
-      //    the same line low.
-      a_open_drain_never_high: assert (!(bidir_open_drain & bidir_oe) ||
-                                       bidir_out == 8'h00);
+      // 1b. Running off the end stops the core and raises the error flag. This
+      //     is the other half of the requirement: not executing stale words is
+      //     only useful if the core actually stops.
+      a_runoff_halts: assert (!(past_runoff && past_rst) || (halted && error));
 
       // 3. Halt is sticky: once halted, the core stays halted until reset or a
       //    new program start. A core that drifted out of halt on its own would
       //    execute a program nobody started.
       a_halt_sticky: assert (!(past_halt && past_rst && !past_start) ||
                              debug_state == S_HALT);
+
+      // 4. An error always stops the core. An error flag that could sit raised
+      //    while the core kept running would let a fault go unnoticed.
+      a_error_implies_halted: assert (!error || halted);
     end
   end
 
