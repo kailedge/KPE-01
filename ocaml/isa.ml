@@ -96,7 +96,13 @@ let encode ~labels ~program_len = function
   | Alu_ri (op, rd, rs1, imm) ->
       check "destination register" 0 7 rd;
       check "source register 1" 0 7 rs1;
-      check "8-bit immediate" 0 255 imm;
+      (match op with
+       | Shl | Shr ->
+           (* The shift amount is src[2:0], so a count above seven would be
+              silently truncated by the hardware. Reject it instead of encoding
+              something the program did not ask for. *)
+           check "shift amount" 0 7 imm
+       | _ -> check "8-bit immediate" 0 255 imm);
       Int32.logor (base 13)
         (Int32.logor (field 21 rs1)
            (Int32.logor (field 16 rd)

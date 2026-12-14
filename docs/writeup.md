@@ -134,6 +134,59 @@ Protocol programs (real RTL, pins captured cycle by cycle and decoded)
   i2c_master  100 kHz: START, 9 clocks at 600 clocks each, 0xA5, ACK read, STOP
 ```
 
+A fourth protocol was written **after the RTL was frozen**, to test the claim that
+matters most for this competition: that the chip is reprogrammable rather than a
+fixed peripheral. It is a PS/2 device that generates the clock itself and sends
+an eleven-bit frame, and it needed no new instruction, no new port and no change
+to the core or the loader. Every instruction it uses was already in ISA v3 before
+the freeze. The test decodes the captured waveform: eleven falling edges, every
+bit period exactly 4800 clocks (12.5 kHz at 60 MHz), start bit 0, the byte 0x1C
+least significant bit first, odd parity and a stop bit of 1.
+
+That exercise also exposed two things worth recording, because they are the kind
+of thing a user of this chip will hit:
+- a register is eight bits wide, so an eleven-bit frame does not fit in one, and
+  the first attempt silently lost the stop bit;
+- a shift amount is three bits wide, so the largest shift is seven. The
+  assembler accepted a shift by ten and the hardware shifted by two. That was a
+  defect in the assembler rather than the ISA, and it is fixed: an out-of-range
+  shift is now rejected with the field and the legal range named, and the
+  rejection is covered by a test rather than assumed.
+
+### Formal verification
+
+SymbiYosys is in the toolchain and the properties are now partly proved. The
+inputs are left free, so the solver explores every program and every pin value
+rather than the handful a testbench would pick. Reset is modelled as asserted and
+then released, because leaving it free starts the design in an uninitialised
+state and produces counterexamples about the harness.
+
+| Property | Status |
+|---|---|
+| No instruction is executed from outside the loaded image | **proved** |
+| Running off the end halts the core with the error flag set | **proved** |
+| Halt is sticky until reset or a new start | **proved** |
+| An error always implies halted | **proved** |
+| An open-drain pad is never driven high | **unproved**, solver returned UNKNOWN |
+| Configuration mode is not released while a reply is outstanding | **unproved**, solver returned UNKNOWN |
+| Watchdog expiry implies halted and error | **not written** |
+
+The two unproved properties are not failures and are not passes: the solver ran
+out of budget without deciding, and with `abc pdr` it did not finish inside the
+time available. They are recorded as unproven rather than argued.
+
+Formal earned its place once and cost a lot to get there. It found a real defect:
+a pad switched to open drain while holding a one from push-pull mode would drive
+the line high, which is reachable from the ISA with `DRIVE` then `PIN_MODE`. That
+is fixed at the pins, where the open-drain state now masks the output. Against
+that, four of the seven harness failures along the way were bugs in the harness
+rather than the design: a port missing from an instantiation that became a
+floating wire, an uninitialised history register, a monitor comparing against the
+free input instead of the value the core latches, and a seven-bit truncation of
+the image size that turned 128 into 0. Every Verilog file in the tree now begins
+with `default_nettype none`, so the first of those is a compile error rather than
+a silent wire.
+
 The commit-length sweep exists because of a real defect. Releasing
 configuration mode used to be inferred from a flag plus `tx_done`, so whether
 the ACK reached the host depended on how long the commit walk took: programs of

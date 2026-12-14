@@ -46,6 +46,18 @@ PROTOCOL = [
     ("i2c_master", "programs/i2c_master.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5"]),
     ("ps2_device", "programs/ps2_device.kpe", 200000, "verification/protocol/ps2_check.py", "csv", ["0x1C"]),
 ]
+
+# Sources the assembler must reject, with the reason each is illegal. The ISA
+# document says the assembler rejects an out-of-range field, so that claim is
+# tested rather than assumed.
+ASSEMBLER_REJECT = [
+    ("        SET R3, 1\n        SHL R3, R3, 10\n        HALT\n", "shift amount above 7"),
+    ("        SET R3, 1\n        SHR R3, R3, 8\n        HALT\n", "shift amount above 7 (SHR)"),
+    ("        SET R0, 300\n        HALT\n", "8-bit immediate out of range"),
+    ("        DRIVE 20, 1\n        HALT\n", "pin index out of range"),
+    ("        BRANCH nowhere\n        HALT\n", "undefined label"),
+]
+
 LEN_SWEEP_V = os.path.join(BUILD, "vobj_sweep", "kpe01_len_sweep_verilator")
 
 FIELDS = ["pc", "regs", "z", "out", "bout", "oe", "od", "halted", "error", "state", "wd"]
@@ -452,6 +464,23 @@ def main():
             if d:
                 v_failures.append((d0, d))
 
+    # ---- assembler rejections ----
+    # The ISA document says the assembler rejects an out-of-range field. That is
+    # a claim about the tool, so it is tested rather than assumed: a shift amount
+    # above seven was accepted and silently truncated by the hardware until this
+    # test existed.
+    asm_failures = []
+    for src, why in ASSEMBLER_REJECT:
+        path = os.path.join(BUILD, "reject.kpe")
+        with open(path, "w") as f:
+            f.write(src)
+        r = subprocess.run([KPEASM, path, os.path.join(BUILD, "reject.hex")],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            asm_failures.append((why, "the assembler accepted it"))
+    if os.path.exists(os.path.join(BUILD, "reject.kpe")):
+        os.remove(os.path.join(BUILD, "reject.kpe"))
+
     # ---- protocol programs: assemble, run, decode the waveform ----
     # A program that assembles is not a program that works. Each of these is
     # loaded through the real frame, run on the real RTL, captured cycle by
@@ -533,6 +562,9 @@ def main():
     else:
         print("VERILATOR: not run (binary absent or --no-verilator)")
 
+    print("ASSEMBLER REJECTIONS: %d cases, %d failures" % (len(ASSEMBLER_REJECT), len(asm_failures)))
+    for why, msg in asm_failures:
+        print("  FAIL %s: %s" % (why, msg))
     print("PROTOCOL PROGRAMS: %d run, %d failures" % (proto_ran, len(proto_failures)))
     for name, msg in proto_failures:
         print("  FAIL %s: %s" % (name, msg))
@@ -561,7 +593,7 @@ def main():
         json.dump(summary, f, indent=2)
 
     ok = not (directed_failures or model_failures or random_failures or v_failures
-              or sweep_failures or proto_failures)
+              or sweep_failures or proto_failures or asm_failures)
     print()
     print("RESULT: %s" % ("ALL PASS" if ok else "FAILURES PRESENT"))
     return 0 if ok else 1
