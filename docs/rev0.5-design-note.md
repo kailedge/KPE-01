@@ -227,6 +227,29 @@ successfully, not on area. If Rev 0.4 ends up needing a density reduction or a
 different top metal layer to close, that change helps Rev 0.5 too, and both
 should be measured in the same run rather than separately.
 
+## The rule this work runs under
+
+Settled by the author on 15 December 2026 and recorded here so it is applied
+rather than remembered:
+
+1. **Rev 0.4 is the frozen submission baseline.** Only flow-level configuration
+   changes are allowed on it: sizing, routing, density. No RTL, no instruction,
+   no port. A change of any other kind waits for the branch.
+2. **Rev 0.5 lives on a branch.** It merges only if the full suite stays green
+   and a precheck passes on the merged design, with the baseline already banked,
+   so a bad merge costs the branch and not the submission.
+3. **Every experiment states its measurable claim before it starts**, in this
+   file, so the result can be judged against something written down rather than
+   interpreted afterwards.
+
+The claims for the three planned subsystems, stated in advance:
+
+| Subsystem | Measurable claim |
+|---|---|
+| Event capture | Edge-to-capture latency, in clocks, from a synchronised pin transition to a FIFO entry being readable; and timestamp resolution in nanoseconds. |
+| Timer | A program can measure an interval of a running signal without spending instructions on it: the interval is read from the timer while the sequencer does other work, and the count matches the measured waveform. |
+| Second execution context | A protocol running in one context loses nothing while another runs: the same frame is decoded correctly with a second program active as with the part idle. |
+
 ## What has to be true before either is built
 
 1. Rev 0.4 is green: full suite, precheck, GDS, gate-level test.
