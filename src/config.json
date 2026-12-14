@@ -10,6 +10,14 @@
   "//": "drop check (PSM-0043, then PSM-0069). See docs/precheck-plan.md.",
   "FP_SIZING": "absolute",
 
+  "//": "GRT_ADJUSTMENT is the guard band the global router assumes it does not",
+  "//": "have. At the template default of 0.3 the router was told to plan with",
+  "//": "30% less capacity than the die has, and it failed with [GRT-0116]",
+  "//": "congestion at 37.5% core utilization. OpenROAD's own message asked for",
+  "//": "0. The trade is that the detailed router now gets no margin, so if this",
+  "//": "run fails it will be at detailed routing rather than global.",
+  "GRT_ADJUSTMENT": 0,
+
   "//": "CLOCK_PERIOD is in nanoseconds. The template default is 20 ns (50 MHz).",
   "//": "This design's info.yaml claims clock_hz 60000000, so the flow must time it",
   "//": "at 60 MHz or the datasheet would claim a clock that was never checked.",
