@@ -129,15 +129,12 @@ parameter but the macro is not integrated. That decision is open.
 - **The SRAM macro is not integrated**, only measured.
 - **No physical program loader** (the bit-banged host driver), no board bring-up.
 - **Licence.** Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026
-  Prasad Gopal". The repository is private and the licence text and holder line
-  are the one thing the author has not personally confirmed.
+  Prasad Gopal", confirmed by the author.
 
 ## Licence
 
 Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026 Prasad Gopal". The
-repository is private, and the licence text and holder line are the one thing the
-author has not personally confirmed; they are recorded so they can be put to him
-before anything is made public.
+licence and the holder line are confirmed by the author.
 
 ## Provenance of the AI assistance
 
