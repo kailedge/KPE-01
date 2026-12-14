@@ -291,29 +291,4 @@ toolchain used here contains no static timing analyser.
 
 ## 8. AI-use disclosure
 
-**DRAFT. This section must be replaced or approved word for word by the author
-before publication. It is a public claim about his work, and no one else should
-be putting those words in his mouth.**
-
-Draft text for consideration:
-
-> This project was built with substantial AI assistance, and I want to be
-> specific about what that means rather than leave it as a footnote. The RTL, the
-> OCaml assembler, the Common Lisp reference model, the verification harnesses
-> and the documentation were largely written by an AI assistant working under my
-> direction, from my design decisions and my specifications. I set the
-> architecture, the ISA, the loader protocol and the memory trade-off, reviewed
-> the work, and decided what counted as done. The verification results in this
-> document are produced by running the code in this repository, and every number
-> quoted here can be reproduced by the commands in the README. Where the design
-> is not verified, this document says so.
-
-Open questions for the author before this ships:
-
-1. Is "largely written by an AI assistant working under my direction" accurate
-   for how he wants it characterised, or does he want it stronger or more
-   specific?
-2. Does the competition's rules require a particular form of disclosure, a
-   named tool, or a statement in a specific place? That should be checked
-   against the current rules rather than assumed.
-3. Does he want to name the tooling, or describe it generically?
+This project was built with substantial AI assistance, and I want to be specific about what that means rather than leave it as a footnote. The architecture, the instruction set and the trade-offs were developed in a back-and-forth between me and several large language models, which I used to test and challenge my own design decisions. The RTL, the OCaml assembler, the Common Lisp reference model, the verification harnesses and the documentation were largely written by an AI assistant working under my direction, from my specifications and decisions. I set the architecture, the ISA, the loader protocol and the memory trade-off, reviewed the work, and decided what counted as done. The verification results in this document are produced by running the code in this repository, and every number quoted here can be reproduced by the commands in the README. Where the design is not verified, this document says so.

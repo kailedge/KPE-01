@@ -66,6 +66,9 @@ sh verification/build_loopback.sh
 ./build/kpe01_loopback          build/handover.hex 4000
 ./build/vobj/kpe01_loopback_verilator build/handover.hex 4000
 
+# formal properties (SymbiYosys)
+sby -f verification/formal/kpe01_core.sby
+
 # synthesis and area against SG13G2
 sh synthesis/synth.sh
 ```
