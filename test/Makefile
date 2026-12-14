@@ -13,6 +13,7 @@ PROJECT_SOURCES = \
 	src/kpe01_pkg.sv \
 	src/kpe01_alu.sv \
 	src/kpe01_progmem_ff.sv \
+	src/kpe01_progmem_sram.sv \
 	src/kpe01_core.sv \
 	src/kpe01_loader.sv \
 	src/kpe01_top.sv \

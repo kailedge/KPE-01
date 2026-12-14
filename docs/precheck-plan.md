@@ -29,24 +29,31 @@ Competition facts as read:
 
 `.github/workflows/gds.yaml` in this tree follows the template. Five jobs:
 
-1. **gds**: `TinyTapeout/tt-gds-action@ttsky27a` with `pdk: ihp-sg13g2`. Installs
+1. **gds**: `TinyTapeout/tt-gds-action@ttihp27a` with `pdk: ihp-sg13cmos5l`. Installs
    the PDK and the open hardening flow, hardens `tt_um_kpe01` to GDS, and reports
    utilisation and cell usage. This is the job that must be green.
-2. **precheck**: `TinyTapeout/tt-gds-action/precheck@ttsky27a`. Checks the GDS
+2. **precheck**: `TinyTapeout/tt-gds-action/precheck@ttihp27a`. Checks the GDS
    against the shuttle's rules.
-3. **gl_test**: `TinyTapeout/tt-gds-action/gl_test@ttsky27a`. Gate-level
+3. **gl_test**: `TinyTapeout/tt-gds-action/gl_test@ttihp27a`. Gate-level
    simulation. The competition strongly recommends this.
 4. **viewer**: publishes the layout preview to Pages.
-5. **docs**: `TinyTapeout/tt-gds-action/docs@ttsky27a`. Builds the datasheet PDF
+5. **docs**: `TinyTapeout/tt-gds-action/docs@ttihp27a`. Builds the datasheet PDF
    from `info.yaml`.
 
-Two things to confirm before the first run, because they are the most likely to
-have moved:
+Two things that were the most likely to have moved, now checked against the
+primary sources rather than the template:
 
-- the **action tag** (`ttsky27a` here) must match the shuttle being targeted;
-- the **`pdk` input value** for IHP. The template ships `sky130A`; this tree says
-  `ihp-sg13g2`. If the action expects a different identifier the GDS job fails
-  immediately on a parameter, not on the design.
+- the **action tag** must match the shuttle being targeted. It is `ttihp27a`,
+  the March 2027 CMOS5L shuttle. The template ships `ttsky27a`, which would
+  harden this design with the wrong PDK; that was the state of this tree before
+  the competition page and the template were read on 14 December 2026.
+- the **`pdk` input value** for IHP. The template ships `sky130A`. This tree
+  says `ihp-sg13cmos5l`, which the action's own list of accepted values
+  includes.
+
+Both were validated locally against `tt-support-tools`: the `info.yaml` in this
+tree is accepted for `ihp-sg13cmos5l` and for `ihp-sg13g2`, the tiles parse as
+8x4, the die is `0 0 1724.16 710.64`, and the top module is `tt_um_kpe01`.
 
 ## What `info.yaml` must say
 
