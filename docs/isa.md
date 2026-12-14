@@ -155,5 +155,5 @@ Aliases: `LI` is `SET`, `MOV rd, rs` is `OR rd, rs, 0`, `BR` is `BRANCH`,
 `BRZ` is `BRANCH_Z`, `BRNZ` is `BRANCH_NZ`.
 
 The assembler rejects an out-of-range field, an undefined or duplicate label, a
-branch target at or past the end of the program, and a program longer than 256
+branch target at or past the end of the program, and a program longer than 128
 words.

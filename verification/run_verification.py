@@ -56,6 +56,7 @@ ASSEMBLER_REJECT = [
     ("        SET R0, 300\n        HALT\n", "8-bit immediate out of range"),
     ("        DRIVE 20, 1\n        HALT\n", "pin index out of range"),
     ("        BRANCH nowhere\n        HALT\n", "undefined label"),
+    ("\n".join(["        NOP"] * 128 + ["        HALT"]) + "\n", "program longer than the 128-word store"),
 ]
 
 LEN_SWEEP_V = os.path.join(BUILD, "vobj_sweep", "kpe01_len_sweep_verilator")

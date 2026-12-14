@@ -5,7 +5,7 @@ peripheral: it holds a program in an on-chip store, and the program decides what
 the pins do. That is the point of the competition it was built for, where the
 same silicon has to speak UART for one task and SPI or I2C for the next.
 
-The engine is a small sequencer with an 8-bit ALU, a 256-word program store,
+The engine is a small sequencer with an 8-bit ALU, a 128-word program store,
 8 dedicated inputs, 8 dedicated outputs and 8 bidirectional pads. Programs are
 loaded at run time over a serial frame and are kept when the part is idle, so a
 board can be reconfigured without a bitstream.

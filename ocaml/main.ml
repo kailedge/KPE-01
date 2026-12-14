@@ -11,8 +11,11 @@ let () =
     let instructions, labels = Parser.parse_file Sys.argv.(1) in
     let program_len = List.length instructions in
     if program_len = 0 then failwith "empty program";
-    if program_len > 256 then
-      failwith (Printf.sprintf "program exceeds 256 words: %d" program_len);
+    (* The program store is 128 words deep in this implementation. A larger
+       program would assemble and then be refused at COMMIT, so reject it here
+       where the message can say why. *)
+    if program_len > 128 then
+      failwith (Printf.sprintf "program exceeds 128 words: %d" program_len);
     let words =
       List.map (Isa.encode ~labels ~program_len) instructions
     in
