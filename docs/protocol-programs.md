@@ -113,6 +113,40 @@ byte (0x3C) on the clock edges and requiring the program to have received it.
 The MISO drive uses the clock edges measured in a first pass, so the test does
 not have to guess when the program samples.
 
+## PS/2 device (`programs/ps2_device.kpe`)
+
+Written after the RTL was frozen, deliberately: it uses only instructions that
+already existed, which is the claim the competition is scoring. Nothing in the
+core or the loader changed to make it work.
+
+Clock is `uo_out[1]` and data is `uo_out[2]`. PS/2 is two open-drain lines with
+pull-ups, and the device generates the clock. A frame is eleven bits: start 0,
+eight data bits least significant first, an odd parity bit, and a stop 1. The
+data line changes while the clock is high and the host samples on the falling
+edge.
+
+12.5 kHz at 60 MHz is 4800 clocks per bit, 2400 per half period. Every bit period
+measures exactly 4800.
+
+Two things this program had to work around, both worth knowing:
+
+- A register is eight bits wide, so an eleven-bit frame does not fit in one. The
+  eight data bits are shifted out of a register and the start, parity and stop
+  bits are sent explicitly. The first attempt tried to build the whole frame in
+  a register and silently lost the stop bit, because the shift that should have
+  set bit 10 produced zero: a register cannot hold it.
+- A shift amount is three bits wide, so the largest shift is seven. The
+  assembler accepts `SHL R3, R3, 10` and the hardware shifts by two, which is a
+  silent truncation rather than an error. That is a defect in the assembler, not
+  in the ISA: the assembler is supposed to reject an out-of-range field. Until it
+  does, shifts larger than seven have to be built in steps.
+
+Like the UART, the straight-line paths at the ends of the frame need padding: the
+start bit, and the parity and stop bits, are not loop iterations, so they are
+short by the instructions the loop spends on its own control. Without the
+padding the first bit period is four clocks short and the last two are eight and
+fourteen short. The test checks every period, which is how that was found.
+
 ## I2C master (`programs/i2c_master.kpe`)
 
 SCL is bidirectional pad 0 and SDA is pad 1, both open drain. That is the point

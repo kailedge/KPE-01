@@ -44,6 +44,7 @@ PROTOCOL = [
     ("uart_rx", "programs/uart_rx.kpe", 200000, "verification/protocol/uart_rx_check.py", "capture", ["0xA5"]),
     ("spi_master", "programs/spi_master.kpe", 200000, "verification/protocol/spi_master_check.py", "capture", ["0xA5", "0x3C"]),
     ("i2c_master", "programs/i2c_master.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5"]),
+    ("ps2_device", "programs/ps2_device.kpe", 200000, "verification/protocol/ps2_check.py", "csv", ["0x1C"]),
 ]
 LEN_SWEEP_V = os.path.join(BUILD, "vobj_sweep", "kpe01_len_sweep_verilator")
 
