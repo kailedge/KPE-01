@@ -103,7 +103,7 @@ all fire a cycle later than the program expects. For a protocol emulator, where
 cycle-exact pin timing is the entire product, one extra cycle per instruction is
 not a detail.
 
-So the 3.5x area saving (385,084 um2 down to about 110,800 um2) is real in area
+So the 3.5x area saving (383,669 um2 down to about 110,800 um2) is real in area
 and not free in behaviour. Making the SRAM a genuine drop-in needs one of:
 
 1. **Prefetch.** Fetch the next instruction while the current one executes, so
@@ -115,7 +115,7 @@ and not free in behaviour. Making the SRAM a genuine drop-in needs one of:
 
 Recommendation: keep the flip-flop store as the default. Treat the SRAM as a
 prefetch project with its own verification, not as a switch that can be flipped
-late. The area is comfortable either way: 385,084 um2 is 31% of the 8x4 die area
+late. The area is comfortable either way: 383,669 um2 is 31.3% of the 8x4 die area
 of 1,225,257 um2 (1724.16 x 710.64 um), measured against the real tile size from
 `tt-support-tools`.
 

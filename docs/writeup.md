@@ -178,20 +178,48 @@ the expected ratio and the reason the two drivers are written independently.
 ## 6. Measured results
 
 SG13G2 typical, 1.20 V, 25 C, `abc` against the IHP standard-cell liberty.
-Synthesis numbers, not placed-and-routed.
+Synthesis numbers, not placed-and-routed. Everything below was measured in one
+run on this tree, so the figures belong to the same build.
 
-| Block | Area (um2) |
+**Headline: the flattened submission top `tt_um_kpe01` measures 383,668.9 um2 of
+cell area.** That is 31.3% of the 1,225,257 um2 8x4 die from the tooling's own
+tile table, and 38.4% of the round 1 mm2 the competition brief quotes. Both
+percentages are cell area before clock tree and routing, so a placed design will
+be larger.
+
+The table is per-block, measured by making each block its own top. It is not
+additive, and adding it up will not give the headline:
+
+| Block, measured as its own top | Area (um2) |
 |---|---:|
-| `kpe01_top` wrapper | 355.6 |
-| `kpe01_loader` | 31,454.9 |
-| `kpe01_core` | 27,462.3 |
-| `kpe01_alu` | 1,897.7 |
-| `kpe01_progmem` (128x32 flip-flops) | 323,913.3 |
-| **Total** | **385,083.8** |
+| `tt_um_kpe01` (flattened, the headline) | **383,668.9** |
+| `kpe01_top` (flattened) | 383,191.3 |
+| `kpe01_loader` | 28,555.3 |
+| `kpe01_core` (contains the ALU and the program store) | 354,068.6 |
+| `kpe01_alu` (inside the core figure above, not additional) | 1,897.7 |
+| `kpe01_progmem_ff` (not additive, see below) | 646,333.7 |
 
-The flip-flop program store is 84% of the design. The measured alternative is the
+Why the numbers do not add up:
+
+- `kpe01_core` contains the ALU and the program store, so listing the ALU and the
+  store separately would count them twice. `kpe01_loader` plus `kpe01_core`
+  comes to 382,623.9, which is 1,045.0 um2 below the flattened top: flattening
+  lets `abc` share logic across the boundary that each block had to build for
+  itself.
+- `kpe01_progmem_ff` measured alone is larger than the whole design, which looks
+  absurd until you see why: in isolation `abc` maps its read multiplexer without
+  the surrounding sharing, so the same 4,096 flip-flops cost far more there than
+  in context. In the flattened design the sequential elements are 227,063.1 um2,
+  59.2% of the total, and that is the number to trust for the store's real cost.
+
+The flip-flop program store dominates the design. The measured alternative is the
 `RM_IHPSG13_1P_256x32` SRAM macro at 49,488.5 um2, which would bring the total to
 roughly 110,800 um2, a 3.5x reduction. See `docs/memory-decision.md`.
+
+An earlier revision of this document quoted 380,607 um2 as the total. That was a
+measurement of an earlier tree, before the loader gained the explicit commit
+state; the figure above supersedes it and both were produced by the flow
+described here.
 
 No timing analysis has been run and no timing closure is claimed. The open
 toolchain used here contains no static timing analyser.
