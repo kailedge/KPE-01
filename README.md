@@ -128,14 +128,16 @@ parameter but the macro is not integrated. That decision is open.
   analyser. No timing closure is claimed at any clock rate.
 - **The SRAM macro is not integrated**, only measured.
 - **No physical program loader** (the bit-banged host driver), no board bring-up.
-- **No licence file yet.** The licence choice is the author's to make and is
-  pending; this repository is not ready to publish until one is in place.
+- **Licence.** Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026
+  Prasad Gopal". The repository is private and the licence text and holder line
+  are the one thing the author has not personally confirmed.
 
 ## Licence
 
-No licence file is present. The choice is pending the author's decision, and a
-repository without a licence is not open source in any useful sense, so this
-tree should not be published until that is settled.
+Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026 Prasad Gopal". The
+repository is private, and the licence text and holder line are the one thing the
+author has not personally confirmed; they are recorded so they can be put to him
+before anything is made public.
 
 ## Provenance of the AI assistance
 
