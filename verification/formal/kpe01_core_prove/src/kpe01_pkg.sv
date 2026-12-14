@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 ISA v3 package.
 // Encoding summary (see docs/isa.md for the authoritative tables):
 //   [31:26] opcode   [25:21] A field   [20:16] B field   [15:0] immediate
@@ -40,3 +41,5 @@ package kpe01_pkg;
   localparam logic [15:0] WDOG_DEFAULT = 16'hFFFF;
 
 endpackage
+
+`default_nettype wire

@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 Rev 0.4 serial program loader. Protocol: docs/loader-protocol.md.
 //
 // SPI mode 0, LSB first. sck is asynchronous to clk and is synchronised here.
@@ -527,3 +528,5 @@ module kpe01_loader #(
     else if (tx_done) dbg_snap <= {2'b00, tx_sel, reply_left, reply_kind, ack_first, err_code, 3'b000};
 `endif
 endmodule
+
+`default_nettype wire

@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 Rev 0.4 Tiny Tapeout top level.
 //
 // Pad mapping. Configuration uses uio[3:0] and holds the core stopped. In
@@ -195,3 +196,5 @@ module kpe01_top (
   // ena is accepted and ignored: the core has no power-down state, and gating
   // the clock on ena would break the synchroniser contract.
 endmodule
+
+`default_nettype wire

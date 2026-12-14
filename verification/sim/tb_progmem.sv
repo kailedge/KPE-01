@@ -1,3 +1,4 @@
+`default_nettype none
 // Isolation test for the program store: write ten words, read them all back.
 module tb_progmem;
   localparam int DEPTH = 128, PCW = 7;
@@ -29,3 +30,5 @@ module tb_progmem;
     $finish;
   end
 endmodule
+
+`default_nettype wire

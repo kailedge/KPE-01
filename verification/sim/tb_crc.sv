@@ -1,3 +1,4 @@
+`default_nettype none
 // Standalone check of the loader's crc_step over a program image.
 // This isolates the CRC step from the commit walk: if the step is correct
 // here, any disagreement in the walk is the walk feeding it the wrong bytes.
@@ -34,3 +35,5 @@ module tb_crc;
     $finish;
   end
 endmodule
+
+`default_nettype wire

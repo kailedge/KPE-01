@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 Rev 0.3 core: ISA v3.
 //
 // Changes from Rev 0.2 (see docs/rev0.2-defects.md for the defect list):
@@ -476,3 +477,5 @@ module kpe01_core #(
     end
   end
 endmodule
+
+`default_nettype wire

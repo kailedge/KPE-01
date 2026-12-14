@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 program store: DEPTH x WIDTH, asynchronous read, synchronous write.
 // This is the flip-flop implementation used by the Rev 0.3 core. See
 // docs/memory-decision.md for the measured cost of this choice against the
@@ -21,3 +22,5 @@ module kpe01_progmem_ff #(
 
   assign rdata = mem[raddr];
 endmodule
+
+`default_nettype wire

@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 8-bit ALU. Purely combinational; the core registers the result and Z.
 module kpe01_alu (
   input  logic [4:0] op,
@@ -20,3 +21,5 @@ module kpe01_alu (
     endcase
   end
 endmodule
+
+`default_nettype wire

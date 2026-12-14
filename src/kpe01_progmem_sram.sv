@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 program store mapped onto the IHP SG13G2 SRAM macro
 // RM_IHPSG13_1P_256x32_c2_bm_bist.
 //
@@ -29,3 +30,5 @@ module kpe01_progmem_sram (
 
   assign rdata = rden_d ? mem[raddr_d] : 32'h0;
 endmodule
+
+`default_nettype wire

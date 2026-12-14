@@ -1,3 +1,4 @@
+`default_nettype none
 // Formal properties for the KPE-01 core.
 //
 // The inputs are left free, so the solver explores every program, every pin
@@ -103,7 +104,7 @@ module kpe01_formal (
     past_start <= prog_start;
     // A fetch issued at or past the end of the image. The next cycle must stop
     // the core with the error flag set.
-    past_runoff <= (debug_state == S_FETCH) && (debug_pc >= debug_valid_words[6:0]);
+    past_runoff <= (debug_state == S_FETCH) && ({1'b0, debug_pc} >= debug_valid_words);
     past2_rst   <= past_rst;
     past_valid_words <= prog_valid_words;
     past_state  <= debug_state;
@@ -121,14 +122,18 @@ module kpe01_formal (
       // 1. While the sequencer is running, the program counter addresses a word
       //    that was actually loaded. A counter that ran past the image would
       //    execute whatever the store happened to hold.
-      // 1a. No instruction is ever EXECUTED from outside the loaded image. The
+      // 1a. No instruction is ever EXECUTED from outside the loaded image.
+      //     The comparison is 8 bits wide on both sides: the image can be the
+      //     full 128 words, and truncating the size to 7 bits turns 128 into 0,
+      //     which made this assertion fail for a reason that had nothing to do
+      //     with the design. The
       //     program counter itself may reach one past the last word for the
       //     single cycle in which the fetch stage notices, and that transient is
       //     deliberate: it is how the core detects the end. What must never
       //     happen is executing an instruction from unwritten memory, so the
       //     property is stated on the execute state rather than on the counter.
       a_no_exec_outside_image: assert (debug_state != S_EXEC ||
-                                       debug_pc < debug_valid_words[6:0]);
+                                       {1'b0, debug_pc} < debug_valid_words);
 
       // 1b. Running off the end stops the core and raises the error flag. This
       //     is the other half of the requirement: not executing stale words is
@@ -148,3 +153,5 @@ module kpe01_formal (
   end
 
 endmodule
+
+`default_nettype wire

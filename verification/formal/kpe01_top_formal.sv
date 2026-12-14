@@ -1,3 +1,4 @@
+`default_nettype none
 // Formal properties for the submission top level, where the pads are.
 module kpe01_top_formal (
   input logic clk
@@ -79,3 +80,5 @@ module kpe01_top_formal (
   end
 
 endmodule
+
+`default_nettype wire

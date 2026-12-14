@@ -1,7 +1,0 @@
-Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
-Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
-engine_0 (smtbmc) returned FAIL for basecase
-counterexample trace [basecase]: engine_0/trace.vcd
-counterexample trace [basecase]: engine_0/trace.yw
-  failed assertion kpe01_formal.a_no_exec_outside_image at kpe01_core_formal.sv:130.7-131.74 step 6
-  failed assertion kpe01_formal.a_runoff_halts at kpe01_core_formal.sv:136.7-136.79 step 6

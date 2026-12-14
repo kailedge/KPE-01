@@ -1,3 +1,4 @@
+`default_nettype none
 // Tiny Tapeout submission top for KPE-01.
 //
 // This wrapper exists so the published module name matches the Tiny Tapeout
@@ -35,3 +36,5 @@ module tt_um_kpe01 (
     .uio_oe(uio_oe)
   );
 endmodule
+
+`default_nettype wire
