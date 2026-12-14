@@ -1,4 +1,4 @@
-# Program loader, Rev 0.3
+# Program loader, Rev 0.4
 
 ## Logical interface
 

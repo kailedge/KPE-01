@@ -1,4 +1,4 @@
-# KPE-01 Architecture, Rev 0.3
+# KPE-01 Architecture, Rev 0.4
 
 ## 1. Purpose
 
@@ -10,7 +10,7 @@ controller, which is the point: the same silicon emulates any of them.
 ## 2. Blocks
 
 1. **Program store** - `kpe01_progmem`, asynchronous read, synchronous write.
-   Rev 0.3 uses the flip-flop implementation at 256 x 32; see
+   Rev 0.4 uses the flip-flop implementation at 128 x 32; see
    `docs/memory-decision.md`.
 2. **Sequencer** - `S_STOP`, `S_FETCH`, `S_EXEC`, `S_WAIT`, `S_EDGE`, `S_HALT`.
    Two cycles per instruction that does not wait.
@@ -68,7 +68,13 @@ is the evidence for this section.
 
 ## 8. Explicit exclusions
 
-Rev 0.3 does not contain, and does not claim: the Tiny Tapeout top-level
-wrapper, a physical program loader, pin multiplexing, `info.yaml`, the GDS, pad
-cells, an SRAM macro integration, timing closure, placement and routing, DRC,
-LVS, formal verification, or silicon validation.
+Rev 0.3 did not contain, and did not claim: the Tiny Tapeout top-level wrapper,
+a physical program loader, pin multiplexing, `info.yaml`, the GDS, pad cells, an
+SRAM macro integration, timing closure, placement and routing, DRC, LVS, formal
+verification, or silicon validation.
+
+Rev 0.4 adds the top-level wrapper (`tt_um_kpe01`), the serial program loader
+(`kpe01_loader`), pin multiplexing, `info.yaml` and the formal harnesses. What
+Rev 0.4 still does not contain or claim: an SRAM macro integration (the macro is
+measured, not instantiated), the GDS, timing closure, placement and routing, DRC,
+LVS, and silicon validation.

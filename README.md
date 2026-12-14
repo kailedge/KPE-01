@@ -8,6 +8,9 @@ program over a serial frame and the part runs it.
 
 Target: IHP SG13G2 (CMOS5L), 8x4 tiles, 60 MHz.
 
+**Revision: Rev 0.4**, which is the Rev 0.3 ISA v3 core plus the serial program
+loader and the Tiny Tapeout top level.
+
 ## Status
 
 | | |

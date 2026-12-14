@@ -1,8 +1,9 @@
-# Program loader protocol, draft for Rev 0.4
+# Program loader protocol, Rev 0.4
 
-This is the design on paper. No RTL implements it yet. It is written first
-because a judge will load a program they wrote themselves, and that experience
-is the product.
+This was written as the design on paper before the RTL existed. `kpe01_loader`
+now implements it, and the loopback test in `verification/` drives it in two
+simulators. It is specified first because a judge will load a program they wrote
+themselves, and that experience is the product.
 
 ## 1. Why a serial frame and not a parallel bus
 
