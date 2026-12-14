@@ -8,7 +8,7 @@ depth 20
 multiclock off
 
 [engines]
-smtbmc
+abc pdr
 
 [files]
 src/kpe01_pkg.sv

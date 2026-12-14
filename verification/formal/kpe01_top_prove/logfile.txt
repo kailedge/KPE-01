@@ -1,156 +1,222 @@
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_pkg.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_alu.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_alu.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_ff.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_progmem_ff.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_sram.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_progmem_sram.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_core.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_core.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_loader.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_loader.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_top.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_top.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_top_formal.sv'.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] engine_0: smtbmc
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: starting process "cd verification/formal/kpe01_top_prove/src; yosys -ql ../model/design.log ../model/design.ys"
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:242
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:241
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:225
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:224
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Resizing cell port kpe01_top_formal.dut.debug_prog_addr from 8 bits to 7 bits.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ena is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [7] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [6] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [5] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [4] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [3] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [2] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [1] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [0] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [7] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [6] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [5] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [4] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [3] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [2] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [1] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [0] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
-SBY 21:27:43 [verification/formal/kpe01_top_prove] base: finished (returncode=0)
-SBY 21:27:43 [verification/formal/kpe01_top_prove] prep: starting process "cd verification/formal/kpe01_top_prove/model; yosys -ql design_prep.log design_prep.ys"
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
-SBY 21:27:44 [verification/formal/kpe01_top_prove] prep: finished (returncode=0)
-SBY 21:27:44 [verification/formal/kpe01_top_prove] smt2: starting process "cd verification/formal/kpe01_top_prove/model; yosys -ql design_smt2.log design_smt2.ys"
-SBY 21:27:44 [verification/formal/kpe01_top_prove] smt2: finished (returncode=0)
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: starting process "cd verification/formal/kpe01_top_prove; yosys-smtbmc --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Solver: yices
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: ##   0:00:00  Status: passed
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: finished (returncode=0)
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.basecase: Status returned by engine for basecase: pass
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.induction: starting process "cd verification/formal/kpe01_top_prove; yosys-smtbmc --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Solver: yices
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 20..
-SBY 21:27:44 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 19..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 18..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 17..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 16..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 15..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 14..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 13..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 12..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 11..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 10..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 9..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 8..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 7..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:00  Trying induction in step 6..
-SBY 21:27:45 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 5..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 4..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 3..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 2..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 1..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Trying induction in step 0..
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Temporal induction failed!
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Assert failed in kpe01_top_formal: a_open_drain_never_high
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:01  Writing trace to VCD file: engine_0/trace_induct.vcd
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:02  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:02  Writing trace to constraints file: engine_0/trace_induct.smtc
-SBY 21:27:46 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:02  Writing trace to Yosys witness file: engine_0/trace_induct.yw
-SBY 21:27:47 [verification/formal/kpe01_top_prove] engine_0.induction: ##   0:00:02  Status: failed
-SBY 21:27:47 [verification/formal/kpe01_top_prove] engine_0.induction: finished (returncode=1)
-SBY 21:27:47 [verification/formal/kpe01_top_prove] engine_0.induction: Status returned by engine for induction: FAIL
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:03 (3)
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary: engine_0 (smtbmc) returned pass for basecase
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary: engine_0 (smtbmc) returned FAIL for induction
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary: counterexample trace [induction]: verification/formal/kpe01_top_prove/engine_0/trace_induct.vcd
-SBY 21:27:47 [verification/formal/kpe01_top_prove] summary:   failed assertion kpe01_top_formal.a_open_drain_never_high at kpe01_top_formal.sv:72.7-72.82
-SBY 21:27:47 [verification/formal/kpe01_top_prove] DONE (UNKNOWN, rc=4)
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_pkg.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_alu.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_alu.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_ff.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_progmem_ff.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_sram.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_progmem_sram.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_core.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_core.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_loader.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_loader.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_top.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_top.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/src/kpe01_top_formal.sv'.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] engine_0: abc pdr
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: starting process "cd verification/formal/kpe01_top_prove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:248
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:247
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Resizing cell port kpe01_top_formal.dut.debug_prog_addr from 8 bits to 7 bits.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ena is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\ui_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\uio_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] base: finished (returncode=0)
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: starting process "cd verification/formal/kpe01_top_prove/model; yosys -ql design_prep.log design_prep.ys"
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY 21:31:56 [verification/formal/kpe01_top_prove] prep: finished (returncode=0)
+SBY 21:31:56 [verification/formal/kpe01_top_prove] aig: starting process "cd verification/formal/kpe01_top_prove/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 21:31:57 [verification/formal/kpe01_top_prove] aig: Warning: Treating undriven bit kpe01_top_formal.\clk like $anyseq.
+SBY 21:31:57 [verification/formal/kpe01_top_prove] aig: Warning: Treating a total of 1 undriven bits in kpe01_top_formal like $anyseq.
+SBY 21:31:57 [verification/formal/kpe01_top_prove] aig: finished (returncode=0)
+SBY 21:31:57 [verification/formal/kpe01_top_prove] engine_0: starting process "cd verification/formal/kpe01_top_prove; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 21:31:57 [verification/formal/kpe01_top_prove] engine_0: ======== ABC command line "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw"
+SBY 21:31:57 [verification/formal/kpe01_top_prove] engine_0: Warning: The last output is interpreted as a constraint.
+SBY 21:31:57 [verification/formal/kpe01_top_prove] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 179. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 2                                                                 1     2      0.05 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 3 3                                                               2     4      0.05 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 2                                                             0     4      0.05 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 21 24                                                         3    31      0.14 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 4 18 14 ~2                                                     0    31      0.16 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 5 21 20 9 ~2                                                   5    36      0.29 sec  T/O =  0  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 1 in frame 6 (retrying in next anytime pass).
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 5 21 20 11 ~2                                                  1    36      0.29 sec  T/O =  1  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 4 4 33 15 18 ~7                                                6    70      0.53 sec  T/O =  1  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 3 in frame 7 (retrying in next anytime pass).
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 4 4 33 15 18 ~7                                                0    70      0.53 sec  T/O =  2  PRV =  0
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Proved output 2 in frame 7.
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 4 4 32 13 2 1 ~24                                              0    70      0.58 sec  T/O =  2  PRV =  1
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 4 4 32 13 2 1 1 ~24                                            1    70      0.63 sec  T/O =  2  PRV =  1
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Proved output 0 in frame 9.
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 4 4 32 13 2 1 0 0 ~25                                          0    70      0.68 sec  T/O =  2  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Starting new anytime pass, reusing clauses.
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 58 ~25                                                             0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 1 57 ~25                                                           0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 56 ~25                                                         0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 4 52 ~25                                                       0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 4 4 48 ~25                                                     0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 4 4 32 16 ~25                                                  0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 4 4 32 31 21 ~25                                               5    31      0.32 sec  T/O =  0  PRV =  2
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 1 in frame 7 (retrying in next anytime pass).
+SBY 21:31:58 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 4 4 32 31 21 ~25                                               0    31      0.32 sec  T/O =  1  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 4 4 33 24 13 8 ~39                                             4    39      0.48 sec  T/O =  1  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 4 3 19 23 10 4 2 ~42                                           0    39      0.54 sec  T/O =  1  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 4 3 19 23 19 5 7 12 ~42                                        7    57      0.72 sec  T/O =  1  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 3 in frame 10 (retrying in next anytime pass).
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 4 3 19 23 19 5 7 12 ~42                                        0    57      0.73 sec  T/O =  2  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 4 3 19 23 17 4 4 2 0 ~54                                       0    57      0.79 sec  T/O =  2  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: All outputs solved or timed out in frame 11.
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: Starting new anytime pass, reusing clauses.
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 76 ~54                                                             0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 1 75 ~54                                                           0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 74 ~54                                                         0     0      0.05 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 4 70 ~54                                                       0     0      0.06 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 4 3 67 ~54                                                     0     0      0.06 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 4 3 19 48 ~54                                                  0     0      0.07 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 5 3 30 35 35 ~54                                              15    24      0.30 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 3 2 4 5 13 32 ~57                                              0    24      0.36 sec  T/O =  0  PRV =  2
+SBY 21:31:59 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 3 2 4 5 13 4 28 ~57                                            0    24      0.39 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 3 2 5 8 29 8 34 7 ~57                                         20    69      0.84 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 3 in frame 10 (retrying in next anytime pass).
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 3 2 5 8 29 8 34 7 ~57                                          0    69      0.84 sec  T/O =  1  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 5 7 5 5 38 6 10 ~59                                       11    76      1.08 sec  T/O =  1  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 1 in frame 11 (retrying in next anytime pass).
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 5 7 5 5 38 6 10 ~59                                        0    76      1.08 sec  T/O =  2  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 12 : 0 1 1 3 2 5 7 5 4 38 6 3 2 ~64                                       0    76      1.16 sec  T/O =  2  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: All outputs solved or timed out in frame 12.
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: Starting new anytime pass, reusing clauses.
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 77 ~64                                                             0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 1 76 ~64                                                           0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 75 ~64                                                         0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 3 72 ~64                                                       0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 3 2 70 ~64                                                     0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 3 2 5 65 ~64                                                   0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 3 2 5 7 58 ~64                                                 0     0      0.08 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 3 2 5 7 5 53 ~64                                               0     0      0.09 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 3 2 5 7 5 4 49 ~64                                             0     0      0.09 sec  T/O =  0  PRV =  2
+SBY 21:32:00 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 3 2 5 7 5 4 38 11 ~64                                          0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 19 20 9 9 45 13 11 ~64                                    36    47      0.69 sec  T/O =  0  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 21 26 13 12 53 15 12 ~64                                  32    55      0.97 sec  T/O =  0  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 1 in frame 11 (retrying in next anytime pass).
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 21 26 13 12 53 15 12 ~64                                   0    55      0.97 sec  T/O =  1  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 12 : 0 1 1 3 2 6 9 21 8 18 6 6 33 ~71                                     4    58      1.08 sec  T/O =  1  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 13 : 0 1 1 3 2 6 9 20 8 3 3 2 3 36 ~72                                    0    58      1.18 sec  T/O =  1  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 14 : 0 1 1 3 2 6 9 20 8 3 3 1 3 5 31 ~72                                  0    58      1.26 sec  T/O =  1  PRV =  2
+SBY 21:32:01 [verification/formal/kpe01_top_prove] engine_0: 15 : 0 1 1 3 2 6 9 20 8 3 3 1 3 5 5 26 ~72                                0    58      1.34 sec  T/O =  1  PRV =  2
+SBY 21:32:02 [verification/formal/kpe01_top_prove] engine_0: 16 : 0 1 1 3 2 6 9 20 8 3 3 2 5 26 16 34 14 ~72                          18    86      2.06 sec  T/O =  1  PRV =  2
+SBY 21:32:02 [verification/formal/kpe01_top_prove] engine_0: 16 : 0 1 1 3 2 6 9 20 8 3 3 2 5 26 16 36 23 ~72                          13    88      2.18 sec  T/O =  1  PRV =  2
+SBY 21:32:02 [verification/formal/kpe01_top_prove] engine_0: 17 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 5 29 12 ~86                           0    88      2.32 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 10 ~86                         0    88      2.42 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 19 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 9 ~86                        0    88      2.53 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 20 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 8 ~86                      0    88      2.63 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 21 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 6 ~86                    0    88      2.73 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 22 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 2 4 ~86                  0    88      2.82 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 23 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 2 3 1 ~86                0    88      2.91 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 24 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 4 4 3 4 ~86              4    90      3.03 sec  T/O =  1  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 3 in frame 24 (retrying in next anytime pass).
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 24 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 4 4 3 4 ~86              0    90      3.03 sec  T/O =  2  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 25 : ... 2 6 9 20 8 3 3 1 2 3 4 4 29 2 1 1 2 4 3 2 1 -3 ~91       0    90      3.12 sec  T/O =  2  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: All outputs solved or timed out in frame 25.
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: Starting new anytime pass, reusing clauses.
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 112 ~90                                                            0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 1 111 ~90                                                          0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 110 ~90                                                        0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 3 107 ~90                                                      0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 3 2 105 ~90                                                    0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 3 2 6 99 ~90                                                   0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 3 2 6 9 90 ~90                                                 0     0      0.13 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 3 2 6 9 20 70 ~90                                              0     0      0.15 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 3 2 6 9 20 8 62 ~90                                            0     0      0.17 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 3 2 6 9 20 8 3 59 ~90                                          0     0      0.19 sec  T/O =  0  PRV =  2
+SBY 21:32:03 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 6 9 20 8 3 3 56 ~90                                        0     0      0.21 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 12 : 0 1 1 3 2 6 9 20 8 3 3 1 55 ~90                                      0     0      0.23 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 13 : 0 1 1 3 2 6 9 20 8 3 3 1 2 53 ~90                                    0     0      0.26 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 14 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 50 ~90                                  0     0      0.28 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 15 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 46 ~90                                0     0      0.31 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 16 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 42 ~90                              0     0      0.34 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 17 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 13 ~90                           0     0      0.39 sec  T/O =  0  PRV =  2
+SBY 21:32:04 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 1 2 3 4 4 29 31 33 ~90                        5    34      0.91 sec  T/O =  0  PRV =  2
+SBY 21:32:05 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 1 10 12 10 10 36 34 39 ~90                   22    74      1.63 sec  T/O =  0  PRV =  2
+SBY 21:32:05 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 1 13 15 13 15 44 36 39 ~90                   22    80      2.04 sec  T/O =  0  PRV =  2
+SBY 21:32:05 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 1 in frame 18 (retrying in next anytime pass).
+SBY 21:32:05 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 1 13 15 13 15 44 36 39 ~90                    0    80      2.04 sec  T/O =  1  PRV =  2
+SBY 21:32:06 [verification/formal/kpe01_top_prove] engine_0: 19 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 26 10 18 ~105                0    80      2.24 sec  T/O =  1  PRV =  2
+SBY 21:32:06 [verification/formal/kpe01_top_prove] engine_0: 20 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 26 10 3 15 ~105              0    80      2.40 sec  T/O =  1  PRV =  2
+SBY 21:32:06 [verification/formal/kpe01_top_prove] engine_0: 21 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 26 10 3 2 13 ~105            0    80      2.55 sec  T/O =  1  PRV =  2
+SBY 21:32:06 [verification/formal/kpe01_top_prove] engine_0: 22 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 26 10 3 2 4 9 ~105           0    80      2.71 sec  T/O =  1  PRV =  2
+SBY 21:32:06 [verification/formal/kpe01_top_prove] engine_0: 23 : ... 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 26 10 3 2 4 8 1 ~105       0    80      2.87 sec  T/O =  1  PRV =  2
+SBY 21:32:07 [verification/formal/kpe01_top_prove] engine_0: 24 : ... 3 2 6 9 20 8 3 3 1 13 13 10 12 42 33 21 7 3 19 17 3 4 ~105      29   120      3.82 sec  T/O =  1  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 24 : ... 3 2 6 9 20 8 3 3 1 13 13 10 12 42 42 36 10 3 19 17 3 6 ~105     45   133      4.62 sec  T/O =  1  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: Timing out on output 3 in frame 24 (retrying in next anytime pass).
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 24 : ... 3 2 6 9 20 8 3 3 1 13 13 10 12 42 42 36 10 3 19 17 3 6 ~105      0   133      4.62 sec  T/O =  2  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 25 : ... 3 2 6 9 20 8 3 3 1 13 13 10 12 41 39 36 9 1 1 2 7 10 3 ~113      0   133      4.87 sec  T/O =  2  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: All outputs solved or timed out in frame 25.
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: Starting new anytime pass, reusing clauses.
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 1 : 0 254 ~112                                                           0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 2 : 0 1 253 ~112                                                         0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 3 : 0 1 1 252 ~112                                                       0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 4 : 0 1 1 3 249 ~112                                                     0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 5 : 0 1 1 3 2 247 ~112                                                   0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 6 : 0 1 1 3 2 6 241 ~112                                                 0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 7 : 0 1 1 3 2 6 9 232 ~112                                               0     0      0.30 sec  T/O =  0  PRV =  2
+SBY 21:32:08 [verification/formal/kpe01_top_prove] engine_0: 8 : 0 1 1 3 2 6 9 20 212 ~112                                            0     0      0.32 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 9 : 0 1 1 3 2 6 9 20 8 204 ~112                                          0     0      0.34 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 10 : 0 1 1 3 2 6 9 20 8 3 201 ~112                                        0     0      0.36 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 11 : 0 1 1 3 2 6 9 20 8 3 3 198 ~112                                      0     0      0.38 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 12 : 0 1 1 3 2 6 9 20 8 3 3 1 197 ~112                                    0     0      0.41 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 13 : 0 1 1 3 2 6 9 20 8 3 3 1 13 184 ~112                                 0     0      0.44 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 14 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 171 ~112                              0     0      0.49 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 15 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 161 ~112                           0     0      0.54 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 16 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 149 ~112                        0     0      0.61 sec  T/O =  0  PRV =  2
+SBY 21:32:09 [verification/formal/kpe01_top_prove] engine_0: 17 : 0 1 1 3 2 6 9 20 8 3 3 1 13 13 10 12 41 108 ~112                     0     0      0.71 sec  T/O =  0  PRV =  2
+SBY 21:32:10 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 3 16 20 16 21 48 46 73 ~112                  21    39      1.53 sec  T/O =  0  PRV =  2
+SBY 21:32:10 [verification/formal/kpe01_top_prove] engine_0: 18 : 0 1 1 3 2 6 9 20 8 3 3 3 18 22 20 31 58 51 75 ~112                  30    51      2.27 sec  T/O =  0  PRV =  2

@@ -499,6 +499,25 @@ module kpe01_loader #(
   assign debug_snap     = dbg_snap;
 `endif
 
+`ifdef FORMAL
+  // ---- formal properties -------------------------------------------------
+  // The one that matters: the loader must never hand the pads to the core while
+  // it still owes the host a byte. Releasing configuration mode early is exactly
+  // the defect that made the commit ACK vanish for programs of eleven words or
+  // more, and it is invisible to a test that only loads short programs.
+  logic f_past_valid;
+  initial f_past_valid = 1'b0;
+  always @(posedge clk) f_past_valid <= 1'b1;
+
+  always @(posedge clk) if (rst_n && f_past_valid) begin
+    a_no_release_mid_reply: assert (!configured ||
+                                    (reply_left == 8'd0 &&
+                                     (!ack_in_flight || ack_falls == 3'd7)));
+    a_configured_implies_ack_done: assert (!configured || !ack_armed ||
+                                           ack_in_flight || ack_falls == 3'd7);
+  end
+`endif
+
   function automatic logic [7:0] get_load_done();
     get_load_done = load_done;
   endfunction

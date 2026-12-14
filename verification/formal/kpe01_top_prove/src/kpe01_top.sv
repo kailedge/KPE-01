@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 Rev 0.4 Tiny Tapeout top level.
 //
 // Pad mapping. Configuration uses uio[3:0] and holds the core stopped. In
@@ -48,6 +49,7 @@ module kpe01_top (
   output logic [2:0]  debug_cstate,
   output logic [63:0] debug_cregs,
   output logic [15:0] debug_cwd,
+  output logic [7:0]  debug_valid_words,
   output logic [7:0]  debug_cod,
   output logic        debug_cz
 `endif
@@ -105,6 +107,7 @@ module kpe01_top (
   logic [2:0]  core_state;
   logic [63:0] core_regs;
   logic [15:0] core_wd;
+  logic [7:0]  core_valid_words;
 `endif
 
   assign cfg_mode = cfg_latched & ~ld_configured;
@@ -128,6 +131,7 @@ module kpe01_top (
   assign debug_cstate     = core_state;
   assign debug_cregs      = core_regs;
   assign debug_cwd        = core_wd;
+  assign debug_valid_words = core_valid_words;
   assign debug_cod        = core_od;
   assign debug_cz         = core_zf;
 `endif
@@ -164,6 +168,7 @@ module kpe01_top (
     .debug_pc(core_pc), .debug_state(core_state),
     .z_flag(core_zf),
     .debug_regs(core_regs), .debug_watchdog(core_wd),
+    .debug_valid_words(core_valid_words),
 `endif
     .halted(core_halted), .error(core_error)
   );
@@ -191,3 +196,5 @@ module kpe01_top (
   // ena is accepted and ignored: the core has no power-down state, and gating
   // the clock on ena would break the synchroniser contract.
 endmodule
+
+`default_nettype wire

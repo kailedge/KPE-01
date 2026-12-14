@@ -1,3 +1,4 @@
+`default_nettype none
 // KPE-01 Rev 0.3 core: ISA v3.
 //
 // Changes from Rev 0.2 (see docs/rev0.2-defects.md for the defect list):
@@ -55,6 +56,10 @@ module kpe01_core #(
   output logic [2:0]          debug_state,
   output logic [63:0]         debug_regs,
   output logic [15:0]         debug_watchdog,
+  // The latched image size. Exposed because it is what the fetch stage actually
+  // compares against, and a monitor that watched the input instead would be
+  // checking a different number the moment the input changes.
+  output logic [7:0]          debug_valid_words,
   // The zero flag is architectural state that the model also tracks, so the
   // differential suite compares it. Exposed in debug builds only.
   output logic                z_flag,
@@ -126,6 +131,7 @@ module kpe01_core #(
   // reported as S_FETCH. That keeps the differential comparison against the
   // reference model exact rather than having to exclude the field.
   assign debug_state   = (state == S_FETCH2) ? S_FETCH : state;
+  assign debug_valid_words = valid_words_q;
   assign debug_regs    = {regs[7], regs[6], regs[5], regs[4],
                           regs[3], regs[2], regs[1], regs[0]};
   assign debug_watchdog = wd_count;
@@ -471,3 +477,5 @@ module kpe01_core #(
     end
   end
 endmodule
+
+`default_nettype wire

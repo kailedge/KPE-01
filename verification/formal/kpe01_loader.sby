@@ -1,0 +1,23 @@
+[tasks]
+prove
+
+[options]
+prove: mode prove
+# Depth 20: the property is one-step (configuration mode must not be released
+# while a reply is outstanding). A frame takes a few cycles per byte, so 20
+# covers the reset release, the start of a frame and several bytes. Deeper depths
+# add frame length, not coverage of this invariant.
+depth 20
+multiclock off
+
+[engines]
+smtbmc
+
+[files]
+src/kpe01_pkg.sv
+src/kpe01_loader.sv
+verification/formal/kpe01_loader_formal.sv
+
+[script]
+read_verilog -sv -formal -DKPE_DEBUG_PORTS kpe01_pkg.sv kpe01_loader.sv kpe01_loader_formal.sv
+prep -top kpe01_loader_formal -flatten

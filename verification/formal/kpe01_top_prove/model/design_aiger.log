@@ -1,0 +1,1298 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `kpe01_top_formal'. Setting top module to kpe01_top_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \kpe01_top_formal
+
+2.2. Analyzing design hierarchy..
+Top module:  \kpe01_top_formal
+Removed 0 unused modules.
+Module kpe01_top_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+<suppressed ~334 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 1434 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 1433 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_top_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $flatten\dut.\u_core.$procmux$8447: \dut.u_core.instr [25:21] -> { 1'0 \dut.u_core.instr [24:21] }
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10005.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10011.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10017.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10097.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10099.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10101.
+    dead port 2/2 on $mux $auto$async2sync.cc:262:execute$10103.
+Removed 7 multiplexer ports.
+<suppressed ~1586 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_top_formal.
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_top.sv:181$ternary$1023:
+      Old ports: A=4'0000, B=4'1000, Y=$auto$wreduce.cc:514:run$9938 [3:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$9938 [3]
+      New connections: $auto$wreduce.cc:514:run$9938 [2:0] = 3'000
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8629:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8629_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8629_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8629_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8634:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8634_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8634_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8634_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8638:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8638_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8638_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8638_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8642:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8642_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8642_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8642_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8661:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8657_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8657_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8657_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8665:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8651_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8651_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8651_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8669:
+      Old ports: A=3'101, B=3'001, Y=$flatten\dut.\u_core.$procmux$8669_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_core.$procmux$8669_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8669_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8693:
+      Old ports: A=3'010, B=3'101, Y=$flatten\dut.\u_core.$procmux$8693_Y
+      New ports: A=2'10, B=2'01, Y=$flatten\dut.\u_core.$procmux$8693_Y [1:0]
+      New connections: $flatten\dut.\u_core.$procmux$8693_Y [2] = $flatten\dut.\u_core.$procmux$8693_Y [0]
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8699:
+      Old ports: A=3'001, B=3'101, Y=$flatten\dut.\u_core.$procmux$8699_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\dut.\u_core.$procmux$8699_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8699_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1706:
+      Old ports: A={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9773 [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9775 [2] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9773 [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9775 [1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9773 [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9775 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10620 [3] 2'10 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10661 2'01 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10620 [2:0] 7'1111111 }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1710:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9777 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9777 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9777 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10628 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1707_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1714:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9779 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9779 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9779 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10632 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1711_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1718:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9781 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9781 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9781 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10636 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1715_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1722:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9783 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9783 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9783 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10640 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1719_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1726:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9785 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9785 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9785 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10644 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1730:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9787 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9787 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9787 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10648 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1727_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9789 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9789 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9789 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10652 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1734_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1731_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1769:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9799 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9799 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9799 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10604 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1773:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9801 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9801 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9801 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10608 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1770_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1800:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1749_Y [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9791 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1749_Y [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9791 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1749_Y [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9791 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10585 [3] \dut.u_loader.crc_calc [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10588 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10585 [2:0] \dut.u_loader.crc_calc [7:5] \dut.u_loader.crc_calc [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1804:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9793 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9793 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9793 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10592 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1754_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1808:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9795 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9795 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9795 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10596 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1758_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1812:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9797 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9797 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9797 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10600 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1766_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1762_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1824:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9803 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9803 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9803 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10612 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1774_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1828:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9805 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9805 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9805 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10616 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1781_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1778_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1874:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1870_Y [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9823 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1870_Y [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9823 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1870_Y [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9823 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10445 [3] \dut.u_loader.crc_calc [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10448 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10445 [2:0] \dut.u_loader.crc_calc [7:5] \dut.u_loader.crc_calc [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1878:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9825 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9825 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9825 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10452 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1875_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1882:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9827 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9827 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9827 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10456 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1879_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1886:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9829 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9829 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9829 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10460 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1883_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1890:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9831 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9831 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9831 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10464 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1887_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1894:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9833 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9833 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9833 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10468 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1891_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1898:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9835 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9835 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9835 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10472 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1895_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9837 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9837 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9837 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10476 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1899_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1907:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1903_Y [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9839 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1903_Y [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9839 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1903_Y [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9839 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10480 [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10483 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10480 [5:3] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [7:5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1902_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1911:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9841 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9841 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9841 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10487 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1908_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1915:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9843 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9843 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9843 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10491 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1912_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1919:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9845 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9845 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9845 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10495 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1916_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1923:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9847 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9847 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9847 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10499 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1920_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1927:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9849 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9849 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9849 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10503 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1924_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1931:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9851 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9851 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9851 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10507 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1928_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9853 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9853 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9853 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10511 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1932_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1940:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1936_Y [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9855 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1936_Y [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9855 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1936_Y [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9855 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10515 [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10518 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10515 [5:3] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [7:5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1935_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1944:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9857 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9857 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9857 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10522 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1941_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1948:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9859 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9859 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9859 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10526 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1945_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1952:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9861 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9861 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9861 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10530 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1949_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1956:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9863 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9863 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9863 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10534 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1953_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1960:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9865 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9865 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9865 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10538 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1957_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1964:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9867 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9867 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9867 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10542 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1961_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9869 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9869 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9869 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10546 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1965_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1973:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1969_Y [11:0] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9871 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1969_Y [10:5] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9871 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:204$xor$1969_Y [3:0] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9871 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$10550 [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10553 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$10550 [5:3] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [7:5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1968_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1977:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9873 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9873 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9873 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10557 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1974_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1981:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9875 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9875 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9875 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10561 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1978_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1985:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9877 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9877 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9877 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10565 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1982_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1989:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9879 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9879 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9879 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10569 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1986_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1993:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9881 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9881 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9881 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10573 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1990_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1997:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9883 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9883 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9883 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [13:1]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10577 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [1] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [12:7] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [5:2] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1994_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001:
+      Old ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [12:1] 1'0 }, B={ $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9885 [2] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [11:6] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9885 [1] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [4:1] $flatten\dut.\u_loader.$auto$rtlil.cc:3198:Not$9885 [0] }, Y=$flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [12:0]
+      New ports: A={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$10581 1'1 }, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [12] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [5] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [0] }
+      New connections: { $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$2001_Y [4:1] } = { $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [11:6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1998_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:275$ternary$1659:
+      Old ports: A=4'0101, B=4'1000, Y=$auto$wreduce.cc:514:run$9936 [3:0]
+      New ports: A=2'01, B=2'10, Y={ $auto$wreduce.cc:514:run$9936 [3] $auto$wreduce.cc:514:run$9936 [0] }
+      New connections: $auto$wreduce.cc:514:run$9936 [2:1] = { $auto$wreduce.cc:514:run$9936 [0] 1'0 }
+    Consolidated identical input bits for $pmux cell $flatten\dut.\u_loader.$procmux$3224:
+      Old ports: A=8'00000001, B={ 8'00000000 $flatten\dut.\u_loader.$kpe01_loader.sv:419$add$1843_Y 8'00000101 }, Y=$flatten\dut.\u_loader.$procmux$3224_Y
+      New ports: A=7'0000001, B={ 7'0000000 $auto$opt_expr.cc:232:group_cell_inputs$10665 8'10000011 }, Y={ $flatten\dut.\u_loader.$procmux$3224_Y [7:2] $flatten\dut.\u_loader.$procmux$3224_Y [0] }
+      New connections: $flatten\dut.\u_loader.$procmux$3224_Y [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3547:
+      Old ports: A=\dut.u_loader.data_left, B=$flatten\dut.\u_loader.$kpe01_loader.sv:344$sub$1834_Y, Y=$flatten\dut.\u_loader.$procmux$3547_Y
+      New ports: A=\dut.u_loader.data_left [9:2], B=$flatten\dut.\u_loader.$kpe01_loader.sv:344$sub$1834_Y [9:2], Y=$flatten\dut.\u_loader.$procmux$3547_Y [9:2]
+      New connections: $flatten\dut.\u_loader.$procmux$3547_Y [1:0] = \dut.u_loader.data_left [1:0]
+    Consolidated identical input bits for $pmux cell $flatten\dut.\u_loader.$procmux$3593:
+      Old ports: A=3'000, B=6'010100, Y=$flatten\dut.\u_loader.$procmux$3593_Y
+      New ports: A=2'00, B=4'0110, Y=$flatten\dut.\u_loader.$procmux$3593_Y [2:1]
+      New connections: $flatten\dut.\u_loader.$procmux$3593_Y [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3675:
+      Old ports: A=3'000, B=3'110, Y=$auto$wreduce.cc:514:run$9930 [2:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$9930 [1]
+      New connections: { $auto$wreduce.cc:514:run$9930 [2] $auto$wreduce.cc:514:run$9930 [0] } = { $auto$wreduce.cc:514:run$9930 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3786:
+      Old ports: A=3'110, B=3'000, Y=$flatten\dut.\u_loader.$procmux$3786_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.\u_loader.$procmux$3786_Y [1]
+      New connections: { $flatten\dut.\u_loader.$procmux$3786_Y [2] $flatten\dut.\u_loader.$procmux$3786_Y [0] } = { $flatten\dut.\u_loader.$procmux$3786_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3810:
+      Old ports: A=3'000, B=3'101, Y=$flatten\dut.\u_loader.$procmux$3810_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\dut.\u_loader.$procmux$3810_Y [0]
+      New connections: $flatten\dut.\u_loader.$procmux$3810_Y [2:1] = { $flatten\dut.\u_loader.$procmux$3810_Y [0] 1'0 }
+  Optimizing cells in module \kpe01_top_formal.
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_core.$procmux$8653:
+      Old ports: A=3'001, B=$flatten\dut.\u_core.$procmux$8651_Y, Y=$flatten\dut.\u_core.$procmux$8653_Y
+      New ports: A=1'0, B=$flatten\dut.\u_core.$procmux$8651_Y [2], Y=$flatten\dut.\u_core.$procmux$8653_Y [2]
+      New connections: $flatten\dut.\u_core.$procmux$8653_Y [1:0] = 2'01
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3229:
+      Old ports: A=$flatten\dut.\u_loader.$procmux$3224_Y, B=8'00000001, Y=$flatten\dut.\u_loader.$procmux$3229_Y
+      New ports: A={ $flatten\dut.\u_loader.$procmux$3224_Y [7:2] $flatten\dut.\u_loader.$procmux$3224_Y [0] }, B=7'0000001, Y={ $flatten\dut.\u_loader.$procmux$3229_Y [7:2] $flatten\dut.\u_loader.$procmux$3229_Y [0] }
+      New connections: $flatten\dut.\u_loader.$procmux$3229_Y [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3549:
+      Old ports: A=\dut.u_loader.data_left, B=$flatten\dut.\u_loader.$procmux$3547_Y, Y=$flatten\dut.\u_loader.$procmux$3549_Y
+      New ports: A=\dut.u_loader.data_left [9:2], B=$flatten\dut.\u_loader.$procmux$3547_Y [9:2], Y=$flatten\dut.\u_loader.$procmux$3549_Y [9:2]
+      New connections: $flatten\dut.\u_loader.$procmux$3549_Y [1:0] = \dut.u_loader.data_left [1:0]
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3678:
+      Old ports: A=3'001, B=$auto$wreduce.cc:514:run$9930 [2:0], Y=$auto$wreduce.cc:514:run$9931 [2:0]
+      New ports: A=2'01, B={ $auto$wreduce.cc:514:run$9930 [1] 1'0 }, Y=$auto$wreduce.cc:514:run$9931 [1:0]
+      New connections: $auto$wreduce.cc:514:run$9931 [2] = $auto$wreduce.cc:514:run$9931 [1]
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3789:
+      Old ports: A=$flatten\dut.\u_loader.$procmux$3786_Y, B=3'000, Y=$flatten\dut.\u_loader.$procmux$3789_Y
+      New ports: A=$flatten\dut.\u_loader.$procmux$3786_Y [1], B=1'0, Y=$flatten\dut.\u_loader.$procmux$3789_Y [1]
+      New connections: { $flatten\dut.\u_loader.$procmux$3789_Y [2] $flatten\dut.\u_loader.$procmux$3789_Y [0] } = { $flatten\dut.\u_loader.$procmux$3789_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$procmux$3813:
+      Old ports: A=$flatten\dut.\u_loader.$procmux$3810_Y, B=3'000, Y=$flatten\dut.\u_loader.$procmux$3813_Y
+      New ports: A=$flatten\dut.\u_loader.$procmux$3810_Y [0], B=1'0, Y=$flatten\dut.\u_loader.$procmux$3813_Y [0]
+      New connections: $flatten\dut.\u_loader.$procmux$3813_Y [2:1] = { $flatten\dut.\u_loader.$procmux$3813_Y [0] 1'0 }
+  Optimizing cells in module \kpe01_top_formal.
+Performed a total of 71 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 1426 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 1425 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+6.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $flatten\dut.\u_core.$kpe01_core.sv:335$ternary$1400 in front of them:
+        $flatten\dut.\u_core.$kpe01_core.sv:336$shiftx$1398
+        $flatten\dut.\u_core.$kpe01_core.sv:337$shiftx$1399
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\dut.\u_core.\u_alu.$procmux$8931 in front of them:
+        $flatten\dut.\u_core.\u_alu.$kpe01_alu.sv:14$sub$3
+        $flatten\dut.\u_core.\u_alu.$kpe01_alu.sv:13$add$2
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 1 unused cells and 136 unused wires.
+<suppressed ~3 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+<suppressed ~38 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_top_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1524 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_top_formal.
+    New ctrl vector for $pmux cell $flatten\dut.\u_core.\u_alu.$procmux$8931: { $flatten\dut.\u_core.\u_alu.$procmux$8932_CMP $flatten\dut.\u_core.\u_alu.$procmux$8933_CMP $flatten\dut.\u_core.\u_alu.$procmux$8934_CMP $flatten\dut.\u_core.\u_alu.$procmux$8935_CMP $flatten\dut.\u_core.\u_alu.$procmux$8936_CMP $auto$opt_reduce.cc:137:opt_pmux$10700 }
+    Consolidated identical input bits for $mux cell $flatten\dut.\u_loader.$kpe01_loader.sv:205$ternary$1722:
+      Old ports: A=3'110, B=3'001, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [13] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [1] }
+      New ports: A=2'10, B=2'01, Y={ $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [6] $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [1] }
+      New connections: $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [13] = $flatten\dut.\u_loader.$kpe01_loader.sv:205$shl$1723_Y [6]
+  Optimizing cells in module \kpe01_top_formal.
+Performed a total of 2 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 1419 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 0 unused cells and 17 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_top_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1524 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_top_formal.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 1419 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+
+6.26. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: /tmp/dl/oss/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/tmp/dl/oss/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $logic_not.
+Running "alumacc" on wrapper $extern:wrap:$neg:Y_WIDTH=8:A_WIDTH=8:A_SIGNED=0:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:Y_WIDTH=8:A_WIDTH=8:A_SIGNED=0:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:Y_WIDTH=8:A_WIDTH=8:A_SIGNED=0:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $ne.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=16:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=16:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=16:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $reduce_bool.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=16:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$constmap:9d7c541a436e2c9bb59914d3a53cc61c099f37b0$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 0 of port A: 1'1
+Creating constmapped module `$paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx'.
+
+7.33. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$12203.
+    dead port 2/2 on $mux $procmux$12197.
+    dead port 2/2 on $mux $procmux$12191.
+Removed 3 multiplexer ports.
+<suppressed ~831 debug messages>
+
+7.34. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx.
+<suppressed ~2 debug messages>
+Removed 0 unused cells and 9 unused wires.
+Using template $paramod$constmap:82d13b1faa4b21cb1487e5b4ddefba1164cb15a1$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=3:Y_WIDTH=4:394426c56d1a028ba8fdd5469b163e04011def47.
+Analyzing pattern of constant bits for this cell:
+  Constant input on bit 0 of port A: 1'0
+Creating constmapped module `$paramod$constmap:cb23ccd559697f9549ff9ea9f23b962ee1a41cfe$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx'.
+
+7.37. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$constmap:cb23ccd559697f9549ff9ea9f23b962ee1a41cfe$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$12203.
+    dead port 2/2 on $mux $procmux$12197.
+    dead port 2/2 on $mux $procmux$12191.
+Removed 3 multiplexer ports.
+<suppressed ~56 debug messages>
+
+7.38. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$constmap:cb23ccd559697f9549ff9ea9f23b962ee1a41cfe$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx.
+<suppressed ~6 debug messages>
+Removed 0 unused cells and 13 unused wires.
+Using template $paramod$constmap:cb23ccd559697f9549ff9ea9f23b962ee1a41cfe$paramod$40ccfd5a7f1418017a9af25543d0c43a198b5946\_90_shift_shiftx for cells of type $shift.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=16:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:16279b42aacb7578dbc4491d23e007825b9fd2dc$paramod$e02a20504e61ebe09eb52d686bcb6c2238e4a84f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$constmap:16279b42aacb7578dbc4491d23e007825b9fd2dc$paramod$07b7add2a98e6a8075092e1e89aa3751e6a000b0\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$constmap:274611c13750691db3265e72eed73be4d3e27196$paramod$392ae78f5f1f4043f70e2b17d355d005c70ffff8\_90_shift_shiftx for cells of type $shiftx.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=7:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=7:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=7:B_SIGNED=0:B_WIDTH=7:Y_WIDTH=7:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $pmux.
+Using template $paramod$fd7bfb1a4f3a7c2ac1a35670d0fa64ccc7b91841\_90_alu for cells of type $alu.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using template $paramod$dfca81329cbbac01700318224209a5f2318c7128\_90_alu for cells of type $alu.
+Using template $paramod$a1665ef28c749ebcdbe9aecd466e644647b56463\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_90_alu for cells of type $alu.
+Using template $paramod$a1bc51c02ce12ac21eb18988e83292af48ed7d72\_90_alu for cells of type $alu.
+Using template $paramod$2af30114e9bd4ccb04dad757b3f0a8f6bf0615b0\_90_alu for cells of type $alu.
+Using template $paramod$7a77ea55da18354df8e6d78449c6822120e00d50\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$025d767fc934a3e7d59a671de523743ebaa07759\_90_alu for cells of type $alu.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$403a3c2fa431a154c52a6a5429d7a6260b5d144f\_90_alu for cells of type $alu.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using template $paramod$dbcdc7e8aa1a4080cea2deda6fdc8772064f4d90\_90_alu for cells of type $alu.
+Using template $paramod$8f780356cb6cdb52f6a744190131b65634639c4e\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$cd54e322aa4265ca236096fe4bb634aaec4e39b4\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~4364 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+<suppressed ~5551 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 10426 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9940 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9782 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9740 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9721 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9713 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9703 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9697 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9684 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9676 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9665 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9661 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9656 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9655 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 9654 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+<suppressed ~2316 debug messages>
+Removed a total of 772 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 537 unused cells and 2884 unused wires.
+<suppressed ~538 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \dut.u_core.g_ff_store.u_progmem.mem in module \kpe01_top_formal:
+  created 128 $dff cells and 0 static cells of width 32.
+  read interface: 0 $dff and 127 $mux cells.
+  write interface: 128 write mux blocks.
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29437 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[126][0][0]$29435 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[126][0][0]$29433 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29431 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[125][0][0]$29429 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[125][0][0]$29427 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29425 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[124][0][0]$29423 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[124][0][0]$29421 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29419 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[123][0][0]$29417 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[123][0][0]$29415 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29413 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[122][0][0]$29411 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[122][0][0]$29409 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29407 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[121][0][0]$29405 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[121][0][0]$29403 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29401 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[120][0][0]$29399 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[120][0][0]$29397 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29395 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29393 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[119][0][0]$29391 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[119][0][0]$29389 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29387 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[118][0][0]$29385 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[118][0][0]$29383 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29381 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[117][0][0]$29379 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[117][0][0]$29377 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29375 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[116][0][0]$29373 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[116][0][0]$29371 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29369 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[115][0][0]$29367 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[115][0][0]$29365 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29363 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[114][0][0]$29361 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[114][0][0]$29359 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29357 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[113][0][0]$29355 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[113][0][0]$29353 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29351 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[112][0][0]$29349 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[112][0][0]$29347 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29345 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29343 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[111][0][0]$29341 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[111][0][0]$29339 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29337 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[110][0][0]$29335 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[110][0][0]$29333 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29331 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[109][0][0]$29329 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[109][0][0]$29327 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29325 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[108][0][0]$29323 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[108][0][0]$29321 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29319 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[107][0][0]$29317 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[107][0][0]$29315 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29313 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[106][0][0]$29311 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[106][0][0]$29309 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29307 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[105][0][0]$29305 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[105][0][0]$29303 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29301 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[104][0][0]$29299 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[104][0][0]$29297 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29295 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29293 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[103][0][0]$29291 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[103][0][0]$29289 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29287 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[102][0][0]$29285 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[102][0][0]$29283 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29281 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[101][0][0]$29279 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[101][0][0]$29277 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29275 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[100][0][0]$29273 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[100][0][0]$29271 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29269 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[99][0][0]$29267 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[99][0][0]$29265 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29263 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[98][0][0]$29261 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[98][0][0]$29259 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29257 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[97][0][0]$29255 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[97][0][0]$29253 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29251 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[96][0][0]$29249 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[96][0][0]$29247 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29245 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29243 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29241 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[95][0][0]$29239 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[95][0][0]$29237 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29235 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[94][0][0]$29233 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[94][0][0]$29231 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29229 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[93][0][0]$29227 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[93][0][0]$29225 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29223 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[92][0][0]$29221 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[92][0][0]$29219 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29217 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[91][0][0]$29215 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[91][0][0]$29213 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29211 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[90][0][0]$29209 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[90][0][0]$29207 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29205 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[89][0][0]$29203 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[89][0][0]$29201 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29199 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[88][0][0]$29197 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[88][0][0]$29195 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29193 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29191 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[87][0][0]$29189 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[87][0][0]$29187 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29185 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[86][0][0]$29183 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[86][0][0]$29181 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29179 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[85][0][0]$29177 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[85][0][0]$29175 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29173 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[84][0][0]$29171 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[84][0][0]$29169 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29167 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[83][0][0]$29165 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[83][0][0]$29163 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29161 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[82][0][0]$29159 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[82][0][0]$29157 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29155 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[81][0][0]$29153 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[81][0][0]$29151 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29149 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[80][0][0]$29147 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[80][0][0]$29145 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29143 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29141 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[79][0][0]$29139 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[79][0][0]$29137 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29135 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[78][0][0]$29133 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[78][0][0]$29131 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29129 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[77][0][0]$29127 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[77][0][0]$29125 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29123 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[76][0][0]$29121 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[76][0][0]$29119 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29117 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[75][0][0]$29115 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[75][0][0]$29113 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29111 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[74][0][0]$29109 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[74][0][0]$29107 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29105 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[73][0][0]$29103 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[73][0][0]$29101 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29099 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[72][0][0]$29097 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[72][0][0]$29095 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29093 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29091 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[71][0][0]$29089 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[71][0][0]$29087 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29085 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[70][0][0]$29083 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[70][0][0]$29081 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29079 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[69][0][0]$29077 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[69][0][0]$29075 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29073 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[68][0][0]$29071 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[68][0][0]$29069 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29067 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[67][0][0]$29065 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[67][0][0]$29063 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29061 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[66][0][0]$29059 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[66][0][0]$29057 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29055 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[65][0][0]$29053 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[65][0][0]$29051 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29049 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[64][0][0]$29047 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[64][0][0]$29045 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29043 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29041 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29039 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$29037 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[63][0][0]$29035 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[63][0][0]$29033 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29031 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[62][0][0]$29029 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[62][0][0]$29027 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29025 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[61][0][0]$29023 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[61][0][0]$29021 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29019 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[60][0][0]$29017 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[60][0][0]$29015 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29013 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[59][0][0]$29011 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[59][0][0]$29009 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29007 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[58][0][0]$29005 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[58][0][0]$29003 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$29001 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[57][0][0]$28999 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[57][0][0]$28997 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28995 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[56][0][0]$28993 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[56][0][0]$28991 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28989 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28987 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[55][0][0]$28985 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[55][0][0]$28983 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28981 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[54][0][0]$28979 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[54][0][0]$28977 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28975 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[53][0][0]$28973 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[53][0][0]$28971 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28969 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[52][0][0]$28967 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[52][0][0]$28965 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28963 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[51][0][0]$28961 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[51][0][0]$28959 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28957 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[50][0][0]$28955 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[50][0][0]$28953 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28951 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[49][0][0]$28949 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[49][0][0]$28947 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28945 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[48][0][0]$28943 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[48][0][0]$28941 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28939 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28937 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[47][0][0]$28935 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[47][0][0]$28933 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28931 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[46][0][0]$28929 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[46][0][0]$28927 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28925 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[45][0][0]$28923 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[45][0][0]$28921 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28919 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[44][0][0]$28917 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[44][0][0]$28915 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28913 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[43][0][0]$28911 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[43][0][0]$28909 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28907 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[42][0][0]$28905 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[42][0][0]$28903 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28901 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[41][0][0]$28899 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[41][0][0]$28897 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28895 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[40][0][0]$28893 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[40][0][0]$28891 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28889 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28887 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[39][0][0]$28885 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[39][0][0]$28883 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28881 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[38][0][0]$28879 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[38][0][0]$28877 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28875 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[37][0][0]$28873 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[37][0][0]$28871 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28869 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[36][0][0]$28867 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[36][0][0]$28865 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28863 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[35][0][0]$28861 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[35][0][0]$28859 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28857 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[34][0][0]$28855 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[34][0][0]$28853 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28851 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[33][0][0]$28849 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[33][0][0]$28847 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28845 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[32][0][0]$28843 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[32][0][0]$28841 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28839 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28837 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28835 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28833 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[31][0][0]$28831 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[31][0][0]$28829 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28827 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[30][0][0]$28825 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[30][0][0]$28823 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28821 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[29][0][0]$28819 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[29][0][0]$28817 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28815 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[28][0][0]$28813 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[28][0][0]$28811 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28809 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[27][0][0]$28807 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[27][0][0]$28805 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28803 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[26][0][0]$28801 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[26][0][0]$28799 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28797 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[25][0][0]$28795 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[25][0][0]$28793 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28791 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[24][0][0]$28789 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[24][0][0]$28787 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28785 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28783 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28781 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[23][0][0]$28779 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[23][0][0]$28777 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28775 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[22][0][0]$28773 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[22][0][0]$28771 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28769 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[21][0][0]$28767 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[21][0][0]$28765 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28763 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[20][0][0]$28761 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[20][0][0]$28759 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28757 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[19][0][0]$28755 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[19][0][0]$28753 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28751 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[18][0][0]$28749 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[18][0][0]$28747 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28745 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[17][0][0]$28743 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[17][0][0]$28741 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28739 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[16][0][0]$28737 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[16][0][0]$28735 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28733 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28731 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28729 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28727 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[15][0][0]$28725 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[15][0][0]$28723 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28721 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[14][0][0]$28719 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[14][0][0]$28717 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28715 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[13][0][0]$28713 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[13][0][0]$28711 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28709 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[12][0][0]$28707 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[12][0][0]$28705 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28703 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[11][0][0]$28701 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[11][0][0]$28699 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28697 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[10][0][0]$28695 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[10][0][0]$28693 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28691 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[9][0][0]$28689 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[9][0][0]$28687 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28685 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[8][0][0]$28683 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[8][0][0]$28681 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28679 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28677 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28675 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28673 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[7][0][0]$28671 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[7][0][0]$28669 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28667 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28665 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[6][0][0]$28663 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[6][0][0]$28661 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28659 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28657 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28655 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[5][0][0]$28653 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[5][0][0]$28651 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28649 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28647 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[4][0][0]$28645 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[4][0][0]$28643 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28641 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28639 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28637 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28635 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[3][0][0]$28633 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[3][0][0]$28631 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28629 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28627 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[2][0][0]$28625 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[2][0][0]$28623 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28621 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28619 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28617 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28615 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[1][0][0]$28613 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[1][0][0]$28611 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28609 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28607 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28605 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[0][0][0]$28603 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[0][0][0]$28601 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28599 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28597 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28595 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28593 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28591 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28589 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28587 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28585 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28583 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:100:addr_decode$28581 ($and).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28579 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28577 ($eq).
+Mapping kpe01_top_formal.$auto$memory_map.cc:95:addr_decode$28575 ($eq).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][63]$28572 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][62]$28569 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][61]$28566 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][60]$28563 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][59]$28560 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][58]$28557 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][57]$28554 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][56]$28551 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][55]$28548 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][54]$28545 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][53]$28542 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][52]$28539 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][51]$28536 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][50]$28533 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][49]$28530 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][48]$28527 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][47]$28524 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][46]$28521 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][45]$28518 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][44]$28515 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][43]$28512 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][42]$28509 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][41]$28506 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][40]$28503 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][39]$28500 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][38]$28497 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][37]$28494 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][36]$28491 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][35]$28488 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][34]$28485 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][33]$28482 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][32]$28479 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][31]$28476 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][30]$28473 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][29]$28470 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][28]$28467 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][27]$28464 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][26]$28461 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][25]$28458 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][24]$28455 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][23]$28452 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][22]$28449 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][21]$28446 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][20]$28443 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][19]$28440 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][18]$28437 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][17]$28434 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][16]$28431 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][15]$28428 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][14]$28425 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][13]$28422 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][12]$28419 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][11]$28416 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][10]$28413 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][9]$28410 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][8]$28407 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][7]$28404 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][6]$28401 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][5]$28398 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][4]$28395 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][3]$28392 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][2]$28389 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][1]$28386 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][6][0]$28383 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][31]$28380 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][30]$28377 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][29]$28374 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][28]$28371 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][27]$28368 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][26]$28365 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][25]$28362 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][24]$28359 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][23]$28356 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][22]$28353 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][21]$28350 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][20]$28347 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][19]$28344 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][18]$28341 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][17]$28338 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][16]$28335 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][15]$28332 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][14]$28329 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][13]$28326 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][12]$28323 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][11]$28320 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][10]$28317 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][9]$28314 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][8]$28311 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][7]$28308 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][6]$28305 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][5]$28302 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][4]$28299 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][3]$28296 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][2]$28293 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][1]$28290 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][5][0]$28287 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][15]$28284 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][14]$28281 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][13]$28278 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][12]$28275 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][11]$28272 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][10]$28269 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][9]$28266 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][8]$28263 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][7]$28260 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][6]$28257 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][5]$28254 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][4]$28251 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][3]$28248 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][2]$28245 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][1]$28242 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][4][0]$28239 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][7]$28236 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][6]$28233 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][5]$28230 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][4]$28227 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][3]$28224 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][2]$28221 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][1]$28218 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][3][0]$28215 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][2][3]$28212 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][2][2]$28209 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][2][1]$28206 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][2][0]$28203 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][1][1]$28200 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][1][0]$28197 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$rdmux[0][0][0]$28194 ($mux).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wren[127][0][0]$29439 ($and).
+Mapping kpe01_top_formal.$memory\dut.u_core.g_ff_store.u_progmem.mem$wrmux[127][0][0]$29441 ($mux).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing AIGMAP pass (map logic to AIG).
+Module kpe01_top_formal: replaced 14688 cells with 98289 new cells, skipped 3036 cells.
+  replaced 3 cell types:
+   12856 $_MUX_
+    1509 $_OR_
+     323 $_XOR_
+  not replaced 8 cell types:
+    1836 $_AND_
+     545 $_FF_
+     469 $_NOT_
+     128 $anyinit
+      48 $anyseq
+       4 $assert
+       1 $assume
+       5 $scopeinfo
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 0 unused cells and 3313 unused wires.
+<suppressed ~1 debug messages>
+
+15. Printing statistics.
+
+=== kpe01_top_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    99744 wires
+   107072 wire bits
+      406 public wires
+     6307 public wire bits
+        1 ports
+        1 port bits
+   101325 cells
+    42882   $_AND_
+      545   $_FF_
+    57712   $_NOT_
+      128   $anyinit
+       48   $anyseq
+        4   $assert
+        1   $assume
+        5   $scopeinfo
+
+16. Executing AIGER backend.
+Warning: Treating undriven bit kpe01_top_formal.\clk like $anyseq.
+Warning: Treating a total of 1 undriven bits in kpe01_top_formal like $anyseq.
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: 5395ab6c7f, time: 1.16s, user: 1.10s, system: 0.05s, MEM: 134.79 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 42% 13x opt_clean (0 sec), 14% 33x opt_expr (0 sec), ...

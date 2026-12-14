@@ -1,7 +1,0 @@
-Elapsed clock time [H:MM:SS (secs)]: 0:00:03 (3)
-Elapsed process time [H:MM:SS (secs)]: 0:00:03 (3)
-engine_0 (smtbmc) returned pass for basecase
-engine_0 (smtbmc) returned FAIL for induction
-counterexample trace [induction]: engine_0/trace_induct.vcd
-counterexample trace [induction]: engine_0/trace_induct.yw
-  failed assertion kpe01_top_formal.a_open_drain_never_high at kpe01_top_formal.sv:72.7-72.82
