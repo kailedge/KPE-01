@@ -67,3 +67,8 @@ jobs:
           submodules: recursive
       - name: Build docs
         uses: TinyTapeout/tt-gds-action/docs@ttihp27a
+        with:
+          # The action defaults to sky130A. Left alone it would check this
+          # design's info.yaml against the wrong PDK, so the datasheet job would
+          # be testing a rule set that does not apply to this shuttle.
+          pdk: ihp-sg13cmos5l

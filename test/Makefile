@@ -12,6 +12,8 @@ FST ?= -fst
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
 
+# Bare filenames: the flow joins these with src_dir, so a "src/" prefix here
+# would resolve to src/src/ and the tool reports the file as missing.
 PROJECT_SOURCES = \
 	kpe01_pkg.sv \
 	kpe01_alu.sv \

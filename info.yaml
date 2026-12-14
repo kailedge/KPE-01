@@ -16,14 +16,14 @@ project:
   top_module: "tt_um_kpe01"
 
   source_files:
-    - "src/kpe01_pkg.sv"
-    - "src/kpe01_alu.sv"
-    - "src/kpe01_progmem_ff.sv"
-    - "src/kpe01_progmem_sram.sv"
-    - "src/kpe01_core.sv"
-    - "src/kpe01_loader.sv"
-    - "src/kpe01_top.sv"
-    - "src/tt_um_kpe01.sv"
+    - "kpe01_pkg.sv"
+    - "kpe01_alu.sv"
+    - "kpe01_progmem_ff.sv"
+    - "kpe01_progmem_sram.sv"
+    - "kpe01_core.sv"
+    - "kpe01_loader.sv"
+    - "kpe01_top.sv"
+    - "tt_um_kpe01.sv"
 
 # Pinout: see docs/loader-protocol.md and docs/integration-notes.md.
 # In configuration mode (cfg_n low through reset) uio[0]=cfg_n, uio[1]=sck,
