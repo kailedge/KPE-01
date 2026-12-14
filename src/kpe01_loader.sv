@@ -67,7 +67,14 @@ module kpe01_loader #(
   // ---- frame state -----------------------------------------------------
   typedef enum logic [2:0] {
     S_OPCODE = 3'd0, S_PAY = 3'd1, S_DATA = 3'd2,
-    S_CRC = 3'd3, S_EXEC = 3'd4, S_WALK = 3'd5
+    S_CRC = 3'd3, S_EXEC = 3'd4, S_WALK = 3'd5,
+    // S_COMMIT_ACK owns the ACK of a successful COMMIT end to end: it arms the
+    // reply, waits for the byte to be loaded at a boundary, counts that
+    // transfer's eight falling edges, and only then releases configuration mode.
+    // Releasing from a flag plus tx_done made the release depend on how long
+    // the walk took, which is how a program of 11 words ended up with no ACK on
+    // the wire at all.
+    S_COMMIT_ACK = 3'd6
   } lstate_t;
   lstate_t st;
 
@@ -96,7 +103,8 @@ module kpe01_loader #(
   logic [7:0]  reply_left;
   localparam int unsigned GAPW = $clog2(GAP);
   logic [GAPW-1:0] gap_cnt;
-  logic        commit_ready, commit_last_byte;
+  logic        ack_armed, ack_in_flight;
+  logic [2:0]  ack_falls;
 `ifdef KPE_DEBUG_PORTS
   logic [7:0]  dbg_tx_last;
   logic [7:0]  dbg_sckcnt, dbg_txcnt;
@@ -212,22 +220,13 @@ module kpe01_loader #(
       prog_valid_words <= '0; prog_start <= 1'b0;
       prog_rsel <= 1'b0; prog_raddr <= '0; configured <= 1'b0;
       gap_cnt <= '0; write_count <= 8'd0; ack_first <= 1'b0;
-      commit_ready <= 1'b0; commit_last_byte <= 1'b0;
+      ack_armed <= 1'b0; ack_in_flight <= 1'b0; ack_falls <= 3'd0;
       for (k = 0; k < 4; k = k + 1) pay_buf[k] <= 8'h00;
       for (k = 0; k < 3; k = k + 1) word_buf[k] <= 8'h00;
     end else begin
       prog_we <= 1'b0;
       prog_start <= 1'b0;
       if (prog_we) write_count <= write_count + 8'd1;
-      // A COMMIT that passes cannot drop cfg_mode until its ACK has actually
-      // been clocked out: dropping cfg_mode first hands the pads to the core
-      // and the host never sees the answer.
-      if (commit_last_byte && tx_done) begin
-        configured      <= 1'b1;
-        prog_start      <= 1'b1;
-        commit_last_byte <= 1'b0;
-        commit_ready    <= 1'b0;
-      end
 
       // Byte boundary: the shifter has just loaded the byte for the next
       // transfer, so advance the reply bookkeeping for the byte that left.
@@ -248,7 +247,9 @@ module kpe01_loader #(
             end
           end
           if (reply_left == 8'd1) begin
-            if (commit_ready) commit_last_byte <= 1'b1;
+            // The ACK for a commit has just been loaded: its transfer starts
+            // now, and S_COMMIT_ACK counts it out.
+            if (st == S_COMMIT_ACK) ack_in_flight <= 1'b1;
             reply_kind <= 2'd0;
             // Only the readback stream drives prog_rsel. Clearing it here for
             // any reply dropped prog_rsel out from under the commit walk, which
@@ -435,6 +436,23 @@ module kpe01_loader #(
             end
           end
 
+          S_COMMIT_ACK: begin
+            if (!ack_armed) begin
+              reply_kind <= 2'd1;
+              reply_left <= 8'd1;
+              ack_first  <= 1'b1;
+              ack_armed  <= 1'b1;
+            end else if (ack_in_flight && sck_fall) begin
+              if (ack_falls == 3'd7) begin
+                configured <= 1'b1;
+                prog_start <= 1'b1;
+                st <= S_OPCODE;
+              end else begin
+                ack_falls <= ack_falls + 3'd1;
+              end
+            end
+          end
+
           S_WALK: begin
             if (rb_word < commit_len) begin
               prog_raddr <= rb_word[PCW-1:0] + 1'b1;
@@ -444,18 +462,18 @@ module kpe01_loader #(
               rb_word <= rb_word + 8'd1;
             end else begin
               prog_rsel <= 1'b0;
-              st <= S_OPCODE;
-              reply_kind <= 2'd1;
-              reply_left <= 8'd1;
-              ack_first  <= 1'b1;
+              st <= S_OPCODE;   // failure paths answer from S_OPCODE
               if (commit_len == 8'd0 || commit_len > DEPTH8 || pay_buf[1] != 8'd0) begin
                 err_code <= 8'h02; err_sticky <= 1'b1;
+                reply_kind <= 2'd1; reply_left <= 8'd1; ack_first <= 1'b1;
               end else if (crc_calc != commit_want) begin
                 err_code <= 8'h03; err_sticky <= 1'b1;
+                reply_kind <= 2'd1; reply_left <= 8'd1; ack_first <= 1'b1;
               end else begin
                 prog_valid_words <= commit_len;
-                configured <= 1'b1;
-                prog_start <= 1'b1;      // COMMIT also starts the program
+                // S_COMMIT_ACK owns the ACK and the release of cfg_mode, so the
+                // release cannot depend on how long the walk took.
+                st <= S_COMMIT_ACK;
               end
             end
           end

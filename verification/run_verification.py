@@ -33,6 +33,19 @@ SIM = os.environ.get("KPE_SIM", os.path.join(ROOT, "build", "kpe01_sim"))
 VSIM = os.environ.get("KPE_VSIM", os.path.join(ROOT, "build", "vobj", "kpe01_tb_verilator"))
 MODEL = os.path.join(ROOT, "reference", "kpe01_reference.lisp")
 BUILD = os.path.join(ROOT, "build")
+CAPTURE = os.path.join(BUILD, "kpe01_capture")
+LEN_SWEEP = os.path.join(BUILD, "kpe01_len_sweep")
+# name, source, cycles to capture, checker script, checker mode, checker args.
+# mode "csv" hands the checker a capture the suite already made; mode "capture"
+# lets the checker run the capture itself because it must also build the input
+# waveform the program receives.
+PROTOCOL = [
+    ("uart_tx", "programs/uart_tx.kpe", 200000, "verification/protocol/uart_tx_check.py", "csv", ["0xA5"]),
+    ("uart_rx", "programs/uart_rx.kpe", 200000, "verification/protocol/uart_rx_check.py", "capture", ["0xA5"]),
+    ("spi_master", "programs/spi_master.kpe", 200000, "verification/protocol/spi_master_check.py", "capture", ["0xA5", "0x3C"]),
+    ("i2c_master", "programs/i2c_master.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5"]),
+]
+LEN_SWEEP_V = os.path.join(BUILD, "vobj_sweep", "kpe01_len_sweep_verilator")
 
 FIELDS = ["pc", "regs", "z", "out", "bout", "oe", "od", "halted", "error", "state", "wd"]
 
@@ -438,6 +451,61 @@ def main():
             if d:
                 v_failures.append((d0, d))
 
+    # ---- protocol programs: assemble, run, decode the waveform ----
+    # A program that assembles is not a program that works. Each of these is
+    # loaded through the real frame, run on the real RTL, captured cycle by
+    # cycle, and decoded by a checker that measures the waveform against the
+    # arithmetic in docs/protocol-programs.md.
+    proto_failures = []
+    proto_ran = 0
+    for name, kpe, cycles, checker, mode, extra in PROTOCOL:
+        if not os.path.exists(os.path.join(ROOT, kpe)):
+            continue
+        hexf = os.path.join(BUILD, "proto_%s.hex" % name)
+        csvf = os.path.join(BUILD, "proto_%s.csv" % name)
+        r = subprocess.run([KPEASM, os.path.join(ROOT, kpe), hexf], capture_output=True, text=True)
+        if r.returncode != 0:
+            proto_failures.append((name, "assemble failed: %s" % (r.stderr.strip() or r.stdout.strip())))
+            continue
+        if mode == "capture":
+            # The checker drives the capture itself, because it has to build the
+            # input waveform (a UART frame) that the program under test receives.
+            argv = [CAPTURE, hexf, csvf, str(cycles)] + extra
+        else:
+            r = subprocess.run([CAPTURE, hexf, csvf, str(cycles)], capture_output=True, text=True)
+            if r.returncode != 0:
+                proto_failures.append((name, "capture failed: %s" % (r.stderr.strip() or r.stdout.strip())))
+                continue
+            argv = [csvf] + extra
+        r = subprocess.run([sys.executable, os.path.join(ROOT, checker)] + argv,
+                           capture_output=True, text=True)
+        proto_ran += 1
+        if r.returncode != 0:
+            proto_failures.append((name, (r.stdout + r.stderr).strip()))
+        else:
+            print("PROTOCOL %s: %s" % (name, [l.strip() for l in r.stdout.splitlines() if l.strip()][-1]))
+
+    # ---- commit-length sweep, both simulators ----
+    # A commit ACK that only reaches the host for short programs was a real
+    # defect here, so every length from 1 to 32 words is committed through the
+    # real frame on every run, in both simulators. The harness also fails if the
+    # pads change owner mid-transfer or if configuration mode is never released.
+    sweep_failures = []
+    sweep_runs = 0
+    for label, exe in (("cxxrtl", LEN_SWEEP), ("verilator", LEN_SWEEP_V)):
+        if not (exe and os.path.exists(exe)):
+            if label == "verilator":
+                continue
+            sweep_failures.append((label, "binary missing: %s" % exe))
+            continue
+        sweep_runs += 1
+        r = subprocess.run([exe, "32"], capture_output=True, text=True)
+        if r.returncode != 0:
+            sweep_failures.append((label, (r.stderr.strip() or r.stdout.strip())))
+        else:
+            last = [l for l in r.stdout.strip().splitlines() if l.strip()]
+            print("LEN SWEEP %s: %s" % (label, last[-1] if last else "no output"))
+
     # ---- report ----
     d_checks = sum(len(t["checks"]) for t, _ in cases)
     print()
@@ -464,7 +532,17 @@ def main():
     else:
         print("VERILATOR: not run (binary absent or --no-verilator)")
 
+    print("PROTOCOL PROGRAMS: %d run, %d failures" % (proto_ran, len(proto_failures)))
+    for name, msg in proto_failures:
+        print("  FAIL %s: %s" % (name, msg))
+    print("LEN SWEEP: %d simulator(s), 32 lengths each, %d failures"
+          % (sweep_runs, len(sweep_failures)))
+    for lbl, msg in sweep_failures:
+        print("  FAIL %s: %s" % (lbl, msg))
+
     summary = dict(
+        protocol_runs=proto_ran, protocol_failures=len(proto_failures),
+        len_sweep_runs=sweep_runs, len_sweep_failures=len(sweep_failures),
         directed_cases=len(cases), directed_assertions=d_checks,
         directed_failures=len(directed_failures),
         model_cases=len(cases), model_failures=len(model_failures),
@@ -481,7 +559,8 @@ def main():
     with open(os.path.join(BUILD, "verification_summary.json"), "w") as f:
         json.dump(summary, f, indent=2)
 
-    ok = not (directed_failures or model_failures or random_failures or v_failures)
+    ok = not (directed_failures or model_failures or random_failures or v_failures
+              or sweep_failures or proto_failures)
     print()
     print("RESULT: %s" % ("ALL PASS" if ok else "FAILURES PRESENT"))
     return 0 if ok else 1
