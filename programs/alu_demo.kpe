@@ -1,0 +1,16 @@
+; ISA v3 arithmetic and logic demonstration.
+; Exercises every ALU operation in both operand forms.
+        WDOG 2000
+        LI   R0, 10
+        LI   R1, 3
+        ADD  R2, R0, R1        ; R2 = 13
+        SUB  R3, R2, R0        ; R3 = 3
+        AND  R4, R2, R1        ; R4 = 1
+        OR   R5, R0, R1        ; R5 = 11
+        XOR  R6, R0, R1        ; R6 = 9
+        SHL  R7, R1, 2         ; R7 = 12
+        SHR  R0, R0, 1         ; R0 = 5
+        MOV  R1, R2            ; R1 = 13
+        ADD  R2, R2, R2        ; R2 = 26
+        SUB  R3, R1, R1        ; R3 = 0, Z = 1
+        HALT

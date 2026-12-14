@@ -1,0 +1,69 @@
+# Tiny Tapeout hardening and precheck for KPE-01.
+#
+# Action tag and pdk input must match the shuttle. This design targets the
+# March 2027 CMOS5L shuttle, so the tag is the IHP one (ttihp27a, which Jane
+# Street names explicitly) and pdk is ihp-sg13cmos5l. The sky130 template's
+# ttsky27a / sky130A pair would harden this design with the wrong PDK.
+#
+# NOT YET RUN. See docs/precheck-plan.md for what each job will do and what is
+# expected to fail on the first attempt.
+name: gds
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  gds:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Build GDS
+        uses: TinyTapeout/tt-gds-action@ttihp27a
+        with:
+          pdk: ihp-sg13cmos5l
+
+  precheck:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Run Tiny Tapeout Precheck
+        uses: TinyTapeout/tt-gds-action/precheck@ttihp27a
+
+  gl_test:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: GL test
+        uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
+
+  viewer:
+    needs: gds
+    runs-on: ubuntu-26.04
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Viewer
+        uses: TinyTapeout/tt-gds-action/viewer@ttihp27a
+
+  docs:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Build docs
+        uses: TinyTapeout/tt-gds-action/docs@ttihp27a

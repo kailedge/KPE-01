@@ -1,0 +1,23 @@
+{
+  "//": "LibreLane overrides for KPE-01. The Tiny Tapeout action supplies the rest",
+  "//": "(DIE_AREA, FP_DEF_TEMPLATE, CLOCK_PORT, VDD/GND pins, RT_MAX_LAYER) itself",
+
+  "//": "CLOCK_PERIOD is in nanoseconds. The template default is 20 ns (50 MHz).",
+  "//": "This design's info.yaml claims clock_hz 60000000, so the flow must time it",
+  "//": "at 60 MHz or the datasheet would claim a clock that was never checked.",
+  "//": "60 MHz = 16.666... ns; 16.67 is used so the flow is never asked for a",
+  "//": "period shorter than the claim.",
+  "//": "FALLBACK: if this does not close, set 20 here AND change clock_hz in",
+  "//": "info.yaml to 50000000. Never leave the two disagreeing.",
+  "CLOCK_PERIOD": 16.67,
+
+  "//": "Placement density. Measured cell area is 385,084 um2 against a ~1,201,676",
+  "//": "um2 placeable core (32%), so the 60% template default has room. Raise",
+  "//": "toward 70-80 only if global placement fails with GPL-0302.",
+  "PL_TARGET_DENSITY_PCT": 60,
+
+  "//": "Keep the linter on. The RTL is clean under verilator --lint-only -Wall",
+  "//": "for both the submission and the debug build.",
+  "RUN_LINTER": 1,
+  "LINTER_INCLUDE_PDK_MODELS": 1
+}

@@ -1,0 +1,31 @@
+# Build outputs. Nothing here is source, and nothing here should be committed:
+# a repository that ships a stale simulation binary invites someone to run it
+# instead of rebuilding.
+build/
+obj_dir/
+*.o
+*.a
+*.so
+*.d
+*.vvp
+*.vcd
+*.fst
+
+# OCaml build products. The assembler is built from source by `make -C ocaml`;
+# the binary is not source.
+ocaml/_build/
+ocaml/*.cmi
+ocaml/*.cmo
+ocaml/*.cmx
+ocaml/*.cma
+ocaml/*.cmxa
+ocaml/kpeasm
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor and OS noise
+.DS_Store
+*.swp
+*~

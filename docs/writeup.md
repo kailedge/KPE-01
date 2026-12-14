@@ -1,0 +1,186 @@
+# KPE-01: submission write-up
+
+**Draft.** The AI-use disclosure in section 8 is a placeholder for the author's
+own words and must be approved word for word before this is published.
+
+---
+
+## 1. What this is
+
+KPE-01 is a programmable protocol emulator. Rather than implementing one
+protocol in silicon, it runs a program that drives pins, samples pins, waits for
+edges with a timeout, and branches. A new protocol is a new program, loaded over
+a serial frame at power-up.
+
+The design target is IHP SG13G2, 8x4 Tiny Tapeout tiles, 60 MHz.
+
+The problem it addresses: a fixed-function protocol block is obsolete the moment
+the protocol revision changes. A sequencer with enough pin control to express the
+timing of a protocol is reusable, and the cost of a new protocol becomes a
+program rather than a new chip.
+
+## 2. Architecture
+
+```
+  ui_in[7:0] ──► synchronisers ──► edge detect ──┐
+                                                 ▼
+  uio[7:0]  ◄─► pad mux ◄──────────────► core (sequencer + ALU + watchdog)
+                        │                        │
+                        │                        ▼
+                        │                 program store 128 x 32
+                        │                        ▲
+                        └──► loader ◄────────────┘
+                              uio[3:0] in configuration mode
+```
+
+- **Program store**: 128 words of 32 bits, flip-flop based. A single read port is
+  shared between the core's fetch and the loader's readback, selected by
+  `prog_rsel`.
+- **Core**: 7-bit PC, 8-bit ALU, pin drive/sample, edge detection with timeout,
+  branch, and a runtime watchdog.
+- **Loader**: a byte-oriented serial frame engine with CRC-16-CCITT, a staging
+  buffer and a commit step that checksums the whole image before starting it.
+- **Pad mux**: in configuration mode the pads belong to the loader; after COMMIT
+  they belong to the core.
+
+## 3. ISA v3
+
+16-bit instructions. Highlights:
+
+- An 8-bit ALU with register-register (opcode 12) and register-immediate
+  (opcode 13) forms.
+- `DRIVE` for dedicated outputs and bidirectional pads, `PIN_MODE` for pad
+  direction and open-drain, `SAMPLE` and `WAIT_EDGE` with a timeout count.
+- A runtime watchdog load (opcode 14), so a protocol wait can be longer than any
+  compile-time constant.
+
+Full encoding and semantics: `docs/isa.md`.
+
+## 4. The loader protocol
+
+A full-duplex frame protocol. Every transfer sends one byte and returns one byte,
+so the reply to command N is clocked out during the transfer that carries command
+N+1. There is no separate reply phase and no discard counter, which removes an
+entire class of framing-alignment bug.
+
+Commands: `MAGIC`, `LOAD`, `COMMIT`, `START`, `READBACK`, `STATUS`, `RESET`, and
+`IDLE` (`0xFF`, a bare byte carrying no payload and no checksum).
+
+Three decisions shape it:
+
+- **COMMIT also starts the program.** START remains as a separate command that
+  restarts from address zero.
+- **READBACK reads the staged words before COMMIT.** The core is held stopped
+  for the whole of configuration, so a LOAD cannot disturb a running program.
+- **The magic frame is required in addition to `cfg_n`.** A floating pad at
+  power-up cannot wedge the part in configuration mode.
+
+Reply timing is a contract, not a race: a reply is queued when the command
+completes, the shifter loads the next queued byte at the next byte boundary, and
+the host reads it on the following transfer. Because a byte is only ever loaded
+at a boundary, an idle transfer can only ever return `0xFF`.
+
+Error codes: 1 bad opcode, 2 bad length, 3 CRC mismatch, 4 address out of range,
+5 frame timeout, 6 magic frame required, 8 incomplete LOAD payload. Error 7 was
+removed because it cannot occur: the loader waits in its data state for the
+bytes it was promised, so a short frame times out there and is reported as 8.
+
+Full detail: `docs/loader-protocol.md`.
+
+## 5. Verification
+
+Three independent descriptions of the same behaviour:
+
+1. the RTL,
+2. an independent Common Lisp reference model of the ISA, sharing no code with
+   the RTL,
+3. two independent simulators, Yosys CXXRTL and Verilator.
+
+and two independently written harnesses for the loader.
+
+```
+Core differential suite
+  DIRECTED:            38 cases, 106 explicit assertions, 0 failures
+  DIRECTED vs MODEL:   38 cases compared,                0 failures
+  RANDOM DIFFERENTIAL: 300 cases, 61,680 cycles, 11 fields per cycle, 0 failures
+  VERILATOR vs CXXRTL: 338 cases compared,               0 failures
+
+Loader loopback (both simulators, separate drivers)
+  magic frame accepted
+  deliberately short frame: reports error 8, recovers, answers the next command
+  LOAD of a 9-word program, both chunks accepted
+  READBACK matches the assembled program before COMMIT
+  STATUS: no error, not configured, before COMMIT
+  COMMIT accepted the program and left configuration mode
+  the loaded program drove a dedicated uo_out pin
+  the loaded program drove a bidirectional uio pad
+```
+
+The loader loopback is a real end-to-end test: it assembles a program with the
+OCaml assembler, loads it over the serial frame into a simulated part, reads it
+back, commits it, and then checks that the running program toggles both a
+dedicated output and a bidirectional pad. The pin waveform is printed as it runs.
+
+A note on method: three defects in this project were found only because the
+harness asserted that a signal actually moved. A trace that never changes reads
+as "stuck", not as "fine", and an assertion aimed at the wrong pin looks like
+coverage. Two of the defects were in the harness rather than the RTL, which is
+the expected ratio and the reason the two drivers are written independently.
+
+## 6. Measured results
+
+SG13G2 typical, 1.20 V, 25 C, `abc` against the IHP standard-cell liberty.
+Synthesis numbers, not placed-and-routed.
+
+| Block | Area (um2) |
+|---|---:|
+| `kpe01_top` wrapper | 355.6 |
+| `kpe01_loader` | 31,454.9 |
+| `kpe01_core` | 27,462.3 |
+| `kpe01_alu` | 1,897.7 |
+| `kpe01_progmem` (128x32 flip-flops) | 323,913.3 |
+| **Total** | **385,083.8** |
+
+The flip-flop program store is 84% of the design. The measured alternative is the
+`RM_IHPSG13_1P_256x32` SRAM macro at 49,488.5 um2, which would bring the total to
+roughly 110,800 um2, a 3.5x reduction. See `docs/memory-decision.md`.
+
+No timing analysis has been run and no timing closure is claimed. The open
+toolchain used here contains no static timing analyser.
+
+## 7. What is not done
+
+- No GDS, no Tiny Tapeout precheck run. `docs/precheck-plan.md` states exactly
+  what the first run executes and what would make it fail.
+- No static timing analysis.
+- The SRAM macro is measured but not integrated.
+- No board bring-up and no physical host driver.
+
+## 8. AI-use disclosure
+
+**DRAFT. This section must be replaced or approved word for word by the author
+before publication. It is a public claim about his work, and no one else should
+be putting those words in his mouth.**
+
+Draft text for consideration:
+
+> This project was built with substantial AI assistance, and I want to be
+> specific about what that means rather than leave it as a footnote. The RTL, the
+> OCaml assembler, the Common Lisp reference model, the verification harnesses
+> and the documentation were largely written by an AI assistant working under my
+> direction, from my design decisions and my specifications. I set the
+> architecture, the ISA, the loader protocol and the memory trade-off, reviewed
+> the work, and decided what counted as done. The verification results in this
+> document are produced by running the code in this repository, and every number
+> quoted here can be reproduced by the commands in the README. Where the design
+> is not verified, this document says so.
+
+Open questions for the author before this ships:
+
+1. Is "largely written by an AI assistant working under my direction" accurate
+   for how he wants it characterised, or does he want it stronger or more
+   specific?
+2. Does the competition's rules require a particular form of disclosure, a
+   named tool, or a statement in a specific place? That should be checked
+   against the current rules rather than assumed.
+3. Does he want to name the tooling, or describe it generically?
