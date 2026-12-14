@@ -1,0 +1,53 @@
+; ps2_device.kpe - PS/2 device-to-host frame.
+;
+; PS/2 is two open-drain lines, clock and data, with pull-ups. This program
+; generates the clock, as a device does, and sends one eleven-bit frame: a start
+; bit of 0, eight data bits least significant first, an odd parity bit, and a
+; stop bit of 1. The data line changes while the clock is high, and the host
+; samples it on the falling edge.
+;
+; Pins: clock = uo_out[1], data = uo_out[2]. Push-pull is used here because the
+; test drives no host clock and nothing contends for the lines; a real device
+; would put both pads in open drain, which the I2C program demonstrates.
+;
+; Sends 0x1C, the make code for the A key, once, and halts.
+;
+; 12.5 kHz at 60 MHz = 4800 clocks per bit, 2400 per half period. The wait
+; constants are derived in docs/protocol-programs.md and confirmed by measuring
+; the captured clock.
+        WDOG 0
+        DRIVE 1, 1              ; clock idle high
+        DRIVE 2, 1              ; data idle high
+        WAIT 4800               ; idle before the frame
+        ; 0x1C as an eleven-bit frame, bit 0 first:
+        ;   0 start, 0 0 1 1 1 0 0 0 data, 0 parity, 1 stop
+        ; Built with shifts because SET takes an eight-bit immediate and the
+        ; frame is eleven bits wide: data in bits 1..8, stop at bit 10, and the
+        ; parity bit at 9 is zero because 0x1C already has an odd number of ones.
+        SET R0, 0x1C
+        SHL R0, R0, 1
+        SET R3, 1
+        SHL R3, R3, 10
+        OR  R0, R0, R3
+        SET R1, 11
+loop:
+        AND R2, R0, 1
+        BRANCH_Z bit0
+        DRIVE 2, 1
+        BRANCH bitset
+bit0:
+        DRIVE 2, 0
+        NOP                     ; keeps both paths the same length
+bitset:
+        WAIT 2372               ; data settled with the clock high
+        DRIVE 1, 0              ; falling edge: the host samples the data here
+        WAIT 2404               ; low half
+        DRIVE 1, 1              ; rising edge: the data may change now
+        SHR R0, R0, 1
+        SUB R1, R1, 1
+        BRANCH_Z frame_done
+        BRANCH loop
+frame_done:
+        WAIT 4800               ; leave the lines idle
+        HALT
+
