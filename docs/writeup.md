@@ -282,6 +282,10 @@ toolchain used here contains no static timing analyser.
 - No GDS, no Tiny Tapeout precheck run. `docs/precheck-plan.md` states exactly
   what the first run executes and what would make it fail.
 - No static timing analysis.
+- Formal verification covers four core properties. Three more are written or
+  planned and remain unproved: the open-drain property and the loader ACK
+  property returned UNKNOWN, and the watchdog property is not written. See the
+  table in section 5.
 - The SRAM macro is measured but not integrated.
 - No board bring-up and no physical host driver.
 

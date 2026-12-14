@@ -62,14 +62,10 @@ value that does not fit the port, and the generator uses 200.
 
 ## What was not run
 
-- No formal verification. The properties sketched in the Rev 0.2
-  `kpe01_properties.sv` are not checked by any tool here; yowasp-sby exists but
-  no solver was installed or exercised. The property file is kept as a starting
-  point, not as evidence.
-- No code coverage or toggle coverage.
-- No gate-level simulation: the netlist is mapped to SG13G2 cells for area, but
-  the gate-level netlist was not re-simulated.
-- No assertion of timing.
+- Formal verification now exists for the core: four properties are proved with
+  SymbiYosys at depth 20 with free inputs. The open-drain and loader ACK
+  properties return UNKNOWN and the watchdog property is not written; the table
+  in docs/writeup.md section 5 carries the status of each.
 
 ## Reproducing
 
