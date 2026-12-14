@@ -121,6 +121,54 @@ OCaml assembler, loads it over the serial frame into a simulated part, reads it
 back, commits it, and then checks that the running program toggles both a
 dedicated output and a bidirectional pad. The pin waveform is printed as it runs.
 
+```
+Commit-length sweep (both simulators, every build)
+  32 lengths, 1 to 32 words: ACK reads 00, pads stay with the loader for the
+  whole ACK transfer, configuration mode is released afterwards, program reaches
+  its HALT
+
+Protocol programs (real RTL, pins captured cycle by cycle and decoded)
+  uart_tx     9600 baud at 60 MHz: 6250 clocks per bit, every edge on a boundary
+  uart_rx     receives and echoes 0xA5 0x3C 0x00 0xFF 0x81 0x55 correctly
+  spi_master  mode 0, 8 clocks at exactly 60 clocks (1 MHz), 0xA5 out, 0x3C in
+  i2c_master  100 kHz: START, 9 clocks at 600 clocks each, 0xA5, ACK read, STOP
+```
+
+The commit-length sweep exists because of a real defect. Releasing
+configuration mode used to be inferred from a flag plus `tx_done`, so whether
+the ACK reached the host depended on how long the commit walk took: programs of
+ten words or fewer answered, and eleven or more had the pads handed to the core
+mid-byte, which the host read as a `01` NAK. It was invisible because the only
+program the loopback had ever loaded was nine words long. The release now comes
+from an explicit state that counts the ACK transfer's own falling edges, and the
+sweep commits a program at every length on every build so a length-dependent
+answer cannot come back.
+
+The protocol programs are checked by decoding the pins, not by reading the
+program's registers. Each test captures the waveform on every clock and then
+measures it against the arithmetic in `docs/protocol-programs.md`: the bit period
+for the baud rate, the clock period for the bus, and every edge against a whole
+bit boundary. That is what caught three defects that reading the code would not
+have:
+- the UART transmitter ran at 6258 clocks per bit, a baud of 9588, because the
+  wait constant was wrong;
+- the last UART data bit was six clocks short, because leaving the bit loop
+  skips three instructions that every other iteration executes, which put the
+  stop edge early. This only appears for a byte whose last data bit is zero, so
+  a single test byte was not enough to see it;
+- the I2C master produced no STOP edge at all, because SDA was already released
+  after the acknowledge clock and releasing it again changed nothing.
+
+The fourth defect was in a test rather than in the design, and is worth
+recording because it is the failure mode a verification effort is most likely to
+hide: the first version of the UART decoder measured the bit period from the
+start bit's low run. That low run is a property of the data, not of the baud
+rate: a byte whose first data bit is 0 holds the line low for two bit periods,
+and 0x00 holds it low for nine. So the check passed 0xA5, mis-measured 0x00, and
+would have reported a baud error that did not exist. It now checks every edge
+against the expected period instead. The lesson is that a test can measure the
+wrong quantity and still look like it is checking something.
+
 A note on method: three defects in this project were found only because the
 harness asserted that a signal actually moved. A trace that never changes reads
 as "stuck", not as "fine", and an assertion aimed at the wrong pin looks like
