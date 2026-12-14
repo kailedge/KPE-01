@@ -1,9 +1,14 @@
 # Protocol programs: the arithmetic behind each bit period
 
-Three programs in KPE assembly, each with a test that decodes the waveform
+Fourteen programs in KPE assembly, each with a test that decodes the waveform
 cycle by cycle rather than trusting that the program assembled. This file
 carries the timing arithmetic so a reader can check the numbers against the
 clock instead of taking them on trust.
+
+Every one of them was written against a frozen RTL. No program in this file
+needed a new instruction, a new port or a change to the core, which is the
+evidence that the part is reprogrammable in the sense the competition means:
+the behaviour on the pins is decided by the program, not by the silicon.
 
 ## The assumptions, stated plainly
 
@@ -175,3 +180,123 @@ Two defects here were found by the test rather than by reading the code:
 - The first version of the check counted the stop's own clock edge as a ninth
   data clock. A stop is made by raising SCL and then releasing SDA, so it has an
   edge of its own and the byte has nine clocks, not ten.
+
+## SPI modes 1, 2 and 3 (`programs/spi_master_mode{1,2,3}.kpe`)
+
+The same 1 MHz transfer, 60 clocks per bit, with the clock phase and polarity
+changed. What changes is which edge carries the data and which edge samples it:
+
+| Mode | CPOL | CPHA | clock idles | master changes data on | slave samples on |
+|---|---|---|---|---|---|
+| 0 | 0 | 0 | low | trailing (falling) | leading (rising) |
+| 1 | 0 | 1 | low | leading (rising) | trailing (falling) |
+| 2 | 1 | 0 | high | trailing (rising) | leading (falling) |
+| 3 | 1 | 1 | high | leading (falling) | trailing (rising) |
+
+Modes 1 and 3 keep the mode 0 loop shape and move the sample into the second
+half of the period: `DRIVE` the clock to its leading level, `WAIT 24` (26
+clocks), `DRIVE` it back, `SAMPLE` there, then the loop overhead and `WAIT 4`
+(6 clocks). The period is 60 clocks, and the two halves are 30 and 30.
+
+Mode 2 is the one that needs a different loop. CPHA=0 changes the data on the
+trailing edge, so the next bit has to be computed during the low half and driven
+immediately after the clock rises. The first version computed the bit after the
+rising edge, which put every data change about 16 clocks late: the bit period
+was right and the data was right, and the mode check rejected it because the
+change was not on the edge the mode names. The wait constants are 14 and 14,
+which gives 30-clock halves and a 60-clock period.
+
+Measured: all seven bit periods in each mode are exactly 60 clocks, the idle
+level is the one CPOL names, and every data change is within six clocks of the
+edge CPHA names.
+
+The mode check is the same script for all four modes, parameterised by (CPOL,
+CPHA), and the suite runs every program against every mode it was not written
+for and requires all twelve pairings to fail. The mode 0 program judged as mode
+1 fails on both the change edge and the received byte; the mode 2 program judged
+as mode 0 fails on the idle level and the change edge.
+
+## UART at 19200 (`programs/uart_tx_19200.kpe`)
+
+60,000,000 / 19,200 = 3125 exactly, so the second baud rate is also a whole
+number of clocks and needs no rounding. The constants scale from the 9600
+program by exactly two: `WAIT 3115` after the start bit (3115 + 10 of overhead
+= 3125), `WAIT 3107` in the loop (3107 + 18 = 3125), and the same three `NOP`s
+on the loop exit, because the exit is six clocks short for the same reason.
+
+Measured: every edge in the frame lands on a 3125-clock boundary counted from
+the start edge, and the frame decodes to 0xA5.
+
+A rate that did not divide evenly, such as 38400 (1562.5 clocks), would force a
+choice between a fractional wait and a baud error. That choice is not made here.
+
+## I2C at 400 kHz (`programs/i2c_master_fast.kpe`)
+
+400 kHz at 60 MHz is 150 clocks per bit, and the split is deliberately not even.
+Fast-mode I2C requires SCL low for at least 1300 ns, which is 78 clocks at
+60 MHz, so an even 75/75 split is 50 ns short of the specification even though
+its period is exactly right. The program runs 80 clocks low (1333 ns) and 70
+clocks high (1167 ns, against a 600 ns minimum).
+
+The first version of this program was split evenly, and the period check passed
+it. That is the reason the I2C checker now asserts the specification minima
+rather than comparing each half against half the period: a check that only
+looks at the period cannot see this defect at all.
+
+Measured: eight bit periods of exactly 150 clocks, SCL low 80 clocks and high
+70 clocks on every bit, and the same byte, acknowledge and STOP as the 100 kHz
+program.
+
+## UART framing error (`programs/uart_rx_err.kpe`)
+
+The receiver samples the stop bit at the centre of bit 9, which is 9.5 bit
+periods after the start edge: 1.5 periods to the centre of bit 0, then eight
+more. If the stop bit is not high, the error flag on `uo_out[1]` goes high.
+
+The test runs both cases: a frame with the stop bit held low must raise the flag
+with the byte still decoded correctly in R2, and a well-formed frame must leave
+the flag clear. Checking the byte as well as the flag separates "the stop bit
+was wrong" from "the receiver lost sync", which look identical from the flag
+alone.
+
+## I2C NACK (`programs/i2c_nack.kpe`)
+
+Same bus traffic as the 100 kHz master, but the ninth clock is decided rather
+than merely observed: SDA high at the sample point means the slave did not
+acknowledge, and the master raises `uo_out[1]`. The five instructions that make
+that decision come out of the high-phase wait, which drops from 236 to 228 so
+the phase stays 300 clocks.
+
+The test drives both answers. With the pull-ups holding SDA high through the
+ninth clock the flag must be high and the acknowledge bit must read one; with
+SDA pulled low it must be the other way round. A master that never looks passes
+the second and fails the first.
+
+## I2C clock stretching (`programs/i2c_stretch.kpe`)
+
+After releasing SCL the master samples the pad until it reads high, up to 240
+attempts of six clocks each, before it continues. The poll costs six clocks when
+the line is already high, and the high-phase wait is 288 so that the phase is
+still 300 clocks on an unstretched bus.
+
+The test drives three cases. A normal transfer must still be 600 clocks per bit.
+With SCL held low for 600 clocks after the master releases it, the bit period
+must grow by at least half that: measured, it goes from 600 to exactly 1200, and
+the byte on the bus is unchanged. With SCL held low forever, the master must
+raise the stuck-clock flag and halt rather than wait for a clock that never
+comes.
+
+## PS/2 frame timeout (`programs/ps2_rx_timeout.kpe`)
+
+A host-side receiver rather than a device. It waits for a start edge with no
+timeout, then waits for each of the next ten edges with a 6000-clock timeout,
+which is 1.25 bit periods at 12.5 kHz. On a timeout it raises a sticky error
+flag and goes back to waiting, so a device that stalls mid-frame does not take
+the part out of service.
+
+The test sends a frame that stops after two clock edges, then 20000 clocks of
+silence, then a complete well-formed frame. The receiver must flag the first,
+and must accept the second, which is the part that fails if the timeout is
+missing: without it the program is still inside the first frame and never sees
+the second. A third case sends a complete frame with the parity bit inverted,
+which must be flagged and must not be accepted as good.

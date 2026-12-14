@@ -1,0 +1,57 @@
+; ps2_rx_timeout.kpe - PS/2 host-side receiver that survives a broken frame.
+;
+; The other PS/2 program generates a frame, as a device does. This one is the
+; other end: it receives, and the interesting part is what it does when the
+; frame is not finished. A receiver that blocks forever on a missing clock edge
+; is dead to the next device; a receiver that gives up, flags the error and goes
+; back to waiting is not.
+;
+; Pins: CLK = ui_in[1], DATA = ui_in[2]. Error flag = uo_out[1], which is sticky
+; until reset. Good-frame flag = uo_out[2].
+;
+; A PS/2 frame is eleven bits: start 0, eight data bits least significant first,
+; odd parity, stop 1. The host samples DATA on each falling clock edge. Every
+; edge after the start is waited for with a 6000-clock timeout, which is 1.25
+; bit periods at 12.5 kHz, so a device that stalls mid-frame is detected rather
+; than waited on forever.
+;
+; The watchdog is off because this program is meant to block between frames;
+; WAIT_EDGE does not count toward the watchdog, but leaving it off makes the
+; intent explicit.
+        WDOG 0
+        DRIVE 1, 0              ; error flag low
+        DRIVE 2, 0              ; good-frame flag low
+idle:
+        WAIT_EDGE 1, FALLING, 0 ; no timeout: wait for a device to start talking
+        SET R1, 8
+        SET R0, 0               ; the eight data bits
+        SET R2, 0               ; running parity
+dloop:
+        WAIT_EDGE 1, FALLING, 6000
+        BRANCH_Z bad            ; the frame stopped mid-bit
+        SAMPLE 2, R3
+        AND R3, R3, 1
+        SHR R0, R0, 1
+        SHL R4, R3, 7
+        OR  R0, R0, R4
+        XOR R2, R2, R3
+        SUB R1, R1, 1
+        BRANCH_Z paritybit
+        BRANCH dloop
+paritybit:
+        WAIT_EDGE 1, FALLING, 6000
+        BRANCH_Z bad
+        SAMPLE 2, R3
+        AND R3, R3, 1
+        XOR R2, R2, R3          ; odd parity means this total is one
+        BRANCH_Z bad
+        WAIT_EDGE 1, FALLING, 6000
+        BRANCH_Z bad
+        SAMPLE 2, R3
+        AND R3, R3, 1
+        BRANCH_Z bad            ; the stop bit has to be one
+        DRIVE 2, 1              ; the frame was good
+        HALT
+bad:
+        DRIVE 1, 1              ; sticky error flag
+        BRANCH idle             ; and back to waiting for the next device

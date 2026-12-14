@@ -20,15 +20,28 @@ Pass 2 drives the pad inputs to emulate the pull-ups and pulls SDA low during
 the ninth clock, which is how a slave acknowledges, then requires the program to
 have read that acknowledge as a zero.
 
-usage: i2c_master_check.py <capture_bin> <prog.hex> <out.csv> <cycles> <byte>
+usage: i2c_master_check.py <capture_bin> <prog.hex> <out.csv> <cycles> <byte> [bus_hz]
+
+The bus rate is an argument because the rate is a property of the program, not
+of the hardware: the same RTL has to produce 100 kHz and 400 kHz from programs
+that only differ in their wait constants.
 """
 import subprocess
 import sys
 
 CLOCK_HZ = 60_000_000
-I2C_HZ = 100_000
-HALF_PERIOD = CLOCK_HZ // I2C_HZ // 2      # 300 clocks
+DEFAULT_I2C_HZ = 100_000
 TOLERANCE = 2
+
+# Minimum SCL low and high times from the I2C specification, in nanoseconds.
+# A period check alone cannot see these: 150 clocks at 400 kHz is the right
+# period whether it is split 75/75 or 80/70, and only the split decides whether
+# the bus is in specification. Fast mode needs tLOW >= 1300 ns, which is 78
+# clocks at 60 MHz, so an even split of a 400 kHz period is 50 ns too short.
+TIMING_MIN_NS = {
+    "standard": (4700, 4000),      # 100 kHz
+    "fast": (1300, 600),           # 400 kHz
+}
 
 SCL_PAD = 0
 SDA_PAD = 1
@@ -63,9 +76,15 @@ def edges(rows, pad):
 
 def main():
     if len(sys.argv) < 6:
-        raise SystemExit("usage: i2c_master_check.py <capture_bin> <prog.hex> <out.csv> <cycles> <byte>")
+        raise SystemExit("usage: i2c_master_check.py <capture_bin> <prog.hex> <out.csv> <cycles> "
+                         "<byte> [bus_hz]")
     cap, hexf, csvf, cycles = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
     want = int(sys.argv[5], 0)
+    bus_hz = int(sys.argv[6], 0) if len(sys.argv) > 6 else DEFAULT_I2C_HZ
+    half_period = CLOCK_HZ // bus_hz // 2
+    ns_per_clock = 1e9 / CLOCK_HZ
+    mode_name = "fast" if bus_hz > 100_000 else "standard"
+    min_low_ns, min_high_ns = TIMING_MIN_NS[mode_name]
 
     failures = []
 
@@ -90,7 +109,8 @@ def main():
     # is not counted as an edge.
     rises = [c for c, v in scl if v == 0]
     falls = [c for c, v in scl if v == 1]
-    print("  SCL: %d rising edges" % len(rises))
+    print("  SCL: %d rising edges at %d Hz (%d clocks per half period)"
+          % (len(rises), bus_hz, half_period))
 
     # ---- START: SDA falls while SCL is high ----
     sda_falls = [c for c, v in sda if v == 1]     # pulled low
@@ -120,13 +140,34 @@ def main():
         nxt = [c for c in rises if c > f]
         if nxt:
             phases.append((f, nxt[0] - f))
-    print("  clock periods: %s (expected %d)" % (periods, HALF_PERIOD * 2))
+    print("  clock periods: %s (expected %d)" % (periods, half_period * 2))
     for p in periods:
-        if abs(p - HALF_PERIOD * 2) > TOLERANCE:
-            failures.append("clock period %d is outside %d +/- %d" % (p, HALF_PERIOD * 2, TOLERANCE))
-    bad_phases = [(c, d) for c, d in phases if abs(d - HALF_PERIOD) > TOLERANCE]
-    for c, d in bad_phases:
-        failures.append("SCL low phase starting at %d is %d clocks, expected %d" % (c, d, HALF_PERIOD))
+        if abs(p - half_period * 2) > TOLERANCE:
+            failures.append("clock period %d is outside %d +/- %d" % (p, half_period * 2, TOLERANCE))
+    # The split is checked against the specification minima below, not against
+    # half the period: 400 kHz fast mode needs tLOW >= 1300 ns, so the only
+    # in-spec split of a 150-clock period is asymmetric.
+    for c, d in phases:
+        if d * ns_per_clock < min_low_ns:
+            failures.append("SCL low phase starting at %d is %.0f ns, below the %s-mode minimum of "
+                            "%d ns" % (c, d * ns_per_clock, mode_name, min_low_ns))
+            break
+    high_phases = []
+    for r in byte_rises:
+        nxt = [c for c in falls if c > r]
+        if nxt:
+            high_phases.append((r, nxt[0] - r))
+    for c, d in high_phases:
+        if d * ns_per_clock < min_high_ns:
+            failures.append("SCL high phase starting at %d is %.0f ns, below the %s-mode minimum of "
+                            "%d ns" % (c, d * ns_per_clock, mode_name, min_high_ns))
+            break
+    if phases:
+        print("  SCL low %d..%d clocks, high %d..%d clocks (%s mode minima %.0f / %.0f ns)"
+              % (min(d for _, d in phases), max(d for _, d in phases),
+                 min(d for _, d in high_phases) if high_phases else 0,
+                 max(d for _, d in high_phases) if high_phases else 0,
+                 mode_name, min_low_ns, min_high_ns))
 
     # ---- data bits, MSB first, sampled at each rising edge ----
     sent = 0
@@ -169,7 +210,7 @@ def main():
     if len(byte_rises) >= 9:
         ack_rise = byte_rises[8]
         ack_fall = [c for c in falls if c > ack_rise]
-        ack_window_end = ack_fall[0] if ack_fall else ack_rise + HALF_PERIOD
+        ack_window_end = ack_fall[0] if ack_fall else ack_rise + half_period
         # pull-ups on both lines; SDA low through the ninth clock's high phase
         items = ["0:00:03"]
         items.append("%d:00:01" % max(0, ack_rise - 20))
@@ -199,7 +240,7 @@ def main():
     if failures:
         return 1
     print("  ok   START, 9 clocks at %d clocks each, %02x MSB first, acknowledge slot released, STOP"
-          % (HALF_PERIOD * 2, want))
+          % (half_period * 2, want))
     return 0
 
 
