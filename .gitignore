@@ -29,3 +29,11 @@ __pycache__/
 .DS_Store
 *.swp
 *~
+
+# Gate-level test outputs
+test/sim_build/
+test/results.xml
+test/tb.fst
+test/tb.vcd
+test/output/
+test/__pycache__/

@@ -1,27 +1,57 @@
-# Tiny Tapeout gate-level test hook.
+# Tiny Tapeout gate-level test hook, following the IHP verilog template's
+# structure so the tt-gds-action gl_test job can drive it unchanged.
 #
-# The Tiny Tapeout flow compiles the design's sources for gate-level simulation
-# from PROJECT_SOURCES. It must list the same files as info.yaml's source_files,
-# because the two are read by different parts of the flow and drift silently if
-# only one is updated.
-#
-# The real verification for this project lives in verification/ and is driven by
-# verification/run_verification.py and verification/build_loopback.sh. This
-# Makefile exists so the Tiny Tapeout gate-level job has a correct source list.
+# The project's real verification lives in verification/ and is driven by
+# verification/run_verification.py; this directory exists so the gate-level job
+# has something to run. It is not a formality: it loads a program over the real
+# serial frame into the hardened netlist and checks the pins, which is the only
+# place the gate-level netlist itself is exercised.
+
+SIM ?= icarus
+FST ?= -fst
+TOPLEVEL_LANG ?= verilog
+SRC_DIR = $(PWD)/../src
 
 PROJECT_SOURCES = \
-	src/kpe01_pkg.sv \
-	src/kpe01_alu.sv \
-	src/kpe01_progmem_ff.sv \
-	src/kpe01_progmem_sram.sv \
-	src/kpe01_core.sv \
-	src/kpe01_loader.sv \
-	src/kpe01_top.sv \
-	src/tt_um_kpe01.sv
+	kpe01_pkg.sv \
+	kpe01_alu.sv \
+	kpe01_progmem_ff.sv \
+	kpe01_progmem_sram.sv \
+	kpe01_core.sv \
+	kpe01_loader.sv \
+	kpe01_top.sv \
+	tt_um_kpe01.sv
 
-COMPILE_ARGS += -DKPE_DEBUG_PORTS=0
+ifneq ($(GATES),yes)
 
-.PHONY: all
-all:
-	@echo "PROJECT_SOURCES for the Tiny Tapeout gate-level flow:"
-	@for f in $(PROJECT_SOURCES); do echo "  $$f"; done
+# RTL simulation
+SIM_BUILD = sim_build/rtl
+VERILOG_SOURCES += $(addprefix $(SRC_DIR)/,$(PROJECT_SOURCES))
+
+else
+
+# Gate level simulation
+SIM_BUILD = sim_build/gl
+COMPILE_ARGS += -DGL_TEST
+COMPILE_ARGS += -DFUNCTIONAL
+COMPILE_ARGS += -DSIM
+# Cell models for the PDK in $(PDK) (ihp-sg13cmos5l or ihp-sg13g2)
+PDK ?= ihp-sg13cmos5l
+PDK_CELL_PREFIX = $(patsubst ihp-%,%,$(PDK))
+PDK_LIBS_REF = $(PDK_ROOT)/$(PDK)/libs.ref
+VERILOG_SOURCES += $(PDK_LIBS_REF)/$(PDK_CELL_PREFIX)_io/verilog/$(PDK_CELL_PREFIX)_io.v
+VERILOG_SOURCES += $(wildcard $(PDK_LIBS_REF)/$(PDK_CELL_PREFIX)_stdcell/verilog/$(PDK_CELL_PREFIX)_udp.v)
+VERILOG_SOURCES += $(PDK_LIBS_REF)/$(PDK_CELL_PREFIX)_stdcell/verilog/$(PDK_CELL_PREFIX)_stdcell.v
+
+# this gets copied in by the GDS action workflow
+VERILOG_SOURCES += $(PWD)/gate_level_netlist.v
+
+endif
+
+COMPILE_ARGS += -I$(SRC_DIR)
+
+VERILOG_SOURCES += $(PWD)/tb.v
+TOPLEVEL = tb
+COCOTB_TEST_MODULES = test
+
+include $(shell cocotb-config --makefiles)/Makefile.sim
