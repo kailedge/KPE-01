@@ -2,852 +2,860 @@
 ; yosys-smt2-module kpe01_formal
 (declare-sort |kpe01_formal_s| 0)
 (declare-fun |kpe01_formal_is| (|kpe01_formal_s|) Bool)
-; yosys-smt2-anyseq kpe01_formal#0 8 $auto$setundef.cc:84:formal_driver$6532
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6532"], "smtbool": false, "smtname": 0, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#0| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6532
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6532 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6532| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#0| state))
-; yosys-smt2-anyseq kpe01_formal#1 2 $auto$setundef.cc:84:formal_driver$6530
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6530"], "smtbool": false, "smtname": 1, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#1| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6530
+; yosys-smt2-anyseq kpe01_formal#0 8 $auto$setundef.cc:84:formal_driver$6570
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6570"], "smtbool": false, "smtname": 0, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#0| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6570
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6570 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6570| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#0| state))
+; yosys-smt2-anyseq kpe01_formal#1 2 $auto$setundef.cc:84:formal_driver$6568
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6568"], "smtbool": false, "smtname": 1, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#1| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6568
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6568 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6568| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#1| state))
+; yosys-smt2-anyseq kpe01_formal#2 2 $auto$setundef.cc:84:formal_driver$6566
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6566"], "smtbool": false, "smtname": 2, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#2| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6566
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6566 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6566| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#2| state))
+; yosys-smt2-anyseq kpe01_formal#3 2 $auto$setundef.cc:84:formal_driver$6564
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6564"], "smtbool": false, "smtname": 3, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#3| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6564
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6564 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6564| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#3| state))
+; yosys-smt2-anyseq kpe01_formal#4 2 $auto$setundef.cc:84:formal_driver$6562
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6562"], "smtbool": false, "smtname": 4, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#4| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6562
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6562 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6562| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#4| state))
+; yosys-smt2-anyseq kpe01_formal#5 2 $auto$setundef.cc:84:formal_driver$6560
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6560"], "smtbool": false, "smtname": 5, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#5| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6560
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6560 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6560| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#5| state))
+; yosys-smt2-anyseq kpe01_formal#6 2 $auto$setundef.cc:84:formal_driver$6558
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6558"], "smtbool": false, "smtname": 6, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#6| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6558
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6558 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6558| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#6| state))
+; yosys-smt2-anyseq kpe01_formal#7 2 $auto$setundef.cc:84:formal_driver$6556
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6556"], "smtbool": false, "smtname": 7, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#7| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6556
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6556 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6556| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#7| state))
+; yosys-smt2-anyseq kpe01_formal#8 2 $auto$setundef.cc:84:formal_driver$6554
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6554"], "smtbool": false, "smtname": 8, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#8| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6554
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6554 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6554| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#8| state))
+; yosys-smt2-anyseq kpe01_formal#9 2 $auto$setundef.cc:84:formal_driver$6552
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6552"], "smtbool": false, "smtname": 9, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#9| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6552
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6552 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6552| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#9| state))
+; yosys-smt2-anyseq kpe01_formal#10 2 $auto$setundef.cc:84:formal_driver$6550
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6550"], "smtbool": false, "smtname": 10, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#10| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6550
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6550 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6550| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#10| state))
+; yosys-smt2-anyseq kpe01_formal#11 2 $auto$setundef.cc:84:formal_driver$6548
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6548"], "smtbool": false, "smtname": 11, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#11| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6548
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6548 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6548| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#11| state))
+; yosys-smt2-anyseq kpe01_formal#12 2 $auto$setundef.cc:84:formal_driver$6546
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6546"], "smtbool": false, "smtname": 12, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#12| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6546
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6546 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6546| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#12| state))
+; yosys-smt2-anyseq kpe01_formal#13 2 $auto$setundef.cc:84:formal_driver$6544
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6544"], "smtbool": false, "smtname": 13, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#13| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6544
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6544 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6544| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#13| state))
+; yosys-smt2-anyseq kpe01_formal#14 2 $auto$setundef.cc:84:formal_driver$6542
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6542"], "smtbool": false, "smtname": 14, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#14| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6542
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6542 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6542| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#14| state))
+; yosys-smt2-anyseq kpe01_formal#15 2 $auto$setundef.cc:84:formal_driver$6540
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6540"], "smtbool": false, "smtname": 15, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#15| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6540
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6540 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6540| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#15| state))
+; yosys-smt2-anyseq kpe01_formal#16 2 $auto$setundef.cc:84:formal_driver$6538
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6538"], "smtbool": false, "smtname": 16, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#16| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6538
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6538 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6538| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#16| state))
+; yosys-smt2-anyseq kpe01_formal#17 2 $auto$setundef.cc:84:formal_driver$6536
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6536"], "smtbool": false, "smtname": 17, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#17| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6536
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6536 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6536| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#17| state))
+; yosys-smt2-anyseq kpe01_formal#18 2 $auto$setundef.cc:84:formal_driver$6534
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6534"], "smtbool": false, "smtname": 18, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#18| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6534
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6534 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6534| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#18| state))
+; yosys-smt2-anyseq kpe01_formal#19 2 $auto$setundef.cc:84:formal_driver$6532
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6532"], "smtbool": false, "smtname": 19, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#19| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6532
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6532 2
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6532| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#19| state))
+; yosys-smt2-anyseq kpe01_formal#20 2 $auto$setundef.cc:84:formal_driver$6530
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6530"], "smtbool": false, "smtname": 20, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#20| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6530
 ; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6530 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6530| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#1| state))
-; yosys-smt2-anyseq kpe01_formal#2 2 $auto$setundef.cc:84:formal_driver$6528
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6528"], "smtbool": false, "smtname": 2, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#2| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6528
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6530| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#20| state))
+; yosys-smt2-anyseq kpe01_formal#21 2 $auto$setundef.cc:84:formal_driver$6528
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6528"], "smtbool": false, "smtname": 21, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#21| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6528
 ; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6528 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6528| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#2| state))
-; yosys-smt2-anyseq kpe01_formal#3 2 $auto$setundef.cc:84:formal_driver$6526
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6526"], "smtbool": false, "smtname": 3, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#3| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6526
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6528| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#21| state))
+; yosys-smt2-anyseq kpe01_formal#22 2 $auto$setundef.cc:84:formal_driver$6526
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6526"], "smtbool": false, "smtname": 22, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#22| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6526
 ; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6526 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6526| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#3| state))
-; yosys-smt2-anyseq kpe01_formal#4 2 $auto$setundef.cc:84:formal_driver$6524
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6524"], "smtbool": false, "smtname": 4, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#4| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6524
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6524 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6524| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#4| state))
-; yosys-smt2-anyseq kpe01_formal#5 2 $auto$setundef.cc:84:formal_driver$6522
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6522"], "smtbool": false, "smtname": 5, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#5| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6522
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6522 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6522| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#5| state))
-; yosys-smt2-anyseq kpe01_formal#6 2 $auto$setundef.cc:84:formal_driver$6520
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6520"], "smtbool": false, "smtname": 6, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#6| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6520
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6520 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6520| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#6| state))
-; yosys-smt2-anyseq kpe01_formal#7 2 $auto$setundef.cc:84:formal_driver$6518
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6518"], "smtbool": false, "smtname": 7, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#7| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6518
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6518 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6518| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#7| state))
-; yosys-smt2-anyseq kpe01_formal#8 2 $auto$setundef.cc:84:formal_driver$6516
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6516"], "smtbool": false, "smtname": 8, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#8| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6516
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6516 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6516| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#8| state))
-; yosys-smt2-anyseq kpe01_formal#9 2 $auto$setundef.cc:84:formal_driver$6514
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6514"], "smtbool": false, "smtname": 9, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#9| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6514
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6514 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6514| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#9| state))
-; yosys-smt2-anyseq kpe01_formal#10 2 $auto$setundef.cc:84:formal_driver$6512
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6512"], "smtbool": false, "smtname": 10, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#10| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6512
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6512 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6512| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#10| state))
-; yosys-smt2-anyseq kpe01_formal#11 2 $auto$setundef.cc:84:formal_driver$6510
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6510"], "smtbool": false, "smtname": 11, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#11| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6510
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6510 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6510| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#11| state))
-; yosys-smt2-anyseq kpe01_formal#12 2 $auto$setundef.cc:84:formal_driver$6508
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6508"], "smtbool": false, "smtname": 12, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#12| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6508
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6508 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6508| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#12| state))
-; yosys-smt2-anyseq kpe01_formal#13 2 $auto$setundef.cc:84:formal_driver$6506
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6506"], "smtbool": false, "smtname": 13, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#13| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6506
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6506 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6506| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#13| state))
-; yosys-smt2-anyseq kpe01_formal#14 2 $auto$setundef.cc:84:formal_driver$6504
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6504"], "smtbool": false, "smtname": 14, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#14| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6504
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6504 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6504| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#14| state))
-; yosys-smt2-anyseq kpe01_formal#15 2 $auto$setundef.cc:84:formal_driver$6502
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6502"], "smtbool": false, "smtname": 15, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#15| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6502
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6502 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6502| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#15| state))
-; yosys-smt2-anyseq kpe01_formal#16 2 $auto$setundef.cc:84:formal_driver$6500
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6500"], "smtbool": false, "smtname": 16, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#16| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6500
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6500 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6500| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#16| state))
-; yosys-smt2-anyseq kpe01_formal#17 2 $auto$setundef.cc:84:formal_driver$6498
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6498"], "smtbool": false, "smtname": 17, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#17| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6498
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6498 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6498| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#17| state))
-; yosys-smt2-anyseq kpe01_formal#18 2 $auto$setundef.cc:84:formal_driver$6496
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6496"], "smtbool": false, "smtname": 18, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#18| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6496
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6496 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6496| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#18| state))
-; yosys-smt2-anyseq kpe01_formal#19 2 $auto$setundef.cc:84:formal_driver$6494
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6494"], "smtbool": false, "smtname": 19, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#19| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6494
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6494 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6494| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#19| state))
-; yosys-smt2-anyseq kpe01_formal#20 2 $auto$setundef.cc:84:formal_driver$6492
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6492"], "smtbool": false, "smtname": 20, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#20| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6492
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6492 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6492| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#20| state))
-; yosys-smt2-anyseq kpe01_formal#21 2 $auto$setundef.cc:84:formal_driver$6490
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6490"], "smtbool": false, "smtname": 21, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#21| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6490
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6490 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6490| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#21| state))
-; yosys-smt2-anyseq kpe01_formal#22 2 $auto$setundef.cc:84:formal_driver$6488
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6488"], "smtbool": false, "smtname": 22, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#22| (|kpe01_formal_s|) (_ BitVec 2)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6488
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6488 2
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6488| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#22| state))
-; yosys-smt2-anyseq kpe01_formal#23 8 $auto$setundef.cc:84:formal_driver$6486
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6486"], "smtbool": false, "smtname": 23, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#23| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6486
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6486 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6486| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#23| state))
-; yosys-smt2-anyseq kpe01_formal#24 8 $auto$setundef.cc:84:formal_driver$6484
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6484"], "smtbool": false, "smtname": 24, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#24| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6484
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6484 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6484| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#24| state))
-; yosys-smt2-anyseq kpe01_formal#25 8 $auto$setundef.cc:84:formal_driver$6482
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6482"], "smtbool": false, "smtname": 25, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#25| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6482
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6482 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6482| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#25| state))
-; yosys-smt2-anyseq kpe01_formal#26 8 $auto$setundef.cc:84:formal_driver$6480
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6480"], "smtbool": false, "smtname": 26, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#26| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6480
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6480 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6480| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#26| state))
-; yosys-smt2-anyseq kpe01_formal#27 8 $auto$setundef.cc:84:formal_driver$6478
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6478"], "smtbool": false, "smtname": 27, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#27| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6478
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6478 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6478| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#27| state))
-; yosys-smt2-anyseq kpe01_formal#28 8 $auto$setundef.cc:84:formal_driver$6476
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6476"], "smtbool": false, "smtname": 28, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#28| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6476
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6476 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6476| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#28| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6244"], "smtbool": false, "smtname": 29, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#29| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6244
-; yosys-smt2-register $auto$async2sync.cc:116:execute$6244 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6244| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#29| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#30 7 $auto$setundef.cc:84:formal_driver$6538
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6538"], "smtbool": false, "smtname": 30, "smtoffset": 0, "type": "seq", "width": 7}
-(declare-fun |kpe01_formal#30| (|kpe01_formal_s|) (_ BitVec 7)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6538
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6538 7
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6538| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#30| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6232"], "smtbool": false, "smtname": 31, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#31| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6232
-; yosys-smt2-register $auto$async2sync.cc:116:execute$6232 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6232| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#32 32 $auto$setundef.cc:84:formal_driver$6536
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6536"], "smtbool": false, "smtname": 32, "smtoffset": 0, "type": "seq", "width": 32}
-(declare-fun |kpe01_formal#32| (|kpe01_formal_s|) (_ BitVec 32)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6536
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6536 32
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6536| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#32| state))
-; yosys-smt2-anyseq kpe01_formal#33 8 $auto$setundef.cc:84:formal_driver$6534
-; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6534"], "smtbool": false, "smtname": 33, "smtoffset": 0, "type": "seq", "width": 8}
-(declare-fun |kpe01_formal#33| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6534
-; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6534 8
-(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6534| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#33| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6226"], "smtbool": false, "smtname": 34, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#34| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6226
-; yosys-smt2-register $auto$async2sync.cc:116:execute$6226 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6226| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6238"], "smtbool": false, "smtname": 35, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#35| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6238
-; yosys-smt2-register $auto$async2sync.cc:116:execute$6238 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6238| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:107:execute$6222"], "smtbool": false, "smtname": 36, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#36| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:107:execute$6222
-; yosys-smt2-register $auto$async2sync.cc:107:execute$6222 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:107:execute$6222| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6220"], "smtbool": false, "smtname": 37, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#37| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6220
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6220 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6220| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#37| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6218"], "smtbool": false, "smtname": 38, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#38| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6218
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6218 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6218| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#38| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6216"], "smtbool": false, "smtname": 39, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#39| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6216
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6216 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6216| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#39| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6214"], "smtbool": false, "smtname": 40, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#40| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6214
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6214 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6214| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#40| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6212"], "smtbool": false, "smtname": 41, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#41| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6212
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6212 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6212| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#41| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6210"], "smtbool": false, "smtname": 42, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#42| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6210
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6210 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6210| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#42| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6208"], "smtbool": false, "smtname": 43, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#43| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6208
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6208 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6208| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#43| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6206"], "smtbool": false, "smtname": 44, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#44| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6206
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6206 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6206| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#44| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6204"], "smtbool": false, "smtname": 45, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#45| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6204
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6204 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6204| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#45| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6202"], "smtbool": false, "smtname": 46, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#46| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6202
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6202 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6202| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#46| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6200"], "smtbool": false, "smtname": 47, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#47| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6200
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6200 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6200| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#47| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6198"], "smtbool": false, "smtname": 48, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#48| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6198
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6198 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6198| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#48| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6196"], "smtbool": false, "smtname": 49, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#49| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6196
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6196 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6196| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#49| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6194"], "smtbool": false, "smtname": 50, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#50| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6194
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6194 2
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6194| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#50| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6192"], "smtbool": false, "smtname": 51, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#51| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6192
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6192 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6192| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#51| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6190"], "smtbool": false, "smtname": 52, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#52| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6190
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6190 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6190| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#52| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6188"], "smtbool": false, "smtname": 53, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#53| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6188
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6188 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6188| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#53| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6186"], "smtbool": false, "smtname": 54, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#54| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6186
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6186 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6186| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#54| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6184"], "smtbool": false, "smtname": 55, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#55| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6184
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6184 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6184| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#55| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6182"], "smtbool": false, "smtname": 56, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#56| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6182
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6182 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6182| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#56| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6180"], "smtbool": false, "smtname": 57, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#57| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6180
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6180 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6180| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#57| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6178"], "smtbool": false, "smtname": 58, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#58| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6178
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6178 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6178| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#58| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6176"], "smtbool": false, "smtname": 59, "smtoffset": 0, "type": "reg", "width": 16}
-(declare-fun |kpe01_formal#59| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6176
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6176 16
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6176| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#59| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6174"], "smtbool": false, "smtname": 60, "smtoffset": 0, "type": "reg", "width": 16}
-(declare-fun |kpe01_formal#60| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6174
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6174 16
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6174| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#60| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6172"], "smtbool": false, "smtname": 61, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#61| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6172
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6172 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6172| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#61| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6170"], "smtbool": false, "smtname": 62, "smtoffset": 0, "type": "reg", "width": 5}
-(declare-fun |kpe01_formal#62| (|kpe01_formal_s|) (_ BitVec 5)) ; $auto$async2sync.cc:253:execute$6170
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6170 5
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6170| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#62| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6168"], "smtbool": false, "smtname": 63, "smtoffset": 0, "type": "reg", "width": 16}
-(declare-fun |kpe01_formal#63| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6168
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6168 16
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6168| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#63| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6166"], "smtbool": false, "smtname": 64, "smtoffset": 0, "type": "reg", "width": 16}
-(declare-fun |kpe01_formal#64| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6166
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6166 16
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6166| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#64| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6164"], "smtbool": false, "smtname": 65, "smtoffset": 0, "type": "reg", "width": 8}
-(declare-fun |kpe01_formal#65| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6164
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6164 8
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6164| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#65| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6162"], "smtbool": false, "smtname": 66, "smtoffset": 0, "type": "reg", "width": 7}
-(declare-fun |kpe01_formal#66| (|kpe01_formal_s|) (_ BitVec 7)) ; $auto$async2sync.cc:253:execute$6162
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6162 7
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6162| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#66| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6160"], "smtbool": false, "smtname": 67, "smtoffset": 0, "type": "reg", "width": 3}
-(declare-fun |kpe01_formal#67| (|kpe01_formal_s|) (_ BitVec 3)) ; $auto$async2sync.cc:253:execute$6160
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6160 3
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6160| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#67| state))
-; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6158"], "smtbool": false, "smtname": 68, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#68| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6158
-; yosys-smt2-register $auto$async2sync.cc:253:execute$6158 1
-(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6158| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#68| state)) #b1))
-; yosys-smt2-witness {"offset": 0, "path": ["\\rst_cnt"], "smtbool": false, "smtname": 69, "smtoffset": 0, "type": "reg", "width": 2}
-(declare-fun |kpe01_formal#69| (|kpe01_formal_s|) (_ BitVec 2)) ; \rst_cnt
-(define-fun |kpe01_formal#70| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#69| state) #b11)) ; \dut.rst_n
-; yosys-smt2-witness {"offset": 0, "path": ["\\f_past_valid"], "smtbool": false, "smtname": 71, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#71| (|kpe01_formal_s|) (_ BitVec 1)) ; \f_past_valid
-(define-fun |kpe01_formal#72| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#70| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#71| state)) #b1) false))) ; $kpe01_core_formal.sv:96$logic_and$454_Y
-; yosys-smt2-witness {"offset": 0, "path": ["\\past_rst"], "smtbool": false, "smtname": 73, "smtoffset": 0, "type": "reg", "width": 1}
-(declare-fun |kpe01_formal#73| (|kpe01_formal_s|) (_ BitVec 1)) ; \past_rst
-(define-fun |kpe01_formal#74| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#72| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#73| state)) #b1) false))) ; $kpe01_core_formal.sv:96$logic_and$455_Y
-(define-fun |kpe01_formal#75| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#74| state) #b1 #b0)) ; \a_error_implies_halted_EN
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6526| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#22| state))
+; yosys-smt2-anyseq kpe01_formal#23 8 $auto$setundef.cc:84:formal_driver$6524
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6524"], "smtbool": false, "smtname": 23, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#23| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6524
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6524 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6524| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#23| state))
+; yosys-smt2-anyseq kpe01_formal#24 8 $auto$setundef.cc:84:formal_driver$6522
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6522"], "smtbool": false, "smtname": 24, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#24| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6522
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6522 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6522| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#24| state))
+; yosys-smt2-anyseq kpe01_formal#25 8 $auto$setundef.cc:84:formal_driver$6520
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6520"], "smtbool": false, "smtname": 25, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#25| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6520
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6520 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6520| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#25| state))
+; yosys-smt2-anyseq kpe01_formal#26 8 $auto$setundef.cc:84:formal_driver$6518
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6518"], "smtbool": false, "smtname": 26, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#26| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6518
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6518 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6518| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#26| state))
+; yosys-smt2-anyseq kpe01_formal#27 8 $auto$setundef.cc:84:formal_driver$6516
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6516"], "smtbool": false, "smtname": 27, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#27| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6516
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6516 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6516| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#27| state))
+; yosys-smt2-anyseq kpe01_formal#28 8 $auto$setundef.cc:84:formal_driver$6514
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6514"], "smtbool": false, "smtname": 28, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#28| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6514
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6514 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6514| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#28| state))
+; yosys-smt2-anyseq kpe01_formal#29 7 $auto$setundef.cc:84:formal_driver$6576
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6576"], "smtbool": false, "smtname": 29, "smtoffset": 0, "type": "seq", "width": 7}
+(declare-fun |kpe01_formal#29| (|kpe01_formal_s|) (_ BitVec 7)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6576
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6576 7
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6576| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#29| state))
+; yosys-smt2-anyseq kpe01_formal#30 32 $auto$setundef.cc:84:formal_driver$6574
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6574"], "smtbool": false, "smtname": 30, "smtoffset": 0, "type": "seq", "width": 32}
+(declare-fun |kpe01_formal#30| (|kpe01_formal_s|) (_ BitVec 32)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6574
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6574 32
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6574| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#30| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6263"], "smtbool": false, "smtname": 31, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#31| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6263
+; yosys-smt2-register $auto$async2sync.cc:116:execute$6263 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6263| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6275"], "smtbool": false, "smtname": 32, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#32| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6275
+; yosys-smt2-register $auto$async2sync.cc:116:execute$6275 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6275| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#32| state)) #b1))
+; yosys-smt2-anyseq kpe01_formal#33 8 $auto$setundef.cc:84:formal_driver$6572
+; yosys-smt2-witness {"offset": 0, "path": ["\\_witness_", "\\anyseq_auto_setundef_cc_84_formal_driver_6572"], "smtbool": false, "smtname": 33, "smtoffset": 0, "type": "seq", "width": 8}
+(declare-fun |kpe01_formal#33| (|kpe01_formal_s|) (_ BitVec 8)) ; \_witness_.anyseq_auto_setundef_cc_84_formal_driver_6572
+; yosys-smt2-wire _witness_.anyseq_auto_setundef_cc_84_formal_driver_6572 8
+(define-fun |kpe01_formal_n _witness_.anyseq_auto_setundef_cc_84_formal_driver_6572| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#33| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6281"], "smtbool": false, "smtname": 34, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#34| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6281
+; yosys-smt2-register $auto$async2sync.cc:116:execute$6281 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6281| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:107:execute$6271"], "smtbool": false, "smtname": 35, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#35| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:107:execute$6271
+; yosys-smt2-register $auto$async2sync.cc:107:execute$6271 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:107:execute$6271| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:116:execute$6269"], "smtbool": false, "smtname": 36, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#36| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:116:execute$6269
+; yosys-smt2-register $auto$async2sync.cc:116:execute$6269 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:116:execute$6269| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6251"], "smtbool": false, "smtname": 37, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#37| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6251
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6251 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6251| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#37| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6249"], "smtbool": false, "smtname": 38, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#38| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6249
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6249 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6249| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#38| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6247"], "smtbool": false, "smtname": 39, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#39| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6247
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6247 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6247| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#39| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6245"], "smtbool": false, "smtname": 40, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#40| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6245
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6245 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6245| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#40| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6243"], "smtbool": false, "smtname": 41, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#41| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6243
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6243 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6243| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#41| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6241"], "smtbool": false, "smtname": 42, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#42| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6241
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6241 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6241| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#42| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6239"], "smtbool": false, "smtname": 43, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#43| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6239
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6239 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6239| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#43| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6237"], "smtbool": false, "smtname": 44, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#44| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6237
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6237 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6237| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#44| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6235"], "smtbool": false, "smtname": 45, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#45| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6235
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6235 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6235| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#45| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6233"], "smtbool": false, "smtname": 46, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#46| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6233
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6233 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6233| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#46| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6231"], "smtbool": false, "smtname": 47, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#47| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6231
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6231 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6231| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#47| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6229"], "smtbool": false, "smtname": 48, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#48| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6229
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6229 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6229| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#48| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6227"], "smtbool": false, "smtname": 49, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#49| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6227
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6227 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6227| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#49| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6225"], "smtbool": false, "smtname": 50, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#50| (|kpe01_formal_s|) (_ BitVec 2)) ; $auto$async2sync.cc:253:execute$6225
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6225 2
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6225| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#50| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6223"], "smtbool": false, "smtname": 51, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#51| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6223
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6223 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6223| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#51| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6221"], "smtbool": false, "smtname": 52, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#52| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6221
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6221 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6221| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#52| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6219"], "smtbool": false, "smtname": 53, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#53| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6219
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6219 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6219| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#53| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6217"], "smtbool": false, "smtname": 54, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#54| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6217
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6217 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6217| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#54| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6215"], "smtbool": false, "smtname": 55, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#55| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6215
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6215 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6215| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#55| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6213"], "smtbool": false, "smtname": 56, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#56| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6213
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6213 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6213| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#56| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6211"], "smtbool": false, "smtname": 57, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#57| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6211
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6211 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6211| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#57| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6209"], "smtbool": false, "smtname": 58, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#58| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6209
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6209 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6209| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#58| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6207"], "smtbool": false, "smtname": 59, "smtoffset": 0, "type": "reg", "width": 16}
+(declare-fun |kpe01_formal#59| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6207
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6207 16
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6207| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#59| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6205"], "smtbool": false, "smtname": 60, "smtoffset": 0, "type": "reg", "width": 16}
+(declare-fun |kpe01_formal#60| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6205
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6205 16
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6205| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#60| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6203"], "smtbool": false, "smtname": 61, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#61| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6203
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6203 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6203| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#61| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6201"], "smtbool": false, "smtname": 62, "smtoffset": 0, "type": "reg", "width": 5}
+(declare-fun |kpe01_formal#62| (|kpe01_formal_s|) (_ BitVec 5)) ; $auto$async2sync.cc:253:execute$6201
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6201 5
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6201| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#62| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6199"], "smtbool": false, "smtname": 63, "smtoffset": 0, "type": "reg", "width": 16}
+(declare-fun |kpe01_formal#63| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6199
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6199 16
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6199| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#63| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6197"], "smtbool": false, "smtname": 64, "smtoffset": 0, "type": "reg", "width": 16}
+(declare-fun |kpe01_formal#64| (|kpe01_formal_s|) (_ BitVec 16)) ; $auto$async2sync.cc:253:execute$6197
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6197 16
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6197| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#64| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6195"], "smtbool": false, "smtname": 65, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#65| (|kpe01_formal_s|) (_ BitVec 8)) ; $auto$async2sync.cc:253:execute$6195
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6195 8
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6195| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#65| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6193"], "smtbool": false, "smtname": 66, "smtoffset": 0, "type": "reg", "width": 7}
+(declare-fun |kpe01_formal#66| (|kpe01_formal_s|) (_ BitVec 7)) ; $auto$async2sync.cc:253:execute$6193
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6193 7
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6193| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#66| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6191"], "smtbool": false, "smtname": 67, "smtoffset": 0, "type": "reg", "width": 3}
+(declare-fun |kpe01_formal#67| (|kpe01_formal_s|) (_ BitVec 3)) ; $auto$async2sync.cc:253:execute$6191
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6191 3
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6191| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#67| state))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6189"], "smtbool": false, "smtname": 68, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#68| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6189
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6189 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6189| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#68| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6187"], "smtbool": false, "smtname": 69, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#69| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6187
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6187 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6187| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#69| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["$auto$async2sync.cc:253:execute$6185"], "smtbool": false, "smtname": 70, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#70| (|kpe01_formal_s|) (_ BitVec 1)) ; $auto$async2sync.cc:253:execute$6185
+; yosys-smt2-register $auto$async2sync.cc:253:execute$6185 1
+(define-fun |kpe01_formal_n $auto$async2sync.cc:253:execute$6185| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#70| state)) #b1))
+; yosys-smt2-anyseq kpe01_formal#71 1 $auto$setundef.cc:84:formal_driver$6396
+; yosys-smt2-witness {"offset": 0, "path": ["\\S_STOP"], "smtbool": false, "smtname": 71, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#71| (|kpe01_formal_s|) (_ BitVec 1)) ; \S_STOP
+; yosys-smt2-wire S_STOP 1
+(define-fun |kpe01_formal_n S_STOP| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#71| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["\\rst_cnt"], "smtbool": false, "smtname": 72, "smtoffset": 0, "type": "reg", "width": 2}
+(declare-fun |kpe01_formal#72| (|kpe01_formal_s|) (_ BitVec 2)) ; \rst_cnt
+(define-fun |kpe01_formal#73| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#72| state) #b11)) ; \dut.rst_n
+; yosys-smt2-witness {"offset": 0, "path": ["\\f_past_valid"], "smtbool": false, "smtname": 74, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#74| (|kpe01_formal_s|) (_ BitVec 1)) ; \f_past_valid
+(define-fun |kpe01_formal#75| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#73| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#74| state)) #b1) false))) ; $kpe01_core_formal.sv:113$logic_and$454_Y
+; yosys-smt2-witness {"offset": 0, "path": ["\\past_rst"], "smtbool": false, "smtname": 76, "smtoffset": 0, "type": "reg", "width": 1}
+(declare-fun |kpe01_formal#76| (|kpe01_formal_s|) (_ BitVec 1)) ; \past_rst
+(define-fun |kpe01_formal#77| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#75| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#76| state)) #b1) false))) ; $kpe01_core_formal.sv:113$logic_and$455_Y
+(define-fun |kpe01_formal#78| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#77| state) #b1 #b0)) ; \a_error_implies_halted_EN
 ; yosys-smt2-wire a_error_implies_halted_EN 1
-(define-fun |kpe01_formal_n a_error_implies_halted_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#75| state)) #b1))
+(define-fun |kpe01_formal_n a_error_implies_halted_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#78| state)) #b1))
 ; yosys-smt2-wire a_halt_sticky_EN 1
-(define-fun |kpe01_formal_n a_halt_sticky_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#75| state)) #b1))
+(define-fun |kpe01_formal_n a_halt_sticky_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#78| state)) #b1))
 ; yosys-smt2-wire a_no_exec_outside_image_EN 1
-(define-fun |kpe01_formal_n a_no_exec_outside_image_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#75| state)) #b1))
+(define-fun |kpe01_formal_n a_no_exec_outside_image_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#78| state)) #b1))
 ; yosys-smt2-wire a_runoff_halts_EN 1
-(define-fun |kpe01_formal_n a_runoff_halts_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#75| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#76 1 $auto$setundef.cc:84:formal_driver$6356
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 76, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#76| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [0]
-; yosys-smt2-anyseq kpe01_formal#77 1 $auto$setundef.cc:84:formal_driver$6354
-; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 77, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#77| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [1]
-; yosys-smt2-anyseq kpe01_formal#78 1 $auto$setundef.cc:84:formal_driver$6398
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 78, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#78| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [2]
-; yosys-smt2-anyseq kpe01_formal#79 1 $auto$setundef.cc:84:formal_driver$6396
-; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 79, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#79| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [3]
-; yosys-smt2-anyseq kpe01_formal#80 1 $auto$setundef.cc:84:formal_driver$6394
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 80, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#80| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [4]
-; yosys-smt2-anyseq kpe01_formal#81 1 $auto$setundef.cc:84:formal_driver$6392
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 81, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#81| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [5]
-; yosys-smt2-anyseq kpe01_formal#82 1 $auto$setundef.cc:84:formal_driver$6390
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 82, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#82| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [6]
-; yosys-smt2-anyseq kpe01_formal#83 1 $auto$setundef.cc:84:formal_driver$6388
-; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 83, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#83| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [7]
+(define-fun |kpe01_formal_n a_runoff_halts_EN| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#78| state)) #b1))
+; yosys-smt2-anyseq kpe01_formal#79 1 $auto$setundef.cc:84:formal_driver$6392
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 79, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#79| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [0]
+; yosys-smt2-anyseq kpe01_formal#80 1 $auto$setundef.cc:84:formal_driver$6390
+; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 80, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#80| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [1]
+; yosys-smt2-anyseq kpe01_formal#81 1 $auto$setundef.cc:84:formal_driver$6388
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 81, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#81| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [2]
+; yosys-smt2-anyseq kpe01_formal#82 1 $auto$setundef.cc:84:formal_driver$6416
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 82, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#82| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [3]
+; yosys-smt2-anyseq kpe01_formal#83 1 $auto$setundef.cc:84:formal_driver$6414
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 83, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#83| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [4]
+; yosys-smt2-anyseq kpe01_formal#84 1 $auto$setundef.cc:84:formal_driver$6412
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 84, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#84| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [5]
+; yosys-smt2-anyseq kpe01_formal#85 1 $auto$setundef.cc:84:formal_driver$6410
+; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 85, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#85| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [6]
+; yosys-smt2-anyseq kpe01_formal#86 1 $auto$setundef.cc:84:formal_driver$6408
+; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\bidir_in"], "smtbool": false, "smtname": 86, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#86| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.bidir_in [7]
 ; yosys-smt2-wire bidir_in 8
-(define-fun |kpe01_formal_n bidir_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (concat (|kpe01_formal#79| state) (concat (|kpe01_formal#78| state) (concat (|kpe01_formal#77| state) (|kpe01_formal#76| state)))))))))
-(declare-fun |kpe01_formal#84| (|kpe01_formal_s|) Bool) ; \clk
+(define-fun |kpe01_formal_n bidir_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#86| state) (concat (|kpe01_formal#85| state) (concat (|kpe01_formal#84| state) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (|kpe01_formal#79| state)))))))))
+(declare-fun |kpe01_formal#87| (|kpe01_formal_s|) Bool) ; \clk
 ; yosys-smt2-input clk 1
 ; yosys-smt2-wire clk 1
 ; yosys-smt2-clock clk posedge
 ; yosys-smt2-witness {"offset": 0, "path": ["\\clk"], "smtbool": false, "smtname": "clk", "smtoffset": 0, "type": "posedge", "width": 1}
 ; yosys-smt2-witness {"offset": 0, "path": ["\\clk"], "smtbool": false, "smtname": "clk", "smtoffset": 0, "type": "input", "width": 1}
-(define-fun |kpe01_formal_n clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#84| state))
-(define-fun |kpe01_formal#85| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#70| state) (|kpe01_formal#66| state) #b0000000)) ; \dut.pc
+(define-fun |kpe01_formal_n clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#87| state))
+(define-fun |kpe01_formal#88| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#73| state) (|kpe01_formal#66| state) #b0000000)) ; \dut.pc
 ; yosys-smt2-wire debug_pc 7
-(define-fun |kpe01_formal_n debug_pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#85| state))
-(define-fun |kpe01_formal#86| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#58| state) #b00000000)) ; \dut.regs[0]
-(define-fun |kpe01_formal#87| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#57| state) #b00000000)) ; \dut.regs[1]
-(define-fun |kpe01_formal#88| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#56| state) #b00000000)) ; \dut.regs[2]
-(define-fun |kpe01_formal#89| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#55| state) #b00000000)) ; \dut.regs[3]
-(define-fun |kpe01_formal#90| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#54| state) #b00000000)) ; \dut.regs[4]
-(define-fun |kpe01_formal#91| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#53| state) #b00000000)) ; \dut.regs[5]
-(define-fun |kpe01_formal#92| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#52| state) #b00000000)) ; \dut.regs[6]
-(define-fun |kpe01_formal#93| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#51| state) #b00000000)) ; \dut.regs[7]
+(define-fun |kpe01_formal_n debug_pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#88| state))
+(define-fun |kpe01_formal#89| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#58| state) #b00000000)) ; \dut.regs[0]
+(define-fun |kpe01_formal#90| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#57| state) #b00000000)) ; \dut.regs[1]
+(define-fun |kpe01_formal#91| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#56| state) #b00000000)) ; \dut.regs[2]
+(define-fun |kpe01_formal#92| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#55| state) #b00000000)) ; \dut.regs[3]
+(define-fun |kpe01_formal#93| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#54| state) #b00000000)) ; \dut.regs[4]
+(define-fun |kpe01_formal#94| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#53| state) #b00000000)) ; \dut.regs[5]
+(define-fun |kpe01_formal#95| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#52| state) #b00000000)) ; \dut.regs[6]
+(define-fun |kpe01_formal#96| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#51| state) #b00000000)) ; \dut.regs[7]
 ; yosys-smt2-wire debug_regs 64
-(define-fun |kpe01_formal_n debug_regs| ((state |kpe01_formal_s|)) (_ BitVec 64) (concat (|kpe01_formal#93| state) (concat (|kpe01_formal#92| state) (concat (|kpe01_formal#91| state) (concat (|kpe01_formal#90| state) (concat (|kpe01_formal#89| state) (concat (|kpe01_formal#88| state) (concat (|kpe01_formal#87| state) (|kpe01_formal#86| state)))))))))
-(define-fun |kpe01_formal#94| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#70| state) (|kpe01_formal#67| state) #b000)) ; \dut.state
-(define-fun |kpe01_formal#95| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b110)) ; $flatten\dut.$kpe01_core.sv:128$eq$503_Y
-(define-fun |kpe01_formal#96| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#95| state) #b001 (|kpe01_formal#94| state))) ; \debug_state
+(define-fun |kpe01_formal_n debug_regs| ((state |kpe01_formal_s|)) (_ BitVec 64) (concat (|kpe01_formal#96| state) (concat (|kpe01_formal#95| state) (concat (|kpe01_formal#94| state) (concat (|kpe01_formal#93| state) (concat (|kpe01_formal#92| state) (concat (|kpe01_formal#91| state) (concat (|kpe01_formal#90| state) (|kpe01_formal#89| state)))))))))
+(define-fun |kpe01_formal#97| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#73| state) (|kpe01_formal#67| state) #b000)) ; \dut.state
+(define-fun |kpe01_formal#98| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b110)) ; $flatten\dut.$kpe01_core.sv:132$eq$511_Y
+(define-fun |kpe01_formal#99| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#98| state) #b001 (|kpe01_formal#97| state))) ; \debug_state
 ; yosys-smt2-wire debug_state 3
-(define-fun |kpe01_formal_n debug_state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#96| state))
-(define-fun |kpe01_formal#97| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#59| state) #b0000000000000000)) ; \dut.wd_count
+(define-fun |kpe01_formal_n debug_state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#99| state))
+(define-fun |kpe01_formal#100| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#65| state) #b00000000)) ; \dut.valid_words_q
+; yosys-smt2-wire debug_valid_words 8
+(define-fun |kpe01_formal_n debug_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#100| state))
+(define-fun |kpe01_formal#101| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#59| state) #b0000000000000000)) ; \dut.wd_count
 ; yosys-smt2-wire debug_watchdog 16
-(define-fun |kpe01_formal_n debug_watchdog| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#97| state))
+(define-fun |kpe01_formal_n debug_watchdog| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#101| state))
 ; yosys-smt2-memory dut.g_ff_store.u_progmem.mem 7 32 1 1 sync
 ; yosys-smt2-witness {"path": ["\\dut", "\\g_ff_store.u_progmem", "\\mem"], "rom": false, "size": 128, "smtname": "dut.g_ff_store.u_progmem.mem", "statebv": false, "type": "mem", "uninitialized": [{"offset": 0, "width": 4096}], "width": 32}
-(declare-fun |kpe01_formal#98#0| (|kpe01_formal_s|) (Array (_ BitVec 7) (_ BitVec 32))) ; dut.g_ff_store.u_progmem.mem
-(define-fun |kpe01_formal_m dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (Array (_ BitVec 7) (_ BitVec 32)) (|kpe01_formal#98#0| state))
-; yosys-smt2-anyseq kpe01_formal#99 2 $auto$setundef.cc:84:formal_driver$6406
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 99, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#99| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.prog_raddr [1:0]
-; yosys-smt2-anyseq kpe01_formal#100 1 $auto$setundef.cc:84:formal_driver$6436
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 100, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#100| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [2]
-; yosys-smt2-anyseq kpe01_formal#101 1 $auto$setundef.cc:84:formal_driver$6378
-; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 101, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#101| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [3]
-; yosys-smt2-anyseq kpe01_formal#102 1 $auto$setundef.cc:84:formal_driver$6416
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 102, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#102| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [4]
-; yosys-smt2-anyseq kpe01_formal#103 1 $auto$setundef.cc:84:formal_driver$6346
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 103, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#103| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [5]
-; yosys-smt2-anyseq kpe01_formal#104 1 $auto$setundef.cc:84:formal_driver$6340
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 104, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#104| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [6]
-; yosys-smt2-anyseq kpe01_formal#105 1 $auto$setundef.cc:84:formal_driver$6380
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_rsel"], "smtbool": false, "smtname": 105, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#105| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_rsel
-(define-fun |kpe01_formal#106| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (= ((_ extract 0 0) (|kpe01_formal#105| state)) #b1) (concat (|kpe01_formal#104| state) (concat (|kpe01_formal#103| state) (concat (|kpe01_formal#102| state) (concat (|kpe01_formal#101| state) (concat (|kpe01_formal#100| state) (|kpe01_formal#99| state)))))) (|kpe01_formal#85| state))) ; \dut.g_ff_store.u_progmem.raddr
-(define-fun |kpe01_formal_m:R0A dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#106| state)) ; \dut.g_ff_store.u_progmem.raddr
-(define-fun |kpe01_formal#107| ((state |kpe01_formal_s|)) (_ BitVec 32) (select (|kpe01_formal#98#0| state) (|kpe01_formal_m:R0A dut.g_ff_store.u_progmem.mem| state))) ; \dut.mem_rdata
-(define-fun |kpe01_formal_m:R0D dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#107| state))
-(define-fun |kpe01_formal#108| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#65| state) #b00000000)) ; \dut.valid_words_q
-(define-fun |kpe01_formal#109| ((state |kpe01_formal_s|)) Bool (bvult (concat #b0 (|kpe01_formal#85| state)) (|kpe01_formal#108| state))) ; $flatten\dut.$kpe01_core.sv:170$lt$510_Y
-(define-fun |kpe01_formal#110| ((state |kpe01_formal_s|)) (_ BitVec 32) (ite (|kpe01_formal#109| state) (|kpe01_formal#107| state) #b11111111111111111111111111111111)) ; \dut.instr
-(define-fun |kpe01_formal#111| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b111)) ; $flatten\dut.$procmux$1899_CMP
-(define-fun |kpe01_formal#112| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b110)) ; $flatten\dut.$procmux$1900_CMP
-(define-fun |kpe01_formal#113| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b101)) ; $flatten\dut.$procmux$1901_CMP
-(define-fun |kpe01_formal#114| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b100)) ; $flatten\dut.$procmux$1902_CMP
-(define-fun |kpe01_formal#115| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b011)) ; $flatten\dut.$procmux$1903_CMP
-(define-fun |kpe01_formal#116| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b010)) ; $flatten\dut.$procmux$1904_CMP
-(define-fun |kpe01_formal#117| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#110| state)) #b001)) ; $flatten\dut.$procmux$1905_CMP
-(define-fun |kpe01_formal#118| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 21 21) (|kpe01_formal#110| state)) #b1) (= ((_ extract 22 22) (|kpe01_formal#110| state)) #b1) (= ((_ extract 23 23) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$procmux$1906_CMP
-(define-fun |kpe01_formal#119| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#118| state) (|kpe01_formal#86| state) (ite (|kpe01_formal#117| state) (|kpe01_formal#87| state) (ite (|kpe01_formal#116| state) (|kpe01_formal#88| state) (ite (|kpe01_formal#115| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#114| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#113| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#112| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#111| state) (|kpe01_formal#93| state) (|kpe01_formal#33| state)))))))))) ; $flatten\dut.$0$mem2reg_rd$\regs$kpe01_core.sv:221$489_DATA[7:0]$901
-(define-fun |kpe01_formal#120| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 25 21) (|kpe01_formal#110| state)) #b01000)) ; $flatten\dut.$kpe01_core.sv:221$lt$529_Y
-(define-fun |kpe01_formal#121| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#120| state) (|kpe01_formal#119| state) #b00000000)) ; \dut.u_alu.a
+(declare-fun |kpe01_formal#102#0| (|kpe01_formal_s|) (Array (_ BitVec 7) (_ BitVec 32))) ; dut.g_ff_store.u_progmem.mem
+(define-fun |kpe01_formal_m dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (Array (_ BitVec 7) (_ BitVec 32)) (|kpe01_formal#102#0| state))
+; yosys-smt2-anyseq kpe01_formal#103 1 $auto$setundef.cc:84:formal_driver$6438
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 103, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#103| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [0]
+; yosys-smt2-anyseq kpe01_formal#104 1 $auto$setundef.cc:84:formal_driver$6424
+; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 104, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#104| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [1]
+; yosys-smt2-anyseq kpe01_formal#105 1 $auto$setundef.cc:84:formal_driver$6482
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 105, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#105| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [2]
+; yosys-smt2-anyseq kpe01_formal#106 1 $auto$setundef.cc:84:formal_driver$6432
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 106, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#106| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [3]
+; yosys-smt2-anyseq kpe01_formal#107 1 $auto$setundef.cc:84:formal_driver$6466
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 107, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#107| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [4]
+; yosys-smt2-anyseq kpe01_formal#108 1 $auto$setundef.cc:84:formal_driver$6458
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 108, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#108| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [5]
+; yosys-smt2-anyseq kpe01_formal#109 1 $auto$setundef.cc:84:formal_driver$6504
+; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\prog_raddr"], "smtbool": false, "smtname": 109, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#109| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_raddr [6]
+; yosys-smt2-anyseq kpe01_formal#110 1 $auto$setundef.cc:84:formal_driver$6470
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_rsel"], "smtbool": false, "smtname": 110, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#110| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_rsel
+(define-fun |kpe01_formal#111| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (= ((_ extract 0 0) (|kpe01_formal#110| state)) #b1) (concat (|kpe01_formal#109| state) (concat (|kpe01_formal#108| state) (concat (|kpe01_formal#107| state) (concat (|kpe01_formal#106| state) (concat (|kpe01_formal#105| state) (concat (|kpe01_formal#104| state) (|kpe01_formal#103| state))))))) (|kpe01_formal#88| state))) ; \dut.g_ff_store.u_progmem.raddr
+(define-fun |kpe01_formal_m:R0A dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#111| state)) ; \dut.g_ff_store.u_progmem.raddr
+(define-fun |kpe01_formal#112| ((state |kpe01_formal_s|)) (_ BitVec 32) (select (|kpe01_formal#102#0| state) (|kpe01_formal_m:R0A dut.g_ff_store.u_progmem.mem| state))) ; \dut.mem_rdata
+(define-fun |kpe01_formal_m:R0D dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#112| state))
+(define-fun |kpe01_formal#113| ((state |kpe01_formal_s|)) Bool (bvult (concat #b0 (|kpe01_formal#88| state)) (|kpe01_formal#100| state))) ; $flatten\dut.$kpe01_core.sv:175$lt$518_Y
+(define-fun |kpe01_formal#114| ((state |kpe01_formal_s|)) (_ BitVec 32) (ite (|kpe01_formal#113| state) (|kpe01_formal#112| state) #b11111111111111111111111111111111)) ; \dut.instr
+(define-fun |kpe01_formal#115| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b111)) ; $flatten\dut.$procmux$1911_CMP
+(define-fun |kpe01_formal#116| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b110)) ; $flatten\dut.$procmux$1912_CMP
+(define-fun |kpe01_formal#117| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b101)) ; $flatten\dut.$procmux$1913_CMP
+(define-fun |kpe01_formal#118| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b100)) ; $flatten\dut.$procmux$1914_CMP
+(define-fun |kpe01_formal#119| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b011)) ; $flatten\dut.$procmux$1915_CMP
+(define-fun |kpe01_formal#120| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b010)) ; $flatten\dut.$procmux$1916_CMP
+(define-fun |kpe01_formal#121| ((state |kpe01_formal_s|)) Bool (= ((_ extract 23 21) (|kpe01_formal#114| state)) #b001)) ; $flatten\dut.$procmux$1917_CMP
+(define-fun |kpe01_formal#122| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 21 21) (|kpe01_formal#114| state)) #b1) (= ((_ extract 22 22) (|kpe01_formal#114| state)) #b1) (= ((_ extract 23 23) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$procmux$1918_CMP
+(define-fun |kpe01_formal#123| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#122| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#121| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#120| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#119| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#118| state) (|kpe01_formal#93| state) (ite (|kpe01_formal#117| state) (|kpe01_formal#94| state) (ite (|kpe01_formal#116| state) (|kpe01_formal#95| state) (ite (|kpe01_formal#115| state) (|kpe01_formal#96| state) (|kpe01_formal#33| state)))))))))) ; $flatten\dut.$0$mem2reg_rd$\regs$kpe01_core.sv:226$497_DATA[7:0]$909
+(define-fun |kpe01_formal#124| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 25 21) (|kpe01_formal#114| state)) #b01000)) ; $flatten\dut.$kpe01_core.sv:226$lt$537_Y
+(define-fun |kpe01_formal#125| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#124| state) (|kpe01_formal#123| state) #b00000000)) ; \dut.u_alu.a
 ; yosys-smt2-wire dut.alu_a 8
-(define-fun |kpe01_formal_n dut.alu_a| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#121| state))
-(define-fun |kpe01_formal#122| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b111)) ; $flatten\dut.$procmux$917_CMP
-(define-fun |kpe01_formal#123| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b110)) ; $flatten\dut.$procmux$918_CMP
-(define-fun |kpe01_formal#124| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b101)) ; $flatten\dut.$procmux$919_CMP
-(define-fun |kpe01_formal#125| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b100)) ; $flatten\dut.$procmux$920_CMP
-(define-fun |kpe01_formal#126| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b011)) ; $flatten\dut.$procmux$921_CMP
-(define-fun |kpe01_formal#127| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b010)) ; $flatten\dut.$procmux$922_CMP
-(define-fun |kpe01_formal#128| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#110| state)) #b001)) ; $flatten\dut.$procmux$923_CMP
-(define-fun |kpe01_formal#129| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 8 8) (|kpe01_formal#110| state)) #b1) (= ((_ extract 9 9) (|kpe01_formal#110| state)) #b1) (= ((_ extract 10 10) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:417$eq$877_Y
-(define-fun |kpe01_formal#130| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#129| state) (|kpe01_formal#86| state) (ite (|kpe01_formal#128| state) (|kpe01_formal#87| state) (ite (|kpe01_formal#127| state) (|kpe01_formal#88| state) (ite (|kpe01_formal#126| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#125| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#124| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#123| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#122| state) (|kpe01_formal#93| state) (|kpe01_formal#0| state)))))))))) ; $flatten\dut.$0$mem2reg_rd$\regs$kpe01_core.sv:222$490_DATA[7:0]$904
-(define-fun |kpe01_formal#131| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001101)) ; $flatten\dut.$kpe01_core.sv:222$eq$531_Y
-(define-fun |kpe01_formal#132| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#131| state) ((_ extract 7 0) (|kpe01_formal#110| state)) (|kpe01_formal#130| state))) ; \dut.u_alu.b
+(define-fun |kpe01_formal_n dut.alu_a| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#125| state))
+(define-fun |kpe01_formal#126| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b111)) ; $flatten\dut.$procmux$929_CMP
+(define-fun |kpe01_formal#127| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b110)) ; $flatten\dut.$procmux$930_CMP
+(define-fun |kpe01_formal#128| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b101)) ; $flatten\dut.$procmux$931_CMP
+(define-fun |kpe01_formal#129| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b100)) ; $flatten\dut.$procmux$932_CMP
+(define-fun |kpe01_formal#130| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b011)) ; $flatten\dut.$procmux$933_CMP
+(define-fun |kpe01_formal#131| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b010)) ; $flatten\dut.$procmux$934_CMP
+(define-fun |kpe01_formal#132| ((state |kpe01_formal_s|)) Bool (= ((_ extract 10 8) (|kpe01_formal#114| state)) #b001)) ; $flatten\dut.$procmux$935_CMP
+(define-fun |kpe01_formal#133| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 8 8) (|kpe01_formal#114| state)) #b1) (= ((_ extract 9 9) (|kpe01_formal#114| state)) #b1) (= ((_ extract 10 10) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:422$eq$885_Y
+(define-fun |kpe01_formal#134| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#133| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#132| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#130| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#129| state) (|kpe01_formal#93| state) (ite (|kpe01_formal#128| state) (|kpe01_formal#94| state) (ite (|kpe01_formal#127| state) (|kpe01_formal#95| state) (ite (|kpe01_formal#126| state) (|kpe01_formal#96| state) (|kpe01_formal#0| state)))))))))) ; $flatten\dut.$0$mem2reg_rd$\regs$kpe01_core.sv:227$498_DATA[7:0]$912
+(define-fun |kpe01_formal#135| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001101)) ; $flatten\dut.$kpe01_core.sv:227$eq$539_Y
+(define-fun |kpe01_formal#136| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#135| state) ((_ extract 7 0) (|kpe01_formal#114| state)) (|kpe01_formal#134| state))) ; \dut.u_alu.b
 ; yosys-smt2-wire dut.alu_b 8
-(define-fun |kpe01_formal_n dut.alu_b| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#132| state))
-(define-fun |kpe01_formal#133| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00110)) ; $flatten\dut.\u_alu.$procmux$5793_CMP
-(define-fun |kpe01_formal#134| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00101)) ; $flatten\dut.\u_alu.$procmux$5794_CMP
-(define-fun |kpe01_formal#135| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00100)) ; $flatten\dut.\u_alu.$procmux$5795_CMP
-(define-fun |kpe01_formal#136| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00011)) ; $flatten\dut.\u_alu.$procmux$5796_CMP
-(define-fun |kpe01_formal#137| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00010)) ; $flatten\dut.\u_alu.$procmux$5797_CMP
-(define-fun |kpe01_formal#138| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#110| state)) #b00001)) ; $flatten\dut.\u_alu.$procmux$5798_CMP
-(define-fun |kpe01_formal#139| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 11 11) (|kpe01_formal#110| state)) #b1) (= ((_ extract 12 12) (|kpe01_formal#110| state)) #b1) (= ((_ extract 13 13) (|kpe01_formal#110| state)) #b1) (= ((_ extract 14 14) (|kpe01_formal#110| state)) #b1) (= ((_ extract 15 15) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.\u_alu.$procmux$5799_CMP
-(define-fun |kpe01_formal#140| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#133| state) (|kpe01_formal#134| state) (|kpe01_formal#135| state) (|kpe01_formal#136| state) (|kpe01_formal#137| state) (|kpe01_formal#138| state) (|kpe01_formal#139| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6152
-(define-fun |kpe01_formal#141| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#140| state) #b1 #b0)) ; \dut.alu_legal
+(define-fun |kpe01_formal_n dut.alu_b| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#136| state))
+(define-fun |kpe01_formal#137| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00110)) ; $flatten\dut.\u_alu.$procmux$5805_CMP
+(define-fun |kpe01_formal#138| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00101)) ; $flatten\dut.\u_alu.$procmux$5806_CMP
+(define-fun |kpe01_formal#139| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00100)) ; $flatten\dut.\u_alu.$procmux$5807_CMP
+(define-fun |kpe01_formal#140| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00011)) ; $flatten\dut.\u_alu.$procmux$5808_CMP
+(define-fun |kpe01_formal#141| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00010)) ; $flatten\dut.\u_alu.$procmux$5809_CMP
+(define-fun |kpe01_formal#142| ((state |kpe01_formal_s|)) Bool (= ((_ extract 15 11) (|kpe01_formal#114| state)) #b00001)) ; $flatten\dut.\u_alu.$procmux$5810_CMP
+(define-fun |kpe01_formal#143| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 11 11) (|kpe01_formal#114| state)) #b1) (= ((_ extract 12 12) (|kpe01_formal#114| state)) #b1) (= ((_ extract 13 13) (|kpe01_formal#114| state)) #b1) (= ((_ extract 14 14) (|kpe01_formal#114| state)) #b1) (= ((_ extract 15 15) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.\u_alu.$procmux$5811_CMP
+(define-fun |kpe01_formal#144| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#137| state) (|kpe01_formal#138| state) (|kpe01_formal#139| state) (|kpe01_formal#140| state) (|kpe01_formal#141| state) (|kpe01_formal#142| state) (|kpe01_formal#143| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6175
+(define-fun |kpe01_formal#145| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#144| state) #b1 #b0)) ; \dut.alu_legal
 ; yosys-smt2-wire dut.alu_legal 1
-(define-fun |kpe01_formal_n dut.alu_legal| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#141| state)) #b1))
+(define-fun |kpe01_formal_n dut.alu_legal| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#145| state)) #b1))
 ; yosys-smt2-wire dut.alu_op 5
-(define-fun |kpe01_formal_n dut.alu_op| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 15 11) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.alu_op| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 15 11) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.alu_rs2 3
-(define-fun |kpe01_formal_n dut.alu_rs2| ((state |kpe01_formal_s|)) (_ BitVec 3) ((_ extract 10 8) (|kpe01_formal#110| state)))
-(define-fun |kpe01_formal#142| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvlshr (|kpe01_formal#121| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#132| state))))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:18$shr$8_Y
-(define-fun |kpe01_formal#143| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvshl (|kpe01_formal#121| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#132| state))))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:17$shl$7_Y
-(define-fun |kpe01_formal#144| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvxor (|kpe01_formal#121| state) (|kpe01_formal#132| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:16$xor$6_Y
-(define-fun |kpe01_formal#145| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvor (|kpe01_formal#121| state) (|kpe01_formal#132| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:15$or$5_Y
-(define-fun |kpe01_formal#146| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvand (|kpe01_formal#121| state) (|kpe01_formal#132| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:14$and$4_Y
-(define-fun |kpe01_formal#147| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvsub (|kpe01_formal#121| state) (|kpe01_formal#132| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:13$sub$3_Y
-(define-fun |kpe01_formal#148| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvadd (|kpe01_formal#121| state) (|kpe01_formal#132| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:12$add$2_Y
-(define-fun |kpe01_formal#149| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#139| state) (|kpe01_formal#148| state) (ite (|kpe01_formal#138| state) (|kpe01_formal#147| state) (ite (|kpe01_formal#137| state) (|kpe01_formal#146| state) (ite (|kpe01_formal#136| state) (|kpe01_formal#145| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#144| state) (ite (|kpe01_formal#134| state) (|kpe01_formal#143| state) (ite (|kpe01_formal#133| state) (|kpe01_formal#142| state) #b00000000)))))))) ; \dut.alu_y
+(define-fun |kpe01_formal_n dut.alu_rs2| ((state |kpe01_formal_s|)) (_ BitVec 3) ((_ extract 10 8) (|kpe01_formal#114| state)))
+(define-fun |kpe01_formal#146| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvlshr (|kpe01_formal#125| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#136| state))))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:18$shr$8_Y
+(define-fun |kpe01_formal#147| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvshl (|kpe01_formal#125| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#136| state))))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:17$shl$7_Y
+(define-fun |kpe01_formal#148| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvxor (|kpe01_formal#125| state) (|kpe01_formal#136| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:16$xor$6_Y
+(define-fun |kpe01_formal#149| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvor (|kpe01_formal#125| state) (|kpe01_formal#136| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:15$or$5_Y
+(define-fun |kpe01_formal#150| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvand (|kpe01_formal#125| state) (|kpe01_formal#136| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:14$and$4_Y
+(define-fun |kpe01_formal#151| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvsub (|kpe01_formal#125| state) (|kpe01_formal#136| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:13$sub$3_Y
+(define-fun |kpe01_formal#152| ((state |kpe01_formal_s|)) (_ BitVec 8) (bvadd (|kpe01_formal#125| state) (|kpe01_formal#136| state))) ; $flatten\dut.\u_alu.$kpe01_alu.sv:12$add$2_Y
+(define-fun |kpe01_formal#153| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#143| state) (|kpe01_formal#152| state) (ite (|kpe01_formal#142| state) (|kpe01_formal#151| state) (ite (|kpe01_formal#141| state) (|kpe01_formal#150| state) (ite (|kpe01_formal#140| state) (|kpe01_formal#149| state) (ite (|kpe01_formal#139| state) (|kpe01_formal#148| state) (ite (|kpe01_formal#138| state) (|kpe01_formal#147| state) (ite (|kpe01_formal#137| state) (|kpe01_formal#146| state) #b00000000)))))))) ; \dut.alu_y
 ; yosys-smt2-wire dut.alu_y 8
-(define-fun |kpe01_formal_n dut.alu_y| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#149| state))
+(define-fun |kpe01_formal_n dut.alu_y| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#153| state))
 ; yosys-smt2-wire dut.bidir_in 8
-(define-fun |kpe01_formal_n dut.bidir_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (concat (|kpe01_formal#79| state) (concat (|kpe01_formal#78| state) (concat (|kpe01_formal#77| state) (|kpe01_formal#76| state)))))))))
-(define-fun |kpe01_formal#150| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#50| state) #b00)) ; \dut.bidir_mode[0]
+(define-fun |kpe01_formal_n dut.bidir_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#86| state) (concat (|kpe01_formal#85| state) (concat (|kpe01_formal#84| state) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (|kpe01_formal#79| state)))))))))
+(define-fun |kpe01_formal#154| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#50| state) #b00)) ; \dut.bidir_mode[0]
 ; yosys-smt2-wire dut.bidir_mode[0] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[0]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#150| state))
-(define-fun |kpe01_formal#151| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#49| state) #b00)) ; \dut.bidir_mode[1]
+(define-fun |kpe01_formal_n dut.bidir_mode[0]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#154| state))
+(define-fun |kpe01_formal#155| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#49| state) #b00)) ; \dut.bidir_mode[1]
 ; yosys-smt2-wire dut.bidir_mode[1] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[1]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#151| state))
-(define-fun |kpe01_formal#152| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#48| state) #b00)) ; \dut.bidir_mode[2]
+(define-fun |kpe01_formal_n dut.bidir_mode[1]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#155| state))
+(define-fun |kpe01_formal#156| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#48| state) #b00)) ; \dut.bidir_mode[2]
 ; yosys-smt2-wire dut.bidir_mode[2] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[2]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#152| state))
-(define-fun |kpe01_formal#153| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#47| state) #b00)) ; \dut.bidir_mode[3]
+(define-fun |kpe01_formal_n dut.bidir_mode[2]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#156| state))
+(define-fun |kpe01_formal#157| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#47| state) #b00)) ; \dut.bidir_mode[3]
 ; yosys-smt2-wire dut.bidir_mode[3] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[3]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#153| state))
-(define-fun |kpe01_formal#154| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#46| state) #b00)) ; \dut.bidir_mode[4]
+(define-fun |kpe01_formal_n dut.bidir_mode[3]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#157| state))
+(define-fun |kpe01_formal#158| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#46| state) #b00)) ; \dut.bidir_mode[4]
 ; yosys-smt2-wire dut.bidir_mode[4] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[4]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#154| state))
-(define-fun |kpe01_formal#155| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#45| state) #b00)) ; \dut.bidir_mode[5]
+(define-fun |kpe01_formal_n dut.bidir_mode[4]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#158| state))
+(define-fun |kpe01_formal#159| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#45| state) #b00)) ; \dut.bidir_mode[5]
 ; yosys-smt2-wire dut.bidir_mode[5] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[5]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#155| state))
-(define-fun |kpe01_formal#156| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#44| state) #b00)) ; \dut.bidir_mode[6]
+(define-fun |kpe01_formal_n dut.bidir_mode[5]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#159| state))
+(define-fun |kpe01_formal#160| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#44| state) #b00)) ; \dut.bidir_mode[6]
 ; yosys-smt2-wire dut.bidir_mode[6] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[6]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#156| state))
-(define-fun |kpe01_formal#157| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#43| state) #b00)) ; \dut.bidir_mode[7]
+(define-fun |kpe01_formal_n dut.bidir_mode[6]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#160| state))
+(define-fun |kpe01_formal#161| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#43| state) #b00)) ; \dut.bidir_mode[7]
 ; yosys-smt2-wire dut.bidir_mode[7] 2
-(define-fun |kpe01_formal_n dut.bidir_mode[7]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#157| state))
-(define-fun |kpe01_formal#158| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#37| state) #b00000000)) ; \dut.bidir_prev
+(define-fun |kpe01_formal_n dut.bidir_mode[7]| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#161| state))
+(define-fun |kpe01_formal#162| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#37| state) #b00000000)) ; \dut.bidir_prev
 ; yosys-smt2-wire dut.bidir_prev 8
-(define-fun |kpe01_formal_n dut.bidir_prev| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#158| state))
-(define-fun |kpe01_formal#159| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#39| state) #b00000000)) ; \dut.bidir_sync1
+(define-fun |kpe01_formal_n dut.bidir_prev| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#162| state))
+(define-fun |kpe01_formal#163| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#39| state) #b00000000)) ; \dut.bidir_sync1
 ; yosys-smt2-wire dut.bidir_sync1 8
-(define-fun |kpe01_formal_n dut.bidir_sync1| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#159| state))
-(define-fun |kpe01_formal#160| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#38| state) #b00000000)) ; \dut.bidir_sync2
+(define-fun |kpe01_formal_n dut.bidir_sync1| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#163| state))
+(define-fun |kpe01_formal#164| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#38| state) #b00000000)) ; \dut.bidir_sync2
 ; yosys-smt2-wire dut.bidir_sync2 8
-(define-fun |kpe01_formal_n dut.bidir_sync2| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#160| state))
-(define-fun |kpe01_formal#161| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#70| state) (|kpe01_formal#68| state) #b0)) ; \dut.z_flag
-(define-fun |kpe01_formal#162| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#161| state))) ; $flatten\dut.$kpe01_core.sv:112$not$501_Y
-(define-fun |kpe01_formal#163| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001000)) ; $flatten\dut.$kpe01_core.sv:112$eq$500_Y
-(define-fun |kpe01_formal#164| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#163| state) (|kpe01_formal#161| state) (|kpe01_formal#162| state))) ; \dut.br_take
+(define-fun |kpe01_formal_n dut.bidir_sync2| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#164| state))
+(define-fun |kpe01_formal#165| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#70| state) #b0)) ; \dut.z_flag
+(define-fun |kpe01_formal#166| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#165| state))) ; $flatten\dut.$kpe01_core.sv:116$not$509_Y
+(define-fun |kpe01_formal#167| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001000)) ; $flatten\dut.$kpe01_core.sv:116$eq$508_Y
+(define-fun |kpe01_formal#168| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#167| state) (|kpe01_formal#165| state) (|kpe01_formal#166| state))) ; \dut.br_take
 ; yosys-smt2-wire dut.br_take 1
-(define-fun |kpe01_formal_n dut.br_take| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#164| state)) #b1))
+(define-fun |kpe01_formal_n dut.br_take| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#168| state)) #b1))
 ; yosys-smt2-wire dut.clk 1
 ; yosys-smt2-clock dut.clk posedge
-(define-fun |kpe01_formal_n dut.clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#84| state))
+(define-fun |kpe01_formal_n dut.clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#87| state))
 ; yosys-smt2-wire dut.debug_pc 7
-(define-fun |kpe01_formal_n dut.debug_pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#85| state))
+(define-fun |kpe01_formal_n dut.debug_pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#88| state))
 ; yosys-smt2-wire dut.debug_regs 64
-(define-fun |kpe01_formal_n dut.debug_regs| ((state |kpe01_formal_s|)) (_ BitVec 64) (concat (|kpe01_formal#93| state) (concat (|kpe01_formal#92| state) (concat (|kpe01_formal#91| state) (concat (|kpe01_formal#90| state) (concat (|kpe01_formal#89| state) (concat (|kpe01_formal#88| state) (concat (|kpe01_formal#87| state) (|kpe01_formal#86| state)))))))))
+(define-fun |kpe01_formal_n dut.debug_regs| ((state |kpe01_formal_s|)) (_ BitVec 64) (concat (|kpe01_formal#96| state) (concat (|kpe01_formal#95| state) (concat (|kpe01_formal#94| state) (concat (|kpe01_formal#93| state) (concat (|kpe01_formal#92| state) (concat (|kpe01_formal#91| state) (concat (|kpe01_formal#90| state) (|kpe01_formal#89| state)))))))))
 ; yosys-smt2-wire dut.debug_state 3
-(define-fun |kpe01_formal_n dut.debug_state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#96| state))
+(define-fun |kpe01_formal_n dut.debug_state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#99| state))
+; yosys-smt2-wire dut.debug_valid_words 8
+(define-fun |kpe01_formal_n dut.debug_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#100| state))
 ; yosys-smt2-wire dut.debug_watchdog 16
-(define-fun |kpe01_formal_n dut.debug_watchdog| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#97| state))
-(define-fun |kpe01_formal#165| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#70| state) (|kpe01_formal#62| state) #b00000)) ; \dut.edge_pin_latched
+(define-fun |kpe01_formal_n dut.debug_watchdog| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#101| state))
+(define-fun |kpe01_formal#169| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#73| state) (|kpe01_formal#62| state) #b00000)) ; \dut.edge_pin_latched
 ; yosys-smt2-wire dut.edge_pin_latched 5
-(define-fun |kpe01_formal_n dut.edge_pin_latched| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#165| state))
-(define-fun |kpe01_formal#166| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#70| state) (|kpe01_formal#61| state) #b0)) ; \dut.edge_rising_latched
+(define-fun |kpe01_formal_n dut.edge_pin_latched| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#169| state))
+(define-fun |kpe01_formal#170| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#61| state) #b0)) ; \dut.edge_rising_latched
 ; yosys-smt2-wire dut.edge_rising_latched 1
-(define-fun |kpe01_formal_n dut.edge_rising_latched| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#166| state)) #b1))
-(define-fun |kpe01_formal#167| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#41| state) #b00000000)) ; \dut.pins_sync2
-(define-fun |kpe01_formal#168| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b100)) ; $flatten\dut.$kpe01_core.sv:200$eq$514_Y
-(define-fun |kpe01_formal#169| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#168| state) (|kpe01_formal#165| state) ((_ extract 25 21) (|kpe01_formal#110| state)))) ; \dut.watch_pin
-(define-fun |kpe01_formal#170| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#169| state) #b01000)) ; $flatten\dut.$kpe01_core.sv:204$lt$519_Y
-(define-fun |kpe01_formal#171| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#170| state) (|kpe01_formal#167| state) (|kpe01_formal#160| state))) ; \dut.selected_inputs
-(define-fun |kpe01_formal#172| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#171| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#169| state)))))) ; $flatten\dut.$kpe01_core.sv:214$shiftx$521_Y
-(define-fun |kpe01_formal#173| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#172| state))) ; $flatten\dut.$kpe01_core.sv:216$not$526_Y
-(define-fun |kpe01_formal#174| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#40| state) #b00000000)) ; \dut.pins_prev
-(define-fun |kpe01_formal#175| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#170| state) (|kpe01_formal#174| state) (|kpe01_formal#158| state))) ; \dut.previous_inputs
-(define-fun |kpe01_formal#176| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#175| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#169| state)))))) ; $flatten\dut.$kpe01_core.sv:214$shiftx$522_Y
-(define-fun |kpe01_formal#177| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvand (|kpe01_formal#173| state) (|kpe01_formal#176| state))) ; $flatten\dut.$kpe01_core.sv:216$and$528_Y
-(define-fun |kpe01_formal#178| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#176| state))) ; $flatten\dut.$kpe01_core.sv:214$not$523_Y
-(define-fun |kpe01_formal#179| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvand (|kpe01_formal#172| state) (|kpe01_formal#178| state))) ; $flatten\dut.$kpe01_core.sv:214$and$524_Y
-(define-fun |kpe01_formal#180| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#168| state) (|kpe01_formal#166| state) ((_ extract 0 0) (|kpe01_formal#110| state)))) ; \dut.watch_rising
-(define-fun |kpe01_formal#181| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#180| state)) #b1) (|kpe01_formal#179| state) (|kpe01_formal#177| state))) ; $flatten\dut.$2\edge_seen[0:0]
-(define-fun |kpe01_formal#182| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#169| state) #b10000)) ; $flatten\dut.$kpe01_core.sv:212$lt$520_Y
-(define-fun |kpe01_formal#183| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#182| state) (|kpe01_formal#181| state) #b0)) ; \dut.edge_seen
+(define-fun |kpe01_formal_n dut.edge_rising_latched| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#170| state)) #b1))
+(define-fun |kpe01_formal#171| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#41| state) #b00000000)) ; \dut.pins_sync2
+(define-fun |kpe01_formal#172| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b100)) ; $flatten\dut.$kpe01_core.sv:205$eq$522_Y
+(define-fun |kpe01_formal#173| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#172| state) (|kpe01_formal#169| state) ((_ extract 25 21) (|kpe01_formal#114| state)))) ; \dut.watch_pin
+(define-fun |kpe01_formal#174| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#173| state) #b01000)) ; $flatten\dut.$kpe01_core.sv:209$lt$527_Y
+(define-fun |kpe01_formal#175| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#174| state) (|kpe01_formal#171| state) (|kpe01_formal#164| state))) ; \dut.selected_inputs
+(define-fun |kpe01_formal#176| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#175| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#173| state)))))) ; $flatten\dut.$kpe01_core.sv:219$shiftx$529_Y
+(define-fun |kpe01_formal#177| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#176| state))) ; $flatten\dut.$kpe01_core.sv:221$not$534_Y
+(define-fun |kpe01_formal#178| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#40| state) #b00000000)) ; \dut.pins_prev
+(define-fun |kpe01_formal#179| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#174| state) (|kpe01_formal#178| state) (|kpe01_formal#162| state))) ; \dut.previous_inputs
+(define-fun |kpe01_formal#180| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#179| state) (concat #b00000 ((_ extract 2 0) (|kpe01_formal#173| state)))))) ; $flatten\dut.$kpe01_core.sv:219$shiftx$530_Y
+(define-fun |kpe01_formal#181| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvand (|kpe01_formal#177| state) (|kpe01_formal#180| state))) ; $flatten\dut.$kpe01_core.sv:221$and$536_Y
+(define-fun |kpe01_formal#182| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (|kpe01_formal#180| state))) ; $flatten\dut.$kpe01_core.sv:219$not$531_Y
+(define-fun |kpe01_formal#183| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvand (|kpe01_formal#176| state) (|kpe01_formal#182| state))) ; $flatten\dut.$kpe01_core.sv:219$and$532_Y
+(define-fun |kpe01_formal#184| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#172| state) (|kpe01_formal#170| state) ((_ extract 0 0) (|kpe01_formal#114| state)))) ; \dut.watch_rising
+(define-fun |kpe01_formal#185| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#184| state)) #b1) (|kpe01_formal#183| state) (|kpe01_formal#181| state))) ; $flatten\dut.$2\edge_seen[0:0]
+(define-fun |kpe01_formal#186| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#173| state) #b10000)) ; $flatten\dut.$kpe01_core.sv:217$lt$528_Y
+(define-fun |kpe01_formal#187| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#186| state) (|kpe01_formal#185| state) #b0)) ; \dut.edge_seen
 ; yosys-smt2-wire dut.edge_seen 1
-(define-fun |kpe01_formal_n dut.edge_seen| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#183| state)) #b1))
-(define-fun |kpe01_formal#184| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#63| state) #b0000000000000000)) ; \dut.edge_timeout
+(define-fun |kpe01_formal_n dut.edge_seen| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#187| state)) #b1))
+(define-fun |kpe01_formal#188| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#63| state) #b0000000000000000)) ; \dut.edge_timeout
 ; yosys-smt2-wire dut.edge_timeout 16
-(define-fun |kpe01_formal_n dut.edge_timeout| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#184| state))
+(define-fun |kpe01_formal_n dut.edge_timeout| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#188| state))
+(define-fun |kpe01_formal#189| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#68| state) #b0)) ; \dut.error
+; yosys-smt2-wire dut.error 1
+(define-fun |kpe01_formal_n dut.error| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#189| state)) #b1))
 ; yosys-smt2-wire dut.field_a 5
-(define-fun |kpe01_formal_n dut.field_a| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 25 21) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.field_a| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 25 21) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.field_b 5
-(define-fun |kpe01_formal_n dut.field_b| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 20 16) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.field_b| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 20 16) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.clk 1
 ; yosys-smt2-clock dut.g_ff_store.u_progmem.clk posedge
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#84| state))
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.clk| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#87| state))
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.raddr 7
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#106| state))
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#111| state))
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.rdata 32
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#107| state))
-; yosys-smt2-anyseq kpe01_formal#185 1 $auto$setundef.cc:84:formal_driver$6402
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 185, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#185| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [0]
-; yosys-smt2-anyseq kpe01_formal#186 1 $auto$setundef.cc:84:formal_driver$6470
-; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 186, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#186| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [1]
-; yosys-smt2-anyseq kpe01_formal#187 1 $auto$setundef.cc:84:formal_driver$6408
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 187, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#187| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [2]
-; yosys-smt2-anyseq kpe01_formal#188 1 $auto$setundef.cc:84:formal_driver$6428
-; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 188, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#188| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [3]
-; yosys-smt2-anyseq kpe01_formal#189 1 $auto$setundef.cc:84:formal_driver$6426
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 189, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#189| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [4]
-; yosys-smt2-anyseq kpe01_formal#190 1 $auto$setundef.cc:84:formal_driver$6424
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 190, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#190| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [5]
-; yosys-smt2-anyseq kpe01_formal#191 1 $auto$setundef.cc:84:formal_driver$6422
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 191, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#191| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [6]
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#112| state))
+; yosys-smt2-anyseq kpe01_formal#190 2 $auto$setundef.cc:84:formal_driver$6464
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 190, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#190| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.g_ff_store.u_progmem.waddr [1:0]
+; yosys-smt2-anyseq kpe01_formal#191 1 $auto$setundef.cc:84:formal_driver$6488
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 191, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#191| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [2]
+; yosys-smt2-anyseq kpe01_formal#192 1 $auto$setundef.cc:84:formal_driver$6506
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 192, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#192| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [3]
+; yosys-smt2-anyseq kpe01_formal#193 1 $auto$setundef.cc:84:formal_driver$6490
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 193, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#193| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [4]
+; yosys-smt2-anyseq kpe01_formal#194 1 $auto$setundef.cc:84:formal_driver$6418
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 194, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#194| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [5]
+; yosys-smt2-anyseq kpe01_formal#195 1 $auto$setundef.cc:84:formal_driver$6498
+; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\waddr"], "smtbool": false, "smtname": 195, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#195| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.waddr [6]
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.waddr 7
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.waddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#191| state) (concat (|kpe01_formal#190| state) (concat (|kpe01_formal#189| state) (concat (|kpe01_formal#188| state) (concat (|kpe01_formal#187| state) (concat (|kpe01_formal#186| state) (|kpe01_formal#185| state))))))))
-; yosys-smt2-anyseq kpe01_formal#192 1 $auto$setundef.cc:84:formal_driver$6420
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 192, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#192| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [0]
-; yosys-smt2-anyseq kpe01_formal#193 1 $auto$setundef.cc:84:formal_driver$6418
-; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 193, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#193| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [1]
-; yosys-smt2-anyseq kpe01_formal#194 1 $auto$setundef.cc:84:formal_driver$6334
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 194, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#194| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [2]
-; yosys-smt2-anyseq kpe01_formal#195 1 $auto$setundef.cc:84:formal_driver$6386
-; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 195, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#195| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [3]
-; yosys-smt2-anyseq kpe01_formal#196 1 $auto$setundef.cc:84:formal_driver$6370
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 196, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#196| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [4]
-; yosys-smt2-anyseq kpe01_formal#197 1 $auto$setundef.cc:84:formal_driver$6368
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 197, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#197| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [5]
-; yosys-smt2-anyseq kpe01_formal#198 1 $auto$setundef.cc:84:formal_driver$6382
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 198, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#198| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [6]
-; yosys-smt2-anyseq kpe01_formal#199 2 $auto$setundef.cc:84:formal_driver$6358
-; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 199, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#199| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.g_ff_store.u_progmem.wdata [8:7]
-; yosys-smt2-anyseq kpe01_formal#200 1 $auto$setundef.cc:84:formal_driver$6350
-; yosys-smt2-witness {"offset": 9, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 200, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#200| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [9]
-; yosys-smt2-anyseq kpe01_formal#201 1 $auto$setundef.cc:84:formal_driver$6360
-; yosys-smt2-witness {"offset": 10, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 201, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#201| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [10]
-; yosys-smt2-anyseq kpe01_formal#202 1 $auto$setundef.cc:84:formal_driver$6454
-; yosys-smt2-witness {"offset": 11, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 202, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#202| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [11]
-; yosys-smt2-anyseq kpe01_formal#203 1 $auto$setundef.cc:84:formal_driver$6348
-; yosys-smt2-witness {"offset": 12, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 203, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#203| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [12]
-; yosys-smt2-anyseq kpe01_formal#204 1 $auto$setundef.cc:84:formal_driver$6376
-; yosys-smt2-witness {"offset": 13, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 204, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#204| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [13]
-; yosys-smt2-anyseq kpe01_formal#205 1 $auto$setundef.cc:84:formal_driver$6464
-; yosys-smt2-witness {"offset": 14, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 205, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#205| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [14]
-; yosys-smt2-anyseq kpe01_formal#206 1 $auto$setundef.cc:84:formal_driver$6456
-; yosys-smt2-witness {"offset": 15, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 206, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#206| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [15]
-; yosys-smt2-anyseq kpe01_formal#207 1 $auto$setundef.cc:84:formal_driver$6332
-; yosys-smt2-witness {"offset": 16, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 207, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#207| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [16]
-; yosys-smt2-anyseq kpe01_formal#208 1 $auto$setundef.cc:84:formal_driver$6450
-; yosys-smt2-witness {"offset": 17, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 208, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#208| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [17]
-; yosys-smt2-anyseq kpe01_formal#209 1 $auto$setundef.cc:84:formal_driver$6412
-; yosys-smt2-witness {"offset": 18, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 209, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#209| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [18]
-; yosys-smt2-anyseq kpe01_formal#210 1 $auto$setundef.cc:84:formal_driver$6452
-; yosys-smt2-witness {"offset": 19, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 210, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#210| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [19]
-; yosys-smt2-anyseq kpe01_formal#211 1 $auto$setundef.cc:84:formal_driver$6410
-; yosys-smt2-witness {"offset": 20, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 211, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#211| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [20]
-; yosys-smt2-anyseq kpe01_formal#212 1 $auto$setundef.cc:84:formal_driver$6472
-; yosys-smt2-witness {"offset": 21, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 212, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#212| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [21]
-; yosys-smt2-anyseq kpe01_formal#213 1 $auto$setundef.cc:84:formal_driver$6442
-; yosys-smt2-witness {"offset": 22, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 213, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#213| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [22]
-; yosys-smt2-anyseq kpe01_formal#214 1 $auto$setundef.cc:84:formal_driver$6438
-; yosys-smt2-witness {"offset": 23, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 214, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#214| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [23]
-; yosys-smt2-anyseq kpe01_formal#215 1 $auto$setundef.cc:84:formal_driver$6414
-; yosys-smt2-witness {"offset": 24, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 215, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#215| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [24]
-; yosys-smt2-anyseq kpe01_formal#216 1 $auto$setundef.cc:84:formal_driver$6336
-; yosys-smt2-witness {"offset": 25, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 216, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#216| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [25]
-; yosys-smt2-anyseq kpe01_formal#217 1 $auto$setundef.cc:84:formal_driver$6444
-; yosys-smt2-witness {"offset": 26, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 217, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#217| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [26]
-; yosys-smt2-anyseq kpe01_formal#218 1 $auto$setundef.cc:84:formal_driver$6338
-; yosys-smt2-witness {"offset": 27, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 218, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#218| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [27]
-; yosys-smt2-anyseq kpe01_formal#219 1 $auto$setundef.cc:84:formal_driver$6400
-; yosys-smt2-witness {"offset": 28, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 219, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#219| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [28]
-; yosys-smt2-anyseq kpe01_formal#220 1 $auto$setundef.cc:84:formal_driver$6458
-; yosys-smt2-witness {"offset": 29, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 220, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#220| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [29]
-; yosys-smt2-anyseq kpe01_formal#221 1 $auto$setundef.cc:84:formal_driver$6362
-; yosys-smt2-witness {"offset": 30, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 221, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#221| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [30]
-; yosys-smt2-anyseq kpe01_formal#222 1 $auto$setundef.cc:84:formal_driver$6432
-; yosys-smt2-witness {"offset": 31, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 222, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#222| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [31]
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.waddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (concat (|kpe01_formal#192| state) (concat (|kpe01_formal#191| state) (|kpe01_formal#190| state)))))))
+; yosys-smt2-anyseq kpe01_formal#196 1 $auto$setundef.cc:84:formal_driver$6446
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 196, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#196| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [0]
+; yosys-smt2-anyseq kpe01_formal#197 1 $auto$setundef.cc:84:formal_driver$6378
+; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 197, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#197| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [1]
+; yosys-smt2-anyseq kpe01_formal#198 1 $auto$setundef.cc:84:formal_driver$6384
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 198, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#198| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [2]
+; yosys-smt2-anyseq kpe01_formal#199 1 $auto$setundef.cc:84:formal_driver$6380
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 199, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#199| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [3]
+; yosys-smt2-anyseq kpe01_formal#200 1 $auto$setundef.cc:84:formal_driver$6492
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 200, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#200| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [4]
+; yosys-smt2-anyseq kpe01_formal#201 1 $auto$setundef.cc:84:formal_driver$6496
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 201, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#201| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [5]
+; yosys-smt2-anyseq kpe01_formal#202 2 $auto$setundef.cc:84:formal_driver$6510
+; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 202, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#202| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.g_ff_store.u_progmem.wdata [7:6]
+; yosys-smt2-anyseq kpe01_formal#203 2 $auto$setundef.cc:84:formal_driver$6508
+; yosys-smt2-witness {"offset": 8, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 203, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#203| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.g_ff_store.u_progmem.wdata [9:8]
+; yosys-smt2-anyseq kpe01_formal#204 1 $auto$setundef.cc:84:formal_driver$6456
+; yosys-smt2-witness {"offset": 10, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 204, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#204| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [10]
+; yosys-smt2-anyseq kpe01_formal#205 1 $auto$setundef.cc:84:formal_driver$6502
+; yosys-smt2-witness {"offset": 11, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 205, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#205| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [11]
+; yosys-smt2-anyseq kpe01_formal#206 1 $auto$setundef.cc:84:formal_driver$6462
+; yosys-smt2-witness {"offset": 12, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 206, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#206| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [12]
+; yosys-smt2-anyseq kpe01_formal#207 1 $auto$setundef.cc:84:formal_driver$6442
+; yosys-smt2-witness {"offset": 13, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 207, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#207| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [13]
+; yosys-smt2-anyseq kpe01_formal#208 1 $auto$setundef.cc:84:formal_driver$6454
+; yosys-smt2-witness {"offset": 14, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 208, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#208| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [14]
+; yosys-smt2-anyseq kpe01_formal#209 1 $auto$setundef.cc:84:formal_driver$6400
+; yosys-smt2-witness {"offset": 15, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 209, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#209| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [15]
+; yosys-smt2-anyseq kpe01_formal#210 1 $auto$setundef.cc:84:formal_driver$6494
+; yosys-smt2-witness {"offset": 16, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 210, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#210| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [16]
+; yosys-smt2-anyseq kpe01_formal#211 1 $auto$setundef.cc:84:formal_driver$6486
+; yosys-smt2-witness {"offset": 17, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 211, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#211| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [17]
+; yosys-smt2-anyseq kpe01_formal#212 1 $auto$setundef.cc:84:formal_driver$6402
+; yosys-smt2-witness {"offset": 18, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 212, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#212| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [18]
+; yosys-smt2-anyseq kpe01_formal#213 1 $auto$setundef.cc:84:formal_driver$6440
+; yosys-smt2-witness {"offset": 19, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 213, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#213| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [19]
+; yosys-smt2-anyseq kpe01_formal#214 2 $auto$setundef.cc:84:formal_driver$6448
+; yosys-smt2-witness {"offset": 20, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 214, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#214| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.g_ff_store.u_progmem.wdata [21:20]
+; yosys-smt2-anyseq kpe01_formal#215 1 $auto$setundef.cc:84:formal_driver$6476
+; yosys-smt2-witness {"offset": 22, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 215, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#215| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [22]
+; yosys-smt2-anyseq kpe01_formal#216 1 $auto$setundef.cc:84:formal_driver$6452
+; yosys-smt2-witness {"offset": 23, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 216, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#216| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [23]
+; yosys-smt2-anyseq kpe01_formal#217 1 $auto$setundef.cc:84:formal_driver$6450
+; yosys-smt2-witness {"offset": 24, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 217, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#217| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [24]
+; yosys-smt2-anyseq kpe01_formal#218 1 $auto$setundef.cc:84:formal_driver$6404
+; yosys-smt2-witness {"offset": 25, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 218, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#218| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [25]
+; yosys-smt2-anyseq kpe01_formal#219 1 $auto$setundef.cc:84:formal_driver$6478
+; yosys-smt2-witness {"offset": 26, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 219, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#219| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [26]
+; yosys-smt2-anyseq kpe01_formal#220 1 $auto$setundef.cc:84:formal_driver$6444
+; yosys-smt2-witness {"offset": 27, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 220, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#220| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [27]
+; yosys-smt2-anyseq kpe01_formal#221 1 $auto$setundef.cc:84:formal_driver$6430
+; yosys-smt2-witness {"offset": 28, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 221, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#221| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [28]
+; yosys-smt2-anyseq kpe01_formal#222 1 $auto$setundef.cc:84:formal_driver$6428
+; yosys-smt2-witness {"offset": 29, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 222, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#222| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [29]
+; yosys-smt2-anyseq kpe01_formal#223 1 $auto$setundef.cc:84:formal_driver$6426
+; yosys-smt2-witness {"offset": 30, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 223, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#223| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [30]
+; yosys-smt2-anyseq kpe01_formal#224 1 $auto$setundef.cc:84:formal_driver$6406
+; yosys-smt2-witness {"offset": 31, "path": ["\\dut", "\\g_ff_store.u_progmem", "\\wdata"], "smtbool": false, "smtname": 224, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#224| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.g_ff_store.u_progmem.wdata [31]
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.wdata 32
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (concat (|kpe01_formal#196| state) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (|kpe01_formal#192| state))))))))))))))))))))))))))))))))
-; yosys-smt2-anyseq kpe01_formal#223 1 $auto$setundef.cc:84:formal_driver$6374
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_we"], "smtbool": false, "smtname": 223, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#223| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_we
-(define-fun |kpe01_formal#224| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#94| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#94| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#94| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:135$eq$505_Y
-(define-fun |kpe01_formal#225| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b101)) ; $flatten\dut.$kpe01_core.sv:135$eq$506_Y
-(define-fun |kpe01_formal#226| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#224| state) false  (|kpe01_formal#225| state) false)) ; $flatten\dut.$kpe01_core.sv:135$logic_or$507_Y
-(define-fun |kpe01_formal#227| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#223| state)) #b1) false) (or  (|kpe01_formal#226| state) false))) ; \dut.g_ff_store.u_progmem.we
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#224| state) (concat (|kpe01_formal#223| state) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (|kpe01_formal#196| state))))))))))))))))))))))))))))))
+; yosys-smt2-anyseq kpe01_formal#225 1 $auto$setundef.cc:84:formal_driver$6434
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_we"], "smtbool": false, "smtname": 225, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#225| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_we
+(define-fun |kpe01_formal#226| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#97| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#97| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#97| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:140$eq$513_Y
+(define-fun |kpe01_formal#227| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b101)) ; $flatten\dut.$kpe01_core.sv:140$eq$514_Y
+(define-fun |kpe01_formal#228| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#226| state) false  (|kpe01_formal#227| state) false)) ; $flatten\dut.$kpe01_core.sv:140$logic_or$515_Y
+(define-fun |kpe01_formal#229| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#225| state)) #b1) false) (or  (|kpe01_formal#228| state) false))) ; \dut.g_ff_store.u_progmem.we
 ; yosys-smt2-wire dut.g_ff_store.u_progmem.we 1
-(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.we| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#227| state))
+(define-fun |kpe01_formal_n dut.g_ff_store.u_progmem.we| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#229| state))
+(define-fun |kpe01_formal#230| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#69| state) #b1)) ; \dut.halted
+; yosys-smt2-wire dut.halted 1
+(define-fun |kpe01_formal_n dut.halted| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#230| state)) #b1))
 ; yosys-smt2-wire dut.imm 16
-(define-fun |kpe01_formal_n dut.imm| ((state |kpe01_formal_s|)) (_ BitVec 16) ((_ extract 15 0) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.imm| ((state |kpe01_formal_s|)) (_ BitVec 16) ((_ extract 15 0) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.imm8 8
-(define-fun |kpe01_formal_n dut.imm8| ((state |kpe01_formal_s|)) (_ BitVec 8) ((_ extract 7 0) (|kpe01_formal#110| state)))
-(define-fun |kpe01_formal#228| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b001)) ; $flatten\dut.$kpe01_core.sv:228$eq$533_Y
-(define-fun |kpe01_formal#229| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#228| state) false  (|kpe01_formal#95| state) false)) ; $flatten\dut.$kpe01_core.sv:228$logic_or$535_Y
-(define-fun |kpe01_formal#230| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b010)) ; $flatten\dut.$kpe01_core.sv:228$eq$536_Y
-(define-fun |kpe01_formal#231| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#229| state) false  (|kpe01_formal#230| state) false)) ; \dut.in_progress
+(define-fun |kpe01_formal_n dut.imm8| ((state |kpe01_formal_s|)) (_ BitVec 8) ((_ extract 7 0) (|kpe01_formal#114| state)))
+(define-fun |kpe01_formal#231| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b001)) ; $flatten\dut.$kpe01_core.sv:233$eq$541_Y
+(define-fun |kpe01_formal#232| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#231| state) false  (|kpe01_formal#98| state) false)) ; $flatten\dut.$kpe01_core.sv:233$logic_or$543_Y
+(define-fun |kpe01_formal#233| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b010)) ; $flatten\dut.$kpe01_core.sv:233$eq$544_Y
+(define-fun |kpe01_formal#234| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#232| state) false  (|kpe01_formal#233| state) false)) ; \dut.in_progress
 ; yosys-smt2-wire dut.in_progress 1
-(define-fun |kpe01_formal_n dut.in_progress| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#231| state))
+(define-fun |kpe01_formal_n dut.in_progress| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#234| state))
 ; yosys-smt2-wire dut.instr 32
-(define-fun |kpe01_formal_n dut.instr| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#110| state))
+(define-fun |kpe01_formal_n dut.instr| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#114| state))
 ; yosys-smt2-wire dut.mem_raddr 7
-(define-fun |kpe01_formal_n dut.mem_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#106| state))
+(define-fun |kpe01_formal_n dut.mem_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#111| state))
 ; yosys-smt2-wire dut.mem_rdata 32
-(define-fun |kpe01_formal_n dut.mem_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#107| state))
+(define-fun |kpe01_formal_n dut.mem_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#112| state))
 ; yosys-smt2-wire dut.mem_we 1
-(define-fun |kpe01_formal_n dut.mem_we| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#227| state))
+(define-fun |kpe01_formal_n dut.mem_we| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#229| state))
 ; yosys-smt2-wire dut.opcode 6
-(define-fun |kpe01_formal_n dut.opcode| ((state |kpe01_formal_s|)) (_ BitVec 6) ((_ extract 31 26) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.opcode| ((state |kpe01_formal_s|)) (_ BitVec 6) ((_ extract 31 26) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.pc 7
-(define-fun |kpe01_formal_n dut.pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#85| state))
-; yosys-smt2-anyseq kpe01_formal#232 1 $auto$setundef.cc:84:formal_driver$6404
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 232, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#232| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [0]
-; yosys-smt2-anyseq kpe01_formal#233 1 $auto$setundef.cc:84:formal_driver$6460
-; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 233, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#233| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [1]
-; yosys-smt2-anyseq kpe01_formal#234 2 $auto$setundef.cc:84:formal_driver$6448
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 234, "smtoffset": 0, "type": "seq", "width": 2}
-(declare-fun |kpe01_formal#234| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.pins_in [3:2]
-; yosys-smt2-anyseq kpe01_formal#235 1 $auto$setundef.cc:84:formal_driver$6372
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 235, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#235| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [4]
-; yosys-smt2-anyseq kpe01_formal#236 1 $auto$setundef.cc:84:formal_driver$6366
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 236, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#236| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [5]
-; yosys-smt2-anyseq kpe01_formal#237 1 $auto$setundef.cc:84:formal_driver$6364
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 237, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#237| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [6]
-; yosys-smt2-anyseq kpe01_formal#238 1 $auto$setundef.cc:84:formal_driver$6434
-; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 238, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#238| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [7]
+(define-fun |kpe01_formal_n dut.pc| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#88| state))
+; yosys-smt2-anyseq kpe01_formal#235 1 $auto$setundef.cc:84:formal_driver$6436
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 235, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#235| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [0]
+; yosys-smt2-anyseq kpe01_formal#236 1 $auto$setundef.cc:84:formal_driver$6472
+; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 236, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#236| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [1]
+; yosys-smt2-anyseq kpe01_formal#237 1 $auto$setundef.cc:84:formal_driver$6480
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 237, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#237| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [2]
+; yosys-smt2-anyseq kpe01_formal#238 1 $auto$setundef.cc:84:formal_driver$6512
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 238, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#238| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [3]
+; yosys-smt2-anyseq kpe01_formal#239 1 $auto$setundef.cc:84:formal_driver$6474
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 239, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#239| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [4]
+; yosys-smt2-anyseq kpe01_formal#240 2 $auto$setundef.cc:84:formal_driver$6420
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 240, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#240| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.pins_in [6:5]
+; yosys-smt2-anyseq kpe01_formal#241 1 $auto$setundef.cc:84:formal_driver$6394
+; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\pins_in"], "smtbool": false, "smtname": 241, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#241| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.pins_in [7]
 ; yosys-smt2-wire dut.pins_in 8
-(define-fun |kpe01_formal_n dut.pins_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (concat (|kpe01_formal#235| state) (concat (|kpe01_formal#234| state) (concat (|kpe01_formal#233| state) (|kpe01_formal#232| state))))))))
+(define-fun |kpe01_formal_n dut.pins_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#241| state) (concat (|kpe01_formal#240| state) (concat (|kpe01_formal#239| state) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (|kpe01_formal#235| state))))))))
 ; yosys-smt2-wire dut.pins_prev 8
-(define-fun |kpe01_formal_n dut.pins_prev| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#174| state))
-(define-fun |kpe01_formal#239| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#42| state) #b00000000)) ; \dut.pins_sync1
+(define-fun |kpe01_formal_n dut.pins_prev| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#178| state))
+(define-fun |kpe01_formal#242| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#42| state) #b00000000)) ; \dut.pins_sync1
 ; yosys-smt2-wire dut.pins_sync1 8
-(define-fun |kpe01_formal_n dut.pins_sync1| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#239| state))
+(define-fun |kpe01_formal_n dut.pins_sync1| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#242| state))
 ; yosys-smt2-wire dut.pins_sync2 8
-(define-fun |kpe01_formal_n dut.pins_sync2| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#167| state))
+(define-fun |kpe01_formal_n dut.pins_sync2| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#171| state))
 ; yosys-smt2-wire dut.previous_inputs 8
-(define-fun |kpe01_formal_n dut.previous_inputs| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#175| state))
+(define-fun |kpe01_formal_n dut.previous_inputs| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#179| state))
 ; yosys-smt2-wire dut.prog_addr 7
-(define-fun |kpe01_formal_n dut.prog_addr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#191| state) (concat (|kpe01_formal#190| state) (concat (|kpe01_formal#189| state) (concat (|kpe01_formal#188| state) (concat (|kpe01_formal#187| state) (concat (|kpe01_formal#186| state) (|kpe01_formal#185| state))))))))
+(define-fun |kpe01_formal_n dut.prog_addr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (concat (|kpe01_formal#192| state) (concat (|kpe01_formal#191| state) (|kpe01_formal#190| state)))))))
 ; yosys-smt2-wire dut.prog_raddr 7
-(define-fun |kpe01_formal_n dut.prog_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#104| state) (concat (|kpe01_formal#103| state) (concat (|kpe01_formal#102| state) (concat (|kpe01_formal#101| state) (concat (|kpe01_formal#100| state) (|kpe01_formal#99| state)))))))
+(define-fun |kpe01_formal_n dut.prog_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#109| state) (concat (|kpe01_formal#108| state) (concat (|kpe01_formal#107| state) (concat (|kpe01_formal#106| state) (concat (|kpe01_formal#105| state) (concat (|kpe01_formal#104| state) (|kpe01_formal#103| state))))))))
 ; yosys-smt2-wire dut.prog_rdata 32
-(define-fun |kpe01_formal_n dut.prog_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#107| state))
+(define-fun |kpe01_formal_n dut.prog_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#112| state))
 ; yosys-smt2-wire dut.prog_rsel 1
-(define-fun |kpe01_formal_n dut.prog_rsel| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#105| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#240 1 $auto$setundef.cc:84:formal_driver$6466
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_start"], "smtbool": false, "smtname": 240, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#240| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_start
+(define-fun |kpe01_formal_n dut.prog_rsel| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#110| state)) #b1))
+; yosys-smt2-anyseq kpe01_formal#243 1 $auto$setundef.cc:84:formal_driver$6460
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_start"], "smtbool": false, "smtname": 243, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#243| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_start
 ; yosys-smt2-wire dut.prog_start 1
-(define-fun |kpe01_formal_n dut.prog_start| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#240| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#241 1 $auto$setundef.cc:84:formal_driver$6384
-; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 241, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#241| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [0]
-; yosys-smt2-anyseq kpe01_formal#242 1 $auto$setundef.cc:84:formal_driver$6468
-; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 242, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#242| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [1]
-; yosys-smt2-anyseq kpe01_formal#243 1 $auto$setundef.cc:84:formal_driver$6430
-; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 243, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#243| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [2]
-; yosys-smt2-anyseq kpe01_formal#244 1 $auto$setundef.cc:84:formal_driver$6474
-; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 244, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#244| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [3]
-; yosys-smt2-anyseq kpe01_formal#245 1 $auto$setundef.cc:84:formal_driver$6446
-; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 245, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#245| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [4]
-; yosys-smt2-anyseq kpe01_formal#246 1 $auto$setundef.cc:84:formal_driver$6352
-; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 246, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#246| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [5]
-; yosys-smt2-anyseq kpe01_formal#247 1 $auto$setundef.cc:84:formal_driver$6342
-; yosys-smt2-witness {"offset": 6, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 247, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#247| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [6]
-; yosys-smt2-anyseq kpe01_formal#248 1 $auto$setundef.cc:84:formal_driver$6440
-; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 248, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#248| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [7]
+(define-fun |kpe01_formal_n dut.prog_start| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#243| state)) #b1))
+; yosys-smt2-anyseq kpe01_formal#244 1 $auto$setundef.cc:84:formal_driver$6500
+; yosys-smt2-witness {"offset": 0, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 244, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#244| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [0]
+; yosys-smt2-anyseq kpe01_formal#245 1 $auto$setundef.cc:84:formal_driver$6398
+; yosys-smt2-witness {"offset": 1, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 245, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#245| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [1]
+; yosys-smt2-anyseq kpe01_formal#246 1 $auto$setundef.cc:84:formal_driver$6484
+; yosys-smt2-witness {"offset": 2, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 246, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#246| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [2]
+; yosys-smt2-anyseq kpe01_formal#247 1 $auto$setundef.cc:84:formal_driver$6468
+; yosys-smt2-witness {"offset": 3, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 247, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#247| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [3]
+; yosys-smt2-anyseq kpe01_formal#248 1 $auto$setundef.cc:84:formal_driver$6422
+; yosys-smt2-witness {"offset": 4, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 248, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#248| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [4]
+; yosys-smt2-anyseq kpe01_formal#249 2 $auto$setundef.cc:84:formal_driver$6386
+; yosys-smt2-witness {"offset": 5, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 249, "smtoffset": 0, "type": "seq", "width": 2}
+(declare-fun |kpe01_formal#249| (|kpe01_formal_s|) (_ BitVec 2)) ; \dut.prog_valid_words [6:5]
+; yosys-smt2-anyseq kpe01_formal#250 1 $auto$setundef.cc:84:formal_driver$6382
+; yosys-smt2-witness {"offset": 7, "path": ["\\dut", "\\prog_valid_words"], "smtbool": false, "smtname": 250, "smtoffset": 0, "type": "seq", "width": 1}
+(declare-fun |kpe01_formal#250| (|kpe01_formal_s|) (_ BitVec 1)) ; \dut.prog_valid_words [7]
 ; yosys-smt2-wire dut.prog_valid_words 8
-(define-fun |kpe01_formal_n dut.prog_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state)))))))))
+(define-fun |kpe01_formal_n dut.prog_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))))
 ; yosys-smt2-wire dut.prog_wdata 32
-(define-fun |kpe01_formal_n dut.prog_wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (concat (|kpe01_formal#196| state) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (|kpe01_formal#192| state))))))))))))))))))))))))))))))))
+(define-fun |kpe01_formal_n dut.prog_wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#224| state) (concat (|kpe01_formal#223| state) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (|kpe01_formal#196| state))))))))))))))))))))))))))))))
 ; yosys-smt2-wire dut.prog_we 1
-(define-fun |kpe01_formal_n dut.prog_we| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#223| state)) #b1))
+(define-fun |kpe01_formal_n dut.prog_we| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#225| state)) #b1))
 ; yosys-smt2-wire dut.regs[0] 8
-(define-fun |kpe01_formal_n dut.regs[0]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#86| state))
+(define-fun |kpe01_formal_n dut.regs[0]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#89| state))
 ; yosys-smt2-wire dut.regs[1] 8
-(define-fun |kpe01_formal_n dut.regs[1]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#87| state))
+(define-fun |kpe01_formal_n dut.regs[1]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#90| state))
 ; yosys-smt2-wire dut.regs[2] 8
-(define-fun |kpe01_formal_n dut.regs[2]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#88| state))
+(define-fun |kpe01_formal_n dut.regs[2]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#91| state))
 ; yosys-smt2-wire dut.regs[3] 8
-(define-fun |kpe01_formal_n dut.regs[3]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#89| state))
+(define-fun |kpe01_formal_n dut.regs[3]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#92| state))
 ; yosys-smt2-wire dut.regs[4] 8
-(define-fun |kpe01_formal_n dut.regs[4]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#90| state))
+(define-fun |kpe01_formal_n dut.regs[4]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#93| state))
 ; yosys-smt2-wire dut.regs[5] 8
-(define-fun |kpe01_formal_n dut.regs[5]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#91| state))
+(define-fun |kpe01_formal_n dut.regs[5]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#94| state))
 ; yosys-smt2-wire dut.regs[6] 8
-(define-fun |kpe01_formal_n dut.regs[6]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#92| state))
+(define-fun |kpe01_formal_n dut.regs[6]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#95| state))
 ; yosys-smt2-wire dut.regs[7] 8
-(define-fun |kpe01_formal_n dut.regs[7]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#93| state))
+(define-fun |kpe01_formal_n dut.regs[7]| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#96| state))
 ; yosys-smt2-wire dut.rst_n 1
-(define-fun |kpe01_formal_n dut.rst_n| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#70| state))
+(define-fun |kpe01_formal_n dut.rst_n| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#73| state))
 ; yosys-smt2-wire dut.selected_inputs 8
-(define-fun |kpe01_formal_n dut.selected_inputs| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#171| state))
+(define-fun |kpe01_formal_n dut.selected_inputs| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#175| state))
 ; yosys-smt2-wire dut.state 3
-(define-fun |kpe01_formal_n dut.state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#94| state))
+(define-fun |kpe01_formal_n dut.state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#97| state))
 ; yosys-smt2-wire dut.u_alu.a 8
-(define-fun |kpe01_formal_n dut.u_alu.a| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#121| state))
+(define-fun |kpe01_formal_n dut.u_alu.a| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#125| state))
 ; yosys-smt2-wire dut.u_alu.b 8
-(define-fun |kpe01_formal_n dut.u_alu.b| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#132| state))
+(define-fun |kpe01_formal_n dut.u_alu.b| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#136| state))
 ; yosys-smt2-wire dut.u_alu.legal 1
-(define-fun |kpe01_formal_n dut.u_alu.legal| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#141| state)) #b1))
+(define-fun |kpe01_formal_n dut.u_alu.legal| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#145| state)) #b1))
 ; yosys-smt2-wire dut.u_alu.op 5
-(define-fun |kpe01_formal_n dut.u_alu.op| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 15 11) (|kpe01_formal#110| state)))
+(define-fun |kpe01_formal_n dut.u_alu.op| ((state |kpe01_formal_s|)) (_ BitVec 5) ((_ extract 15 11) (|kpe01_formal#114| state)))
 ; yosys-smt2-wire dut.u_alu.y 8
-(define-fun |kpe01_formal_n dut.u_alu.y| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#149| state))
+(define-fun |kpe01_formal_n dut.u_alu.y| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#153| state))
 ; yosys-smt2-wire dut.valid_words_q 8
-(define-fun |kpe01_formal_n dut.valid_words_q| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#108| state))
-(define-fun |kpe01_formal#249| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#64| state) #b0000000000000000)) ; \dut.wait_count
+(define-fun |kpe01_formal_n dut.valid_words_q| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#100| state))
+(define-fun |kpe01_formal#251| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#64| state) #b0000000000000000)) ; \dut.wait_count
 ; yosys-smt2-wire dut.wait_count 16
-(define-fun |kpe01_formal_n dut.wait_count| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#249| state))
+(define-fun |kpe01_formal_n dut.wait_count| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#251| state))
 ; yosys-smt2-wire dut.watch_pin 5
-(define-fun |kpe01_formal_n dut.watch_pin| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#169| state))
+(define-fun |kpe01_formal_n dut.watch_pin| ((state |kpe01_formal_s|)) (_ BitVec 5) (|kpe01_formal#173| state))
 ; yosys-smt2-wire dut.watch_rising 1
-(define-fun |kpe01_formal_n dut.watch_rising| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#180| state)) #b1))
+(define-fun |kpe01_formal_n dut.watch_rising| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#184| state)) #b1))
 ; yosys-smt2-wire dut.wd_count 16
-(define-fun |kpe01_formal_n dut.wd_count| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#97| state))
-(define-fun |kpe01_formal#250| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#60| state) #b1111111111111111)) ; \dut.wd_limit
+(define-fun |kpe01_formal_n dut.wd_count| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#101| state))
+(define-fun |kpe01_formal#252| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#60| state) #b1111111111111111)) ; \dut.wd_limit
 ; yosys-smt2-wire dut.wd_limit 16
-(define-fun |kpe01_formal_n dut.wd_limit| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#250| state))
-(define-fun |kpe01_formal#251| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#250| state) #b0000000000000000)) ; $flatten\dut.$kpe01_core.sv:229$ne$538_Y
-(define-fun |kpe01_formal#252| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#231| state) false) (or  (|kpe01_formal#251| state) false))) ; $flatten\dut.$kpe01_core.sv:229$logic_and$539_Y
-(define-fun |kpe01_formal#253| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#250| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:229$sub$540_Y
-(define-fun |kpe01_formal#254| ((state |kpe01_formal_s|)) Bool (bvuge (|kpe01_formal#97| state) (|kpe01_formal#253| state))) ; $flatten\dut.$kpe01_core.sv:229$ge$541_Y
-(define-fun |kpe01_formal#255| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#252| state) false) (or  (|kpe01_formal#254| state) false))) ; \dut.wd_trip
+(define-fun |kpe01_formal_n dut.wd_limit| ((state |kpe01_formal_s|)) (_ BitVec 16) (|kpe01_formal#252| state))
+(define-fun |kpe01_formal#253| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#252| state) #b0000000000000000)) ; $flatten\dut.$kpe01_core.sv:234$ne$546_Y
+(define-fun |kpe01_formal#254| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#234| state) false) (or  (|kpe01_formal#253| state) false))) ; $flatten\dut.$kpe01_core.sv:234$logic_and$547_Y
+(define-fun |kpe01_formal#255| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#252| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:234$sub$548_Y
+(define-fun |kpe01_formal#256| ((state |kpe01_formal_s|)) Bool (bvuge (|kpe01_formal#101| state) (|kpe01_formal#255| state))) ; $flatten\dut.$kpe01_core.sv:234$ge$549_Y
+(define-fun |kpe01_formal#257| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#254| state) false) (or  (|kpe01_formal#256| state) false))) ; \dut.wd_trip
 ; yosys-smt2-wire dut.wd_trip 1
-(define-fun |kpe01_formal_n dut.wd_trip| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#255| state))
+(define-fun |kpe01_formal_n dut.wd_trip| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#257| state))
 ; yosys-smt2-wire dut.z_flag 1
-(define-fun |kpe01_formal_n dut.z_flag| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#161| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#256 1 $auto$setundef.cc:84:formal_driver$6462
-; yosys-smt2-witness {"offset": 0, "path": ["\\error"], "smtbool": false, "smtname": 256, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#256| (|kpe01_formal_s|) (_ BitVec 1)) ; \error
+(define-fun |kpe01_formal_n dut.z_flag| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#165| state)) #b1))
 ; yosys-smt2-wire error 1
-(define-fun |kpe01_formal_n error| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#256| state)) #b1))
+(define-fun |kpe01_formal_n error| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#189| state)) #b1))
 ; yosys-smt2-register f_past_valid 1
 ; yosys-smt2-wire f_past_valid 1
-(define-fun |kpe01_formal_n f_past_valid| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#71| state)) #b1))
-; yosys-smt2-anyseq kpe01_formal#257 1 $auto$setundef.cc:84:formal_driver$6344
-; yosys-smt2-witness {"offset": 0, "path": ["\\halted"], "smtbool": false, "smtname": 257, "smtoffset": 0, "type": "seq", "width": 1}
-(declare-fun |kpe01_formal#257| (|kpe01_formal_s|) (_ BitVec 1)) ; \halted
+(define-fun |kpe01_formal_n f_past_valid| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#74| state)) #b1))
 ; yosys-smt2-wire halted 1
-(define-fun |kpe01_formal_n halted| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#257| state)) #b1))
+(define-fun |kpe01_formal_n halted| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#230| state)) #b1))
 ; yosys-smt2-witness {"offset": 0, "path": ["\\past_halt"], "smtbool": false, "smtname": 258, "smtoffset": 0, "type": "reg", "width": 1}
 (declare-fun |kpe01_formal#258| (|kpe01_formal_s|) (_ BitVec 1)) ; \past_halt
 ; yosys-smt2-register past_halt 1
@@ -855,7 +863,7 @@
 (define-fun |kpe01_formal_n past_halt| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#258| state)) #b1))
 ; yosys-smt2-register past_rst 1
 ; yosys-smt2-wire past_rst 1
-(define-fun |kpe01_formal_n past_rst| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#73| state)) #b1))
+(define-fun |kpe01_formal_n past_rst| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#76| state)) #b1))
 ; yosys-smt2-witness {"offset": 0, "path": ["\\past_runoff"], "smtbool": false, "smtname": 259, "smtoffset": 0, "type": "reg", "width": 1}
 (declare-fun |kpe01_formal#259| (|kpe01_formal_s|) (_ BitVec 1)) ; \past_runoff
 ; yosys-smt2-register past_runoff 1
@@ -866,593 +874,661 @@
 ; yosys-smt2-register past_start 1
 ; yosys-smt2-wire past_start 1
 (define-fun |kpe01_formal_n past_start| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#260| state)) #b1))
+; yosys-smt2-witness {"offset": 0, "path": ["\\past_state"], "smtbool": false, "smtname": 261, "smtoffset": 0, "type": "reg", "width": 3}
+(declare-fun |kpe01_formal#261| (|kpe01_formal_s|) (_ BitVec 3)) ; \past_state
+; yosys-smt2-register past_state 3
+; yosys-smt2-wire past_state 3
+(define-fun |kpe01_formal_n past_state| ((state |kpe01_formal_s|)) (_ BitVec 3) (|kpe01_formal#261| state))
+; yosys-smt2-witness {"offset": 0, "path": ["\\past_valid_words"], "smtbool": false, "smtname": 262, "smtoffset": 0, "type": "reg", "width": 8}
+(declare-fun |kpe01_formal#262| (|kpe01_formal_s|) (_ BitVec 8)) ; \past_valid_words
+; yosys-smt2-register past_valid_words 8
+; yosys-smt2-wire past_valid_words 8
+(define-fun |kpe01_formal_n past_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (|kpe01_formal#262| state))
 ; yosys-smt2-wire pins_in 8
-(define-fun |kpe01_formal_n pins_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (concat (|kpe01_formal#235| state) (concat (|kpe01_formal#234| state) (concat (|kpe01_formal#233| state) (|kpe01_formal#232| state))))))))
+(define-fun |kpe01_formal_n pins_in| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#241| state) (concat (|kpe01_formal#240| state) (concat (|kpe01_formal#239| state) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (|kpe01_formal#235| state))))))))
 ; yosys-smt2-wire prog_addr 7
-(define-fun |kpe01_formal_n prog_addr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#191| state) (concat (|kpe01_formal#190| state) (concat (|kpe01_formal#189| state) (concat (|kpe01_formal#188| state) (concat (|kpe01_formal#187| state) (concat (|kpe01_formal#186| state) (|kpe01_formal#185| state))))))))
+(define-fun |kpe01_formal_n prog_addr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (concat (|kpe01_formal#192| state) (concat (|kpe01_formal#191| state) (|kpe01_formal#190| state)))))))
 ; yosys-smt2-wire prog_raddr 7
-(define-fun |kpe01_formal_n prog_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#104| state) (concat (|kpe01_formal#103| state) (concat (|kpe01_formal#102| state) (concat (|kpe01_formal#101| state) (concat (|kpe01_formal#100| state) (|kpe01_formal#99| state)))))))
+(define-fun |kpe01_formal_n prog_raddr| ((state |kpe01_formal_s|)) (_ BitVec 7) (concat (|kpe01_formal#109| state) (concat (|kpe01_formal#108| state) (concat (|kpe01_formal#107| state) (concat (|kpe01_formal#106| state) (concat (|kpe01_formal#105| state) (concat (|kpe01_formal#104| state) (|kpe01_formal#103| state))))))))
 ; yosys-smt2-wire prog_rdata 32
-(define-fun |kpe01_formal_n prog_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#107| state))
+(define-fun |kpe01_formal_n prog_rdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#112| state))
 ; yosys-smt2-wire prog_rsel 1
-(define-fun |kpe01_formal_n prog_rsel| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#105| state)) #b1))
+(define-fun |kpe01_formal_n prog_rsel| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#110| state)) #b1))
 ; yosys-smt2-wire prog_start 1
-(define-fun |kpe01_formal_n prog_start| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#240| state)) #b1))
+(define-fun |kpe01_formal_n prog_start| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#243| state)) #b1))
 ; yosys-smt2-wire prog_valid_words 8
-(define-fun |kpe01_formal_n prog_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state)))))))))
+(define-fun |kpe01_formal_n prog_valid_words| ((state |kpe01_formal_s|)) (_ BitVec 8) (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))))
 ; yosys-smt2-wire prog_wdata 32
-(define-fun |kpe01_formal_n prog_wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (concat (|kpe01_formal#196| state) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (|kpe01_formal#192| state))))))))))))))))))))))))))))))))
+(define-fun |kpe01_formal_n prog_wdata| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#224| state) (concat (|kpe01_formal#223| state) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (|kpe01_formal#196| state))))))))))))))))))))))))))))))
 ; yosys-smt2-wire prog_we 1
-(define-fun |kpe01_formal_n prog_we| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#223| state)) #b1))
+(define-fun |kpe01_formal_n prog_we| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#225| state)) #b1))
 ; yosys-smt2-register rst_cnt 2
 ; yosys-smt2-wire rst_cnt 2
-(define-fun |kpe01_formal_n rst_cnt| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#69| state))
+(define-fun |kpe01_formal_n rst_cnt| ((state |kpe01_formal_s|)) (_ BitVec 2) (|kpe01_formal#72| state))
 ; yosys-smt2-wire rst_n 1
-(define-fun |kpe01_formal_n rst_n| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#70| state))
+(define-fun |kpe01_formal_n rst_n| ((state |kpe01_formal_s|)) Bool (|kpe01_formal#73| state))
 ; yosys-smt2-wire z_flag 1
-(define-fun |kpe01_formal_n z_flag| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#161| state)) #b1))
-(define-fun |kpe01_formal#261| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (ite (|kpe01_formal#84| state) #b1 #b0))) ; $auto$rtlil.cc:3198:Not$6541
-; yosys-smt2-assume 0 $auto$formalff.cc:987:execute$6542
-(define-fun |kpe01_formal_u 0| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#261| state)) #b1) (not true))) ; $auto$formalff.cc:987:execute$6542
+(define-fun |kpe01_formal_n z_flag| ((state |kpe01_formal_s|)) Bool (= ((_ extract 0 0) (|kpe01_formal#165| state)) #b1))
+(define-fun |kpe01_formal#263| ((state |kpe01_formal_s|)) (_ BitVec 1) (bvnot (ite (|kpe01_formal#87| state) #b1 #b0))) ; $auto$rtlil.cc:3198:Not$6579
+; yosys-smt2-assume 0 $auto$formalff.cc:987:execute$6580
+(define-fun |kpe01_formal_u 0| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#263| state)) #b1) (not true))) ; $auto$formalff.cc:987:execute$6580
+(define-fun |kpe01_formal#264| ((state |kpe01_formal_s|)) Bool (= (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))) (|kpe01_formal#262| state))) ; $kpe01_core_formal.sv:115$eq$460_Y
+(define-fun |kpe01_formal#265| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#261| state) (concat #b00 (|kpe01_formal#71| state)))) ; $kpe01_core_formal.sv:114$ne$456_Y
+(define-fun |kpe01_formal#266| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#261| state) #b101)) ; $kpe01_core_formal.sv:114$ne$457_Y
+(define-fun |kpe01_formal#267| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#265| state) false) (or  (|kpe01_formal#266| state) false))) ; $kpe01_core_formal.sv:114$logic_and$458_Y
+(define-fun |kpe01_formal#268| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#267| state) #b1 #b0)) ; $procmux$922_Y
+(define-fun |kpe01_formal#269| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#77| state) (|kpe01_formal#268| state) #b0)) ; $kpe01_core_formal.sv:115$assume$459_EN
+; yosys-smt2-assume 1 _witness_.check_kpe01_core_formal_sv_115_assume_459 kpe01_core_formal.sv:115.9-115.54
+(define-fun |kpe01_formal_u 1| ((state |kpe01_formal_s|)) Bool (or (|kpe01_formal#264| state) (not (= ((_ extract 0 0) (|kpe01_formal#269| state)) #b1)))) ; _witness_.check_kpe01_core_formal_sv_115_assume_459
 ; yosys-smt2-assert 0 a_error_implies_halted
-(define-fun |kpe01_formal_a 0| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1)))) ; a_error_implies_halted
+(define-fun |kpe01_formal_a 0| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1)))) ; a_error_implies_halted
 ; yosys-smt2-assert 1 a_halt_sticky
-(define-fun |kpe01_formal_a 1| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1)))) ; a_halt_sticky
+(define-fun |kpe01_formal_a 1| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1)))) ; a_halt_sticky
 ; yosys-smt2-assert 2 a_no_exec_outside_image
-(define-fun |kpe01_formal_a 2| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1)))) ; a_no_exec_outside_image
+(define-fun |kpe01_formal_a 2| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#32| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1)))) ; a_no_exec_outside_image
 ; yosys-smt2-assert 3 a_runoff_halts
-(define-fun |kpe01_formal_a 3| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#29| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1)))) ; a_runoff_halts
-(define-fun |kpe01_formal#262| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#96| state) #b001)) ; $kpe01_core_formal.sv:92$eq$450_Y
-(define-fun |kpe01_formal#263| ((state |kpe01_formal_s|)) Bool (bvuge (|kpe01_formal#85| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state))))))))) ; $kpe01_core_formal.sv:92$ge$451_Y
-(define-fun |kpe01_formal#264| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#262| state) false) (or  (|kpe01_formal#263| state) false))) ; $0\past_runoff[0:0]
-(define-fun |kpe01_formal#265| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#96| state) #b101)) ; $0\past_halt[0:0]
-(define-fun |kpe01_formal#266| ((state |kpe01_formal_s|)) (_ BitVec 2) (bvadd (|kpe01_formal#69| state) #b01)) ; $kpe01_core_formal.sv:29$add$445_Y
-(define-fun |kpe01_formal#267| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#69| state) #b11)) ; $kpe01_core_formal.sv:29$ne$444_Y
-(define-fun |kpe01_formal#268| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#267| state) (|kpe01_formal#266| state) (|kpe01_formal#69| state))) ; $0\rst_cnt[1:0]
-(define-fun |kpe01_formal#269| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#184| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:455$eq$890_Y
-(define-fun |kpe01_formal#270| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#269| state) #b1 (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$5733_Y
-(define-fun |kpe01_formal#271| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#184| state) #b0000000000000000)) ; $flatten\dut.$kpe01_core.sv:454$ne$889_Y
-(define-fun |kpe01_formal#272| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#271| state) (|kpe01_formal#270| state) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$5735_Y
-(define-fun |kpe01_formal#273| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#183| state)) #b1) #b0 (|kpe01_formal#272| state))) ; $flatten\dut.$procmux$5738_Y
-(define-fun |kpe01_formal#274| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#149| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#149| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#149| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#149| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#149| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#149| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#149| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#149| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:408$eq$871_Y
-(define-fun |kpe01_formal#275| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 20 16) (|kpe01_formal#110| state)) #b01000)) ; $flatten\dut.$kpe01_core.sv:328$lt$821_Y
-(define-fun |kpe01_formal#276| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#120| state) false) (or  (|kpe01_formal#275| state) false))) ; $flatten\dut.$kpe01_core.sv:405$logic_and$865_Y
-(define-fun |kpe01_formal#277| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#276| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#141| state)) #b1) false))) ; $flatten\dut.$kpe01_core.sv:405$logic_and$866_Y
-(define-fun |kpe01_formal#278| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#277| state) false) (or  (|kpe01_formal#129| state) false))) ; $flatten\dut.$kpe01_core.sv:417$logic_and$878_Y
-(define-fun |kpe01_formal#279| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (ite (|kpe01_formal#274| state) #b1 #b0) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$5745_Y
-(define-fun |kpe01_formal#280| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#110| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#110| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#110| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#110| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#110| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#110| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#110| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:406$eq$867_Y
-(define-fun |kpe01_formal#281| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#277| state) false) (or  (|kpe01_formal#280| state) false))) ; $flatten\dut.$kpe01_core.sv:405$logic_and$868_Y
-(define-fun |kpe01_formal#282| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (ite (|kpe01_formal#274| state) #b1 #b0) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$5750_Y
-(define-fun |kpe01_formal#283| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b111)) ; $flatten\dut.$procmux$1001_CMP
-(define-fun |kpe01_formal#284| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b110)) ; $flatten\dut.$procmux$1186_CMP
-(define-fun |kpe01_formal#285| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b101)) ; $flatten\dut.$procmux$1254_CMP
-(define-fun |kpe01_formal#286| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b100)) ; $flatten\dut.$procmux$1255_CMP
-(define-fun |kpe01_formal#287| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b011)) ; $flatten\dut.$procmux$1256_CMP
-(define-fun |kpe01_formal#288| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b010)) ; $flatten\dut.$procmux$1257_CMP
-(define-fun |kpe01_formal#289| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#110| state)) #b001)) ; $flatten\dut.$procmux$1258_CMP
-(define-fun |kpe01_formal#290| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 16 16) (|kpe01_formal#110| state)) #b1) (= ((_ extract 17 17) (|kpe01_formal#110| state)) #b1) (= ((_ extract 18 18) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$procmux$1259_CMP
-(define-fun |kpe01_formal#291| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#290| state) (|kpe01_formal#86| state) (ite (|kpe01_formal#289| state) (|kpe01_formal#87| state) (ite (|kpe01_formal#288| state) (|kpe01_formal#88| state) (ite (|kpe01_formal#287| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#286| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#285| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#284| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#283| state) (|kpe01_formal#93| state) (|kpe01_formal#28| state)))))))))) ; $flatten\dut.$procmux$1251_Y
-(define-fun |kpe01_formal#292| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#275| state) (|kpe01_formal#291| state) (|kpe01_formal#27| state))) ; $flatten\dut.$procmux$1260_Y
-(define-fun |kpe01_formal#293| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000101)) ; $flatten\dut.$procmux$1263_CMP
-(define-fun |kpe01_formal#294| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#293| state) (|kpe01_formal#292| state) (|kpe01_formal#26| state))) ; $flatten\dut.$procmux$1262_Y
-(define-fun |kpe01_formal#295| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#230| state) (|kpe01_formal#294| state) (|kpe01_formal#25| state))) ; $flatten\dut.$procmux$1264_Y
-(define-fun |kpe01_formal#296| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#240| state)) #b1) false) (or  (|kpe01_formal#226| state) false))) ; $flatten\dut.$kpe01_core.sv:258$logic_and$632_Y
-(define-fun |kpe01_formal#297| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#296| state) (|kpe01_formal#24| state) (|kpe01_formal#295| state))) ; $flatten\dut.$procmux$1267_Y
-(define-fun |kpe01_formal#298| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#255| state) (|kpe01_formal#23| state) (|kpe01_formal#297| state))) ; $flatten\dut.$7$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$834
-(define-fun |kpe01_formal#299| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#298| state) ((_ extract 7 0) (|kpe01_formal#110| state)))) ; $flatten\dut.$kpe01_core.sv:348$eq$835_Y
-(define-fun |kpe01_formal#300| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (ite (|kpe01_formal#299| state) #b1 #b0) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$5754_Y
-(define-fun |kpe01_formal#301| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001100)) ; $flatten\dut.$procmux$1004_CMP
-(define-fun |kpe01_formal#302| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#293| state) (|kpe01_formal#300| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#282| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#279| state) (|kpe01_formal#161| state))))) ; $flatten\dut.$procmux$5747_Y
-(define-fun |kpe01_formal#303| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#302| state) (ite (|kpe01_formal#168| state) (|kpe01_formal#273| state) (|kpe01_formal#161| state)))) ; $flatten\dut.$procmux$5740_Y
-(define-fun |kpe01_formal#304| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#241| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#242| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#243| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#244| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#245| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#246| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#247| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#248| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:259$eq$660_Y
-(define-fun |kpe01_formal#305| ((state |kpe01_formal_s|)) Bool (bvugt (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state)))))))) #b10000000)) ; $flatten\dut.$kpe01_core.sv:259$gt$661_Y
-(define-fun |kpe01_formal#306| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#304| state) false  (|kpe01_formal#305| state) false)) ; $flatten\dut.$kpe01_core.sv:259$logic_or$662_Y
-(define-fun |kpe01_formal#307| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#306| state) (|kpe01_formal#161| state) #b0)) ; $flatten\dut.$procmux$5760_Y
-(define-fun |kpe01_formal#308| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) (|kpe01_formal#307| state) (|kpe01_formal#303| state))) ; $flatten\dut.$procmux$5762_Y
-(define-fun |kpe01_formal#309| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) (|kpe01_formal#161| state) (|kpe01_formal#308| state))) ; $flatten\dut.$0\z_flag[0:0]
-(define-fun |kpe01_formal#310| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#70| state) (|kpe01_formal#309| state) #b0)) ; $auto$rtlil.cc:3334:Mux$6329
-(define-fun |kpe01_formal#311| ((state |kpe01_formal_s|)) Bool (bvuge (concat #b0 (|kpe01_formal#85| state)) (|kpe01_formal#108| state))) ; $flatten\dut.$kpe01_core.sv:282$ge$693_Y
-(define-fun |kpe01_formal#312| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#311| state) #b101 #b010)) ; $flatten\dut.$procmux$5560_Y
-(define-fun |kpe01_formal#313| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#118| state) (|kpe01_formal#150| state) (ite (|kpe01_formal#117| state) (|kpe01_formal#151| state) (ite (|kpe01_formal#116| state) (|kpe01_formal#152| state) (ite (|kpe01_formal#115| state) (|kpe01_formal#153| state) (ite (|kpe01_formal#114| state) (|kpe01_formal#154| state) (ite (|kpe01_formal#113| state) (|kpe01_formal#155| state) (ite (|kpe01_formal#112| state) (|kpe01_formal#156| state) (ite (|kpe01_formal#111| state) (|kpe01_formal#157| state) (|kpe01_formal#14| state)))))))))) ; $flatten\dut.$procmux$1898_Y
-(define-fun |kpe01_formal#314| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 25 21) (|kpe01_formal#110| state)) #b10000)) ; $flatten\dut.$kpe01_core.sv:310$lt$748_Y
-(define-fun |kpe01_formal#315| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#314| state) (|kpe01_formal#313| state) (|kpe01_formal#6| state))) ; $flatten\dut.$procmux$2652_Y
-(define-fun |kpe01_formal#316| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#120| state) (|kpe01_formal#5| state) (|kpe01_formal#315| state))) ; $flatten\dut.$procmux$2655_Y
-(define-fun |kpe01_formal#317| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000010)) ; $flatten\dut.$procmux$1919_CMP
-(define-fun |kpe01_formal#318| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#317| state) (|kpe01_formal#316| state) (|kpe01_formal#4| state))) ; $flatten\dut.$procmux$2657_Y
-(define-fun |kpe01_formal#319| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#318| state) (|kpe01_formal#3| state))) ; $flatten\dut.$procmux$2659_Y
-(define-fun |kpe01_formal#320| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#2| state) (|kpe01_formal#319| state))) ; $flatten\dut.$procmux$2662_Y
-(define-fun |kpe01_formal#321| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#1| state) (|kpe01_formal#320| state))) ; $flatten\dut.$8$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$761
-(define-fun |kpe01_formal#322| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#321| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#321| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:311$eq$762_Y
-(define-fun |kpe01_formal#323| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#322| state) (|kpe01_formal#13| state) (|kpe01_formal#313| state))) ; $flatten\dut.$procmux$2259_Y
-(define-fun |kpe01_formal#324| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#314| state) (|kpe01_formal#323| state) (|kpe01_formal#12| state))) ; $flatten\dut.$procmux$2261_Y
-(define-fun |kpe01_formal#325| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#120| state) (|kpe01_formal#11| state) (|kpe01_formal#324| state))) ; $flatten\dut.$procmux$2264_Y
-(define-fun |kpe01_formal#326| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#317| state) (|kpe01_formal#325| state) (|kpe01_formal#10| state))) ; $flatten\dut.$procmux$2266_Y
-(define-fun |kpe01_formal#327| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#326| state) (|kpe01_formal#9| state))) ; $flatten\dut.$procmux$2268_Y
-(define-fun |kpe01_formal#328| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#8| state) (|kpe01_formal#327| state))) ; $flatten\dut.$procmux$2271_Y
-(define-fun |kpe01_formal#329| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#7| state) (|kpe01_formal#328| state))) ; $flatten\dut.$9$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$773
-(define-fun |kpe01_formal#330| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#329| state) #b10)) ; $flatten\dut.$kpe01_core.sv:313$eq$774_Y
-(define-fun |kpe01_formal#331| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#330| state) (|kpe01_formal#22| state) (|kpe01_formal#313| state))) ; $flatten\dut.$procmux$1908_Y
-(define-fun |kpe01_formal#332| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#322| state) (|kpe01_formal#21| state) (|kpe01_formal#331| state))) ; $flatten\dut.$procmux$1911_Y
-(define-fun |kpe01_formal#333| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#314| state) (|kpe01_formal#332| state) (|kpe01_formal#20| state))) ; $flatten\dut.$procmux$1913_Y
-(define-fun |kpe01_formal#334| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#120| state) (|kpe01_formal#19| state) (|kpe01_formal#333| state))) ; $flatten\dut.$procmux$1916_Y
-(define-fun |kpe01_formal#335| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#317| state) (|kpe01_formal#334| state) (|kpe01_formal#18| state))) ; $flatten\dut.$procmux$1918_Y
-(define-fun |kpe01_formal#336| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#335| state) (|kpe01_formal#17| state))) ; $flatten\dut.$procmux$1920_Y
-(define-fun |kpe01_formal#337| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#16| state) (|kpe01_formal#336| state))) ; $flatten\dut.$procmux$1923_Y
-(define-fun |kpe01_formal#338| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#15| state) (|kpe01_formal#337| state))) ; $flatten\dut.$10$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$799
-(define-fun |kpe01_formal#339| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#338| state) #b01)) ; $flatten\dut.$kpe01_core.sv:317$eq$800_Y
-(define-fun |kpe01_formal#340| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#339| state) #b001 (|kpe01_formal#94| state))) ; $flatten\dut.$procmux$5541_Y
-(define-fun |kpe01_formal#341| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#330| state) #b001 (|kpe01_formal#340| state))) ; $flatten\dut.$procmux$5544_Y
-(define-fun |kpe01_formal#342| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#322| state) #b101 (|kpe01_formal#341| state))) ; $flatten\dut.$procmux$5547_Y
-(define-fun |kpe01_formal#343| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#314| state) (|kpe01_formal#342| state) #b101)) ; $flatten\dut.$procmux$5549_Y
-(define-fun |kpe01_formal#344| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#120| state) #b001 (|kpe01_formal#343| state))) ; $flatten\dut.$procmux$5552_Y
-(define-fun |kpe01_formal#345| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#314| state) false) (or  (|kpe01_formal#275| state) false))) ; $flatten\dut.$kpe01_core.sv:328$logic_and$822_Y
-(define-fun |kpe01_formal#346| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#345| state) #b001 #b101)) ; $flatten\dut.$procmux$5536_Y
-(define-fun |kpe01_formal#347| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 15 0) (|kpe01_formal#110| state)) (concat #b00000000 (|kpe01_formal#108| state)))) ; $flatten\dut.$kpe01_core.sv:339$lt$830_Y
-(define-fun |kpe01_formal#348| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#347| state) #b001 #b101)) ; $flatten\dut.$procmux$5518_Y
-(define-fun |kpe01_formal#349| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#275| state) #b001 #b101)) ; $flatten\dut.$procmux$5524_Y
-(define-fun |kpe01_formal#350| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (= ((_ extract 0 0) (|kpe01_formal#164| state)) #b1) (|kpe01_formal#348| state) #b001)) ; $flatten\dut.$procmux$5520_Y
-(define-fun |kpe01_formal#351| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#314| state) #b0 #b1)) ; $auto$wreduce.cc:514:run$6157 [0]
-(define-fun |kpe01_formal#352| ((state |kpe01_formal_s|)) Bool (bvule ((_ extract 1 0) (|kpe01_formal#110| state)) #b10)) ; $flatten\dut.$kpe01_core.sv:392$le$846_Y
-(define-fun |kpe01_formal#353| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#120| state) false) (or  (|kpe01_formal#352| state) false))) ; $flatten\dut.$kpe01_core.sv:392$logic_and$847_Y
-(define-fun |kpe01_formal#354| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#353| state) #b001 #b101)) ; $flatten\dut.$procmux$5509_Y
-(define-fun |kpe01_formal#355| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#281| state) #b001 #b101)) ; $flatten\dut.$procmux$5505_Y
-(define-fun |kpe01_formal#356| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#278| state) #b001 #b101)) ; $flatten\dut.$procmux$5501_Y
-(define-fun |kpe01_formal#357| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 21 21) (|kpe01_formal#110| state)) #b1) (= ((_ extract 22 22) (|kpe01_formal#110| state)) #b1) (= ((_ extract 23 23) (|kpe01_formal#110| state)) #b1) (= ((_ extract 24 24) (|kpe01_formal#110| state)) #b1) (= ((_ extract 25 25) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:428$eq$883_Y
-(define-fun |kpe01_formal#358| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 16 16) (|kpe01_formal#110| state)) #b1) (= ((_ extract 17 17) (|kpe01_formal#110| state)) #b1) (= ((_ extract 18 18) (|kpe01_formal#110| state)) #b1) (= ((_ extract 19 19) (|kpe01_formal#110| state)) #b1) (= ((_ extract 20 20) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:428$eq$884_Y
-(define-fun |kpe01_formal#359| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#357| state) false) (or  (|kpe01_formal#358| state) false))) ; $flatten\dut.$kpe01_core.sv:428$logic_and$885_Y
-(define-fun |kpe01_formal#360| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#359| state) #b001 #b101)) ; $flatten\dut.$procmux$5496_Y
-(define-fun |kpe01_formal#361| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 26 26) (|kpe01_formal#110| state)) #b1) (= ((_ extract 27 27) (|kpe01_formal#110| state)) #b1) (= ((_ extract 28 28) (|kpe01_formal#110| state)) #b1) (= ((_ extract 29 29) (|kpe01_formal#110| state)) #b1) (= ((_ extract 30 30) (|kpe01_formal#110| state)) #b1) (= ((_ extract 31 31) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$procmux$5466_CMP
-(define-fun |kpe01_formal#362| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000001)) ; $flatten\dut.$procmux$5380_CMP
-(define-fun |kpe01_formal#363| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000011)) ; $flatten\dut.$procmux$1016_CMP
-(define-fun |kpe01_formal#364| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000100)) ; $flatten\dut.$procmux$5444_CMP
-(define-fun |kpe01_formal#365| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b000111)) ; $flatten\dut.$procmux$1010_CMP
-(define-fun |kpe01_formal#366| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#293| state) (|kpe01_formal#365| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6154
-(define-fun |kpe01_formal#367| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001001)) ; $flatten\dut.$procmux$5432_CMP [1]
-(define-fun |kpe01_formal#368| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#367| state) (|kpe01_formal#163| state))) ; $flatten\dut.$procmux$5432_CTRL
-(define-fun |kpe01_formal#369| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001010)) ; $flatten\dut.$procmux$5295_CMP
-(define-fun |kpe01_formal#370| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001011)) ; $flatten\dut.$procmux$4653_CMP
-(define-fun |kpe01_formal#371| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#110| state)) #b001110)) ; $flatten\dut.$procmux$5252_CMP
-(define-fun |kpe01_formal#372| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#371| state) (|kpe01_formal#360| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#356| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#355| state) (ite (|kpe01_formal#370| state) (|kpe01_formal#354| state) (ite (|kpe01_formal#369| state) (concat #b10 (|kpe01_formal#351| state)) (ite (|kpe01_formal#368| state) (|kpe01_formal#350| state) (ite (|kpe01_formal#366| state) (|kpe01_formal#349| state) (ite (|kpe01_formal#364| state) (|kpe01_formal#348| state) (ite (|kpe01_formal#363| state) (|kpe01_formal#346| state) (ite (|kpe01_formal#317| state) (|kpe01_formal#344| state) (ite (|kpe01_formal#362| state) #b011 (ite (|kpe01_formal#361| state) #b001 #b101))))))))))))) ; $flatten\dut.$procmux$5498_Y
-(define-fun |kpe01_formal#373| ((state |kpe01_formal_s|)) Bool (bvule (|kpe01_formal#249| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:444$le$887_Y
-(define-fun |kpe01_formal#374| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#373| state) #b001 (|kpe01_formal#94| state))) ; $flatten\dut.$procmux$5491_Y
-(define-fun |kpe01_formal#375| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#269| state) #b001 (|kpe01_formal#94| state))) ; $flatten\dut.$procmux$5482_Y
-(define-fun |kpe01_formal#376| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#271| state) (|kpe01_formal#375| state) (|kpe01_formal#94| state))) ; $flatten\dut.$procmux$5484_Y
-(define-fun |kpe01_formal#377| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (= ((_ extract 0 0) (|kpe01_formal#183| state)) #b1) #b001 (|kpe01_formal#376| state))) ; $flatten\dut.$procmux$5487_Y
-(define-fun |kpe01_formal#378| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#94| state) #b011)) ; $flatten\dut.$procmux$5365_CMP
-(define-fun |kpe01_formal#379| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#225| state) (|kpe01_formal#224| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6150
-(define-fun |kpe01_formal#380| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#379| state) (|kpe01_formal#94| state) (ite (|kpe01_formal#168| state) (|kpe01_formal#377| state) (ite (|kpe01_formal#378| state) (|kpe01_formal#374| state) (ite (|kpe01_formal#230| state) (|kpe01_formal#372| state) (ite (|kpe01_formal#95| state) #b010 (ite (|kpe01_formal#228| state) (|kpe01_formal#312| state) #b101))))))) ; $flatten\dut.$procmux$5479_Y
-(define-fun |kpe01_formal#381| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#306| state) #b101 #b001)) ; $flatten\dut.$procmux$5566_Y
-(define-fun |kpe01_formal#382| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#296| state) (|kpe01_formal#381| state) (|kpe01_formal#380| state))) ; $flatten\dut.$procmux$5568_Y
-(define-fun |kpe01_formal#383| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#255| state) #b101 (|kpe01_formal#382| state))) ; $flatten\dut.$0\state[2:0]
-(define-fun |kpe01_formal#384| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#70| state) (|kpe01_formal#383| state) #b000)) ; $auto$rtlil.cc:3334:Mux$6327
-(define-fun |kpe01_formal#385| ((state |kpe01_formal_s|)) (_ BitVec 7) (bvadd (|kpe01_formal#85| state) #b0000001)) ; $flatten\dut.$kpe01_core.sv:298$add$721_Y
-(define-fun |kpe01_formal#386| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#359| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5406_Y
-(define-fun |kpe01_formal#387| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5411_Y
-(define-fun |kpe01_formal#388| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5415_Y
-(define-fun |kpe01_formal#389| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#353| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5419_Y
-(define-fun |kpe01_formal#390| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#314| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5423_Y
-(define-fun |kpe01_formal#391| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#347| state) ((_ extract 6 0) (|kpe01_formal#110| state)) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5428_Y
-(define-fun |kpe01_formal#392| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (= ((_ extract 0 0) (|kpe01_formal#164| state)) #b1) (|kpe01_formal#391| state) (|kpe01_formal#385| state))) ; $flatten\dut.$procmux$5430_Y
-(define-fun |kpe01_formal#393| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5434_Y
-(define-fun |kpe01_formal#394| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#345| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5446_Y
-(define-fun |kpe01_formal#395| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#339| state) (|kpe01_formal#385| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5451_Y
-(define-fun |kpe01_formal#396| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#330| state) (|kpe01_formal#385| state) (|kpe01_formal#395| state))) ; $flatten\dut.$procmux$5454_Y
-(define-fun |kpe01_formal#397| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#322| state) (|kpe01_formal#85| state) (|kpe01_formal#396| state))) ; $flatten\dut.$procmux$5457_Y
-(define-fun |kpe01_formal#398| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#314| state) (|kpe01_formal#397| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5459_Y
-(define-fun |kpe01_formal#399| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#120| state) (|kpe01_formal#385| state) (|kpe01_formal#398| state))) ; $flatten\dut.$procmux$5462_Y
-(define-fun |kpe01_formal#400| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#361| state) (|kpe01_formal#362| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6148
-(define-fun |kpe01_formal#401| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#400| state) (|kpe01_formal#385| state) (ite (|kpe01_formal#317| state) (|kpe01_formal#399| state) (ite (|kpe01_formal#363| state) (|kpe01_formal#394| state) (ite (|kpe01_formal#364| state) (|kpe01_formal#391| state) (ite (|kpe01_formal#366| state) (|kpe01_formal#393| state) (ite (|kpe01_formal#368| state) (|kpe01_formal#392| state) (ite (|kpe01_formal#369| state) (|kpe01_formal#390| state) (ite (|kpe01_formal#370| state) (|kpe01_formal#389| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#388| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#387| state) (ite (|kpe01_formal#371| state) (|kpe01_formal#386| state) (|kpe01_formal#85| state))))))))))))) ; $flatten\dut.$procmux$5408_Y
-(define-fun |kpe01_formal#402| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#401| state) (|kpe01_formal#85| state))) ; $flatten\dut.$procmux$5467_Y
-(define-fun |kpe01_formal#403| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#306| state) (|kpe01_formal#85| state) #b0000000)) ; $flatten\dut.$procmux$5471_Y
-(define-fun |kpe01_formal#404| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) (|kpe01_formal#403| state) (|kpe01_formal#402| state))) ; $flatten\dut.$procmux$5473_Y
-(define-fun |kpe01_formal#405| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) (|kpe01_formal#85| state) (|kpe01_formal#404| state))) ; $flatten\dut.$0\pc[6:0]
-(define-fun |kpe01_formal#406| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#70| state) (|kpe01_formal#405| state) #b0000000)) ; $auto$rtlil.cc:3334:Mux$6325
-(define-fun |kpe01_formal#407| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#306| state) (|kpe01_formal#108| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state)))))))))) ; $flatten\dut.$procmux$5393_Y
-(define-fun |kpe01_formal#408| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#296| state) (|kpe01_formal#407| state) (|kpe01_formal#108| state))) ; $flatten\dut.$procmux$5395_Y
-(define-fun |kpe01_formal#409| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#255| state) (|kpe01_formal#108| state) (|kpe01_formal#408| state))) ; $flatten\dut.$0\valid_words_q[7:0]
-(define-fun |kpe01_formal#410| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#409| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6323
-(define-fun |kpe01_formal#411| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#249| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:447$sub$888_Y
-(define-fun |kpe01_formal#412| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#373| state) #b0000000000000000 (|kpe01_formal#411| state))) ; $flatten\dut.$procmux$5362_Y
-(define-fun |kpe01_formal#413| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#110| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#110| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#110| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#110| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#110| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#110| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#110| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#110| state)) #b1) (= ((_ extract 8 8) (|kpe01_formal#110| state)) #b1) (= ((_ extract 9 9) (|kpe01_formal#110| state)) #b1) (= ((_ extract 10 10) (|kpe01_formal#110| state)) #b1) (= ((_ extract 11 11) (|kpe01_formal#110| state)) #b1) (= ((_ extract 12 12) (|kpe01_formal#110| state)) #b1) (= ((_ extract 13 13) (|kpe01_formal#110| state)) #b1) (= ((_ extract 14 14) (|kpe01_formal#110| state)) #b1) (= ((_ extract 15 15) (|kpe01_formal#110| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:302$eq$722_Y
-(define-fun |kpe01_formal#414| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#413| state) #b0000000000000001 ((_ extract 15 0) (|kpe01_formal#110| state)))) ; $flatten\dut.$kpe01_core.sv:302$ternary$723_Y
-(define-fun |kpe01_formal#415| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#362| state) (|kpe01_formal#414| state) (|kpe01_formal#249| state))) ; $flatten\dut.$procmux$5379_Y
-(define-fun |kpe01_formal#416| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#230| state) (|kpe01_formal#415| state) (ite (|kpe01_formal#378| state) (|kpe01_formal#412| state) (|kpe01_formal#249| state)))) ; $flatten\dut.$procmux$5364_Y
-(define-fun |kpe01_formal#417| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#306| state) (|kpe01_formal#249| state) #b0000000000000000)) ; $flatten\dut.$procmux$5384_Y
-(define-fun |kpe01_formal#418| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#296| state) (|kpe01_formal#417| state) (|kpe01_formal#416| state))) ; $flatten\dut.$procmux$5386_Y
-(define-fun |kpe01_formal#419| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#255| state) (|kpe01_formal#249| state) (|kpe01_formal#418| state))) ; $flatten\dut.$0\wait_count[15:0]
-(define-fun |kpe01_formal#420| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#419| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6321
-(define-fun |kpe01_formal#421| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#184| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:458$sub$891_Y
-(define-fun |kpe01_formal#422| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#269| state) #b0000000000000000 (|kpe01_formal#421| state))) ; $flatten\dut.$procmux$5329_Y
-(define-fun |kpe01_formal#423| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#271| state) (|kpe01_formal#422| state) (|kpe01_formal#184| state))) ; $flatten\dut.$procmux$5331_Y
-(define-fun |kpe01_formal#424| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (= ((_ extract 0 0) (|kpe01_formal#183| state)) #b1) #b0000000000000000 (|kpe01_formal#423| state))) ; $flatten\dut.$procmux$5334_Y
-(define-fun |kpe01_formal#425| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#314| state) (concat #b0 ((_ extract 15 1) (|kpe01_formal#110| state))) (|kpe01_formal#184| state))) ; $flatten\dut.$procmux$5344_Y
-(define-fun |kpe01_formal#426| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#369| state) (|kpe01_formal#425| state) (|kpe01_formal#184| state))) ; $flatten\dut.$procmux$5346_Y
-(define-fun |kpe01_formal#427| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#230| state) (|kpe01_formal#426| state) (ite (|kpe01_formal#168| state) (|kpe01_formal#424| state) (|kpe01_formal#184| state)))) ; $flatten\dut.$procmux$5336_Y
-(define-fun |kpe01_formal#428| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#306| state) (|kpe01_formal#184| state) #b0000000000000000)) ; $flatten\dut.$procmux$5351_Y
-(define-fun |kpe01_formal#429| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#296| state) (|kpe01_formal#428| state) (|kpe01_formal#427| state))) ; $flatten\dut.$procmux$5353_Y
-(define-fun |kpe01_formal#430| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#255| state) (|kpe01_formal#184| state) (|kpe01_formal#429| state))) ; $flatten\dut.$0\edge_timeout[15:0]
-(define-fun |kpe01_formal#431| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#430| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6319
-(define-fun |kpe01_formal#432| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#314| state) ((_ extract 25 21) (|kpe01_formal#110| state)) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5314_Y
-(define-fun |kpe01_formal#433| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#369| state) (|kpe01_formal#432| state) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5316_Y
-(define-fun |kpe01_formal#434| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#230| state) (|kpe01_formal#433| state) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5318_Y
-(define-fun |kpe01_formal#435| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#296| state) (|kpe01_formal#165| state) (|kpe01_formal#434| state))) ; $flatten\dut.$procmux$5321_Y
-(define-fun |kpe01_formal#436| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#255| state) (|kpe01_formal#165| state) (|kpe01_formal#435| state))) ; $flatten\dut.$0\edge_pin_latched[4:0]
-(define-fun |kpe01_formal#437| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#70| state) (|kpe01_formal#436| state) #b00000)) ; $auto$rtlil.cc:3334:Mux$6317
-(define-fun |kpe01_formal#438| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#314| state) ((_ extract 0 0) (|kpe01_formal#110| state)) (|kpe01_formal#166| state))) ; $flatten\dut.$procmux$5292_Y
-(define-fun |kpe01_formal#439| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#369| state) (|kpe01_formal#438| state) (|kpe01_formal#166| state))) ; $flatten\dut.$procmux$5294_Y
-(define-fun |kpe01_formal#440| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#439| state) (|kpe01_formal#166| state))) ; $flatten\dut.$procmux$5296_Y
-(define-fun |kpe01_formal#441| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) (|kpe01_formal#166| state) (|kpe01_formal#440| state))) ; $flatten\dut.$procmux$5299_Y
-(define-fun |kpe01_formal#442| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) (|kpe01_formal#166| state) (|kpe01_formal#441| state))) ; $flatten\dut.$0\edge_rising_latched[0:0]
-(define-fun |kpe01_formal#443| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#70| state) (|kpe01_formal#442| state) #b0)) ; $auto$rtlil.cc:3334:Mux$6315
-(define-fun |kpe01_formal#444| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#359| state) ((_ extract 15 0) (|kpe01_formal#110| state)) (|kpe01_formal#250| state))) ; $flatten\dut.$procmux$5270_Y
-(define-fun |kpe01_formal#445| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#371| state) (|kpe01_formal#444| state) (|kpe01_formal#250| state))) ; $flatten\dut.$procmux$5272_Y
-(define-fun |kpe01_formal#446| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#230| state) (|kpe01_formal#445| state) (|kpe01_formal#250| state))) ; $flatten\dut.$procmux$5274_Y
-(define-fun |kpe01_formal#447| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#296| state) (|kpe01_formal#250| state) (|kpe01_formal#446| state))) ; $flatten\dut.$procmux$5277_Y
-(define-fun |kpe01_formal#448| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#255| state) (|kpe01_formal#250| state) (|kpe01_formal#447| state))) ; $flatten\dut.$0\wd_limit[15:0]
-(define-fun |kpe01_formal#449| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#448| state) #b1111111111111111)) ; $auto$rtlil.cc:3334:Mux$6313
-(define-fun |kpe01_formal#450| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvadd (|kpe01_formal#97| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:276$add$665_Y
-(define-fun |kpe01_formal#451| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#252| state) (|kpe01_formal#450| state) (|kpe01_formal#97| state))) ; $flatten\dut.$procmux$5241_Y
-(define-fun |kpe01_formal#452| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#359| state) #b0000000000000000 (|kpe01_formal#451| state))) ; $flatten\dut.$procmux$5249_Y
-(define-fun |kpe01_formal#453| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#371| state) (|kpe01_formal#452| state) (|kpe01_formal#451| state))) ; $flatten\dut.$procmux$5251_Y
-(define-fun |kpe01_formal#454| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#230| state) (|kpe01_formal#453| state) (|kpe01_formal#451| state))) ; $flatten\dut.$procmux$5253_Y
-(define-fun |kpe01_formal#455| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#306| state) (|kpe01_formal#97| state) #b0000000000000000)) ; $flatten\dut.$procmux$5257_Y
-(define-fun |kpe01_formal#456| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#296| state) (|kpe01_formal#455| state) (|kpe01_formal#454| state))) ; $flatten\dut.$procmux$5259_Y
-(define-fun |kpe01_formal#457| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#255| state) (|kpe01_formal#97| state) (|kpe01_formal#456| state))) ; $flatten\dut.$0\wd_count[15:0]
-(define-fun |kpe01_formal#458| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#70| state) (|kpe01_formal#457| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6311
-(define-fun |kpe01_formal#459| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#290| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5140_Y
-(define-fun |kpe01_formal#460| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#459| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5142_Y
-(define-fun |kpe01_formal#461| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#459| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5156_Y
-(define-fun |kpe01_formal#462| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#290| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5167_Y
-(define-fun |kpe01_formal#463| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#462| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5169_Y
-(define-fun |kpe01_formal#464| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#160| state) (concat #b00000 ((_ extract 23 21) (|kpe01_formal#110| state)))))) ; $flatten\dut.$kpe01_core.sv:331$shiftx$827_Y
-(define-fun |kpe01_formal#465| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#167| state) (concat #b00000 ((_ extract 23 21) (|kpe01_formal#110| state)))))) ; $flatten\dut.$kpe01_core.sv:330$shiftx$826_Y
-(define-fun |kpe01_formal#466| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#120| state) (|kpe01_formal#465| state) (|kpe01_formal#464| state))) ; $flatten\dut.$kpe01_core.sv:329$ternary$828_Y
-(define-fun |kpe01_formal#467| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#290| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5180_Y
-(define-fun |kpe01_formal#468| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#467| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5182_Y
-(define-fun |kpe01_formal#469| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#468| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#463| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#461| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#460| state) ((_ extract 0 0) (|kpe01_formal#86| state))))))) ; $flatten\dut.$procmux$5144_Y
-(define-fun |kpe01_formal#470| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#469| state) ((_ extract 0 0) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$5185_Y
-(define-fun |kpe01_formal#471| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#86| state)) (|kpe01_formal#470| state))) ; $flatten\dut.$procmux$5188_Y
-(define-fun |kpe01_formal#472| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#86| state)) (|kpe01_formal#471| state))) ; $flatten\dut.$0\regs[0][7:0] [0]
-(define-fun |kpe01_formal#473| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#290| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1606_Y
-(define-fun |kpe01_formal#474| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#473| state) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1608_Y
-(define-fun |kpe01_formal#475| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#473| state) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1622_Y
-(define-fun |kpe01_formal#476| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#290| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1633_Y
-(define-fun |kpe01_formal#477| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#476| state) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1635_Y
-(define-fun |kpe01_formal#478| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#477| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#475| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#474| state) ((_ extract 7 1) (|kpe01_formal#86| state)))))) ; $flatten\dut.$procmux$1610_Y
-(define-fun |kpe01_formal#479| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#478| state) ((_ extract 7 1) (|kpe01_formal#86| state)))) ; $flatten\dut.$procmux$1638_Y
-(define-fun |kpe01_formal#480| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#86| state)) (|kpe01_formal#479| state))) ; $flatten\dut.$procmux$1641_Y
-(define-fun |kpe01_formal#481| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#86| state)) (|kpe01_formal#480| state))) ; $flatten\dut.$0\regs[0][7:0] [7:1]
-(define-fun |kpe01_formal#482| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#481| state) (|kpe01_formal#472| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6309
-(define-fun |kpe01_formal#483| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5076_Y
-(define-fun |kpe01_formal#484| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#483| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5078_Y
-(define-fun |kpe01_formal#485| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#483| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5091_Y
-(define-fun |kpe01_formal#486| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5101_Y
-(define-fun |kpe01_formal#487| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#486| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5103_Y
-(define-fun |kpe01_formal#488| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5113_Y
-(define-fun |kpe01_formal#489| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#488| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5115_Y
-(define-fun |kpe01_formal#490| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#489| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#487| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#485| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#484| state) ((_ extract 0 0) (|kpe01_formal#87| state))))))) ; $flatten\dut.$procmux$5080_Y
-(define-fun |kpe01_formal#491| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#490| state) ((_ extract 0 0) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$5118_Y
-(define-fun |kpe01_formal#492| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#87| state)) (|kpe01_formal#491| state))) ; $flatten\dut.$procmux$5121_Y
-(define-fun |kpe01_formal#493| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#87| state)) (|kpe01_formal#492| state))) ; $flatten\dut.$0\regs[1][7:0] [0]
-(define-fun |kpe01_formal#494| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1554_Y
-(define-fun |kpe01_formal#495| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#494| state) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1556_Y
-(define-fun |kpe01_formal#496| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#494| state) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1569_Y
-(define-fun |kpe01_formal#497| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1579_Y
-(define-fun |kpe01_formal#498| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#497| state) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1581_Y
-(define-fun |kpe01_formal#499| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#498| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#496| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#495| state) ((_ extract 7 1) (|kpe01_formal#87| state)))))) ; $flatten\dut.$procmux$1558_Y
-(define-fun |kpe01_formal#500| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#499| state) ((_ extract 7 1) (|kpe01_formal#87| state)))) ; $flatten\dut.$procmux$1584_Y
-(define-fun |kpe01_formal#501| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#87| state)) (|kpe01_formal#500| state))) ; $flatten\dut.$procmux$1587_Y
-(define-fun |kpe01_formal#502| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#87| state)) (|kpe01_formal#501| state))) ; $flatten\dut.$0\regs[1][7:0] [7:1]
-(define-fun |kpe01_formal#503| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#502| state) (|kpe01_formal#493| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6307
-(define-fun |kpe01_formal#504| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#288| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5016_Y
-(define-fun |kpe01_formal#505| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#504| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5018_Y
-(define-fun |kpe01_formal#506| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#504| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5030_Y
-(define-fun |kpe01_formal#507| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#288| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5039_Y
-(define-fun |kpe01_formal#508| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#507| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5041_Y
-(define-fun |kpe01_formal#509| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#288| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5050_Y
-(define-fun |kpe01_formal#510| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#509| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5052_Y
-(define-fun |kpe01_formal#511| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#510| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#508| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#506| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#505| state) ((_ extract 0 0) (|kpe01_formal#88| state))))))) ; $flatten\dut.$procmux$5020_Y
-(define-fun |kpe01_formal#512| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#511| state) ((_ extract 0 0) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$5055_Y
-(define-fun |kpe01_formal#513| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#88| state)) (|kpe01_formal#512| state))) ; $flatten\dut.$procmux$5058_Y
-(define-fun |kpe01_formal#514| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#88| state)) (|kpe01_formal#513| state))) ; $flatten\dut.$0\regs[2][7:0] [0]
-(define-fun |kpe01_formal#515| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#288| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1505_Y
-(define-fun |kpe01_formal#516| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#515| state) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1507_Y
-(define-fun |kpe01_formal#517| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#515| state) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1519_Y
-(define-fun |kpe01_formal#518| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#288| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1528_Y
-(define-fun |kpe01_formal#519| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#518| state) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1530_Y
-(define-fun |kpe01_formal#520| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#519| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#517| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#516| state) ((_ extract 7 1) (|kpe01_formal#88| state)))))) ; $flatten\dut.$procmux$1509_Y
-(define-fun |kpe01_formal#521| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#520| state) ((_ extract 7 1) (|kpe01_formal#88| state)))) ; $flatten\dut.$procmux$1533_Y
-(define-fun |kpe01_formal#522| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#88| state)) (|kpe01_formal#521| state))) ; $flatten\dut.$procmux$1536_Y
-(define-fun |kpe01_formal#523| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#88| state)) (|kpe01_formal#522| state))) ; $flatten\dut.$0\regs[2][7:0] [7:1]
-(define-fun |kpe01_formal#524| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#523| state) (|kpe01_formal#514| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6305
-(define-fun |kpe01_formal#525| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#287| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4960_Y
-(define-fun |kpe01_formal#526| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#525| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4962_Y
-(define-fun |kpe01_formal#527| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#525| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4973_Y
-(define-fun |kpe01_formal#528| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#287| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4981_Y
-(define-fun |kpe01_formal#529| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#528| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4983_Y
-(define-fun |kpe01_formal#530| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#287| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4991_Y
-(define-fun |kpe01_formal#531| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#530| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4993_Y
-(define-fun |kpe01_formal#532| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#531| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#529| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#527| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#526| state) ((_ extract 0 0) (|kpe01_formal#89| state))))))) ; $flatten\dut.$procmux$4964_Y
-(define-fun |kpe01_formal#533| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#532| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$4996_Y
-(define-fun |kpe01_formal#534| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#89| state)) (|kpe01_formal#533| state))) ; $flatten\dut.$procmux$4999_Y
-(define-fun |kpe01_formal#535| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#89| state)) (|kpe01_formal#534| state))) ; $flatten\dut.$0\regs[3][7:0] [0]
-(define-fun |kpe01_formal#536| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#287| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1459_Y
-(define-fun |kpe01_formal#537| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#536| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1461_Y
-(define-fun |kpe01_formal#538| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#536| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1472_Y
-(define-fun |kpe01_formal#539| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#287| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1480_Y
-(define-fun |kpe01_formal#540| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#539| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1482_Y
-(define-fun |kpe01_formal#541| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#540| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#538| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#537| state) ((_ extract 7 1) (|kpe01_formal#89| state)))))) ; $flatten\dut.$procmux$1463_Y
-(define-fun |kpe01_formal#542| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#541| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1485_Y
-(define-fun |kpe01_formal#543| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#89| state)) (|kpe01_formal#542| state))) ; $flatten\dut.$procmux$1488_Y
-(define-fun |kpe01_formal#544| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#89| state)) (|kpe01_formal#543| state))) ; $flatten\dut.$0\regs[3][7:0] [7:1]
-(define-fun |kpe01_formal#545| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#544| state) (|kpe01_formal#535| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6303
-(define-fun |kpe01_formal#546| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4908_Y
-(define-fun |kpe01_formal#547| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#546| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4910_Y
-(define-fun |kpe01_formal#548| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#546| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4920_Y
-(define-fun |kpe01_formal#549| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4927_Y
-(define-fun |kpe01_formal#550| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#549| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4929_Y
-(define-fun |kpe01_formal#551| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4936_Y
-(define-fun |kpe01_formal#552| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#551| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4938_Y
-(define-fun |kpe01_formal#553| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#552| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#550| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#548| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#547| state) ((_ extract 0 0) (|kpe01_formal#90| state))))))) ; $flatten\dut.$procmux$4912_Y
-(define-fun |kpe01_formal#554| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#553| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$4941_Y
-(define-fun |kpe01_formal#555| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#90| state)) (|kpe01_formal#554| state))) ; $flatten\dut.$procmux$4944_Y
-(define-fun |kpe01_formal#556| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#90| state)) (|kpe01_formal#555| state))) ; $flatten\dut.$0\regs[4][7:0] [0]
-(define-fun |kpe01_formal#557| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1416_Y
-(define-fun |kpe01_formal#558| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#557| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1418_Y
-(define-fun |kpe01_formal#559| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#557| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1428_Y
-(define-fun |kpe01_formal#560| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1435_Y
-(define-fun |kpe01_formal#561| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#560| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1437_Y
-(define-fun |kpe01_formal#562| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#561| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#559| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#558| state) ((_ extract 7 1) (|kpe01_formal#90| state)))))) ; $flatten\dut.$procmux$1420_Y
-(define-fun |kpe01_formal#563| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#562| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1440_Y
-(define-fun |kpe01_formal#564| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#90| state)) (|kpe01_formal#563| state))) ; $flatten\dut.$procmux$1443_Y
-(define-fun |kpe01_formal#565| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#90| state)) (|kpe01_formal#564| state))) ; $flatten\dut.$0\regs[4][7:0] [7:1]
-(define-fun |kpe01_formal#566| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#565| state) (|kpe01_formal#556| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6301
-(define-fun |kpe01_formal#567| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#285| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4860_Y
-(define-fun |kpe01_formal#568| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#567| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4862_Y
-(define-fun |kpe01_formal#569| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#567| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4871_Y
-(define-fun |kpe01_formal#570| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#285| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4877_Y
-(define-fun |kpe01_formal#571| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#570| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4879_Y
-(define-fun |kpe01_formal#572| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#285| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4885_Y
-(define-fun |kpe01_formal#573| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#572| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4887_Y
-(define-fun |kpe01_formal#574| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#573| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#571| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#569| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#568| state) ((_ extract 0 0) (|kpe01_formal#91| state))))))) ; $flatten\dut.$procmux$4864_Y
-(define-fun |kpe01_formal#575| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#574| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$4890_Y
-(define-fun |kpe01_formal#576| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#91| state)) (|kpe01_formal#575| state))) ; $flatten\dut.$procmux$4893_Y
-(define-fun |kpe01_formal#577| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#91| state)) (|kpe01_formal#576| state))) ; $flatten\dut.$0\regs[5][7:0] [0]
-(define-fun |kpe01_formal#578| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#285| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1376_Y
-(define-fun |kpe01_formal#579| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#578| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1378_Y
-(define-fun |kpe01_formal#580| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#578| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1387_Y
-(define-fun |kpe01_formal#581| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#285| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1393_Y
-(define-fun |kpe01_formal#582| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#581| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1395_Y
-(define-fun |kpe01_formal#583| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#582| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#580| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#579| state) ((_ extract 7 1) (|kpe01_formal#91| state)))))) ; $flatten\dut.$procmux$1380_Y
-(define-fun |kpe01_formal#584| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#583| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1398_Y
-(define-fun |kpe01_formal#585| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#91| state)) (|kpe01_formal#584| state))) ; $flatten\dut.$procmux$1401_Y
-(define-fun |kpe01_formal#586| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#91| state)) (|kpe01_formal#585| state))) ; $flatten\dut.$0\regs[5][7:0] [7:1]
-(define-fun |kpe01_formal#587| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#586| state) (|kpe01_formal#577| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6299
-(define-fun |kpe01_formal#588| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#284| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1332_Y
-(define-fun |kpe01_formal#589| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#588| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1334_Y
-(define-fun |kpe01_formal#590| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#588| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1342_Y
-(define-fun |kpe01_formal#591| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#284| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1347_Y
-(define-fun |kpe01_formal#592| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#591| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1349_Y
-(define-fun |kpe01_formal#593| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#284| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1354_Y
-(define-fun |kpe01_formal#594| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#593| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1356_Y
-(define-fun |kpe01_formal#595| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#594| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#592| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#590| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#589| state) ((_ extract 0 0) (|kpe01_formal#92| state))))))) ; $flatten\dut.$procmux$1336_Y
-(define-fun |kpe01_formal#596| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#595| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1359_Y
-(define-fun |kpe01_formal#597| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#92| state)) (|kpe01_formal#596| state))) ; $flatten\dut.$procmux$1362_Y
-(define-fun |kpe01_formal#598| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#92| state)) (|kpe01_formal#597| state))) ; $flatten\dut.$0\regs[6][7:0] [0]
-(define-fun |kpe01_formal#599| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#284| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1185_Y
-(define-fun |kpe01_formal#600| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#599| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1187_Y
-(define-fun |kpe01_formal#601| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#599| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1195_Y
-(define-fun |kpe01_formal#602| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#284| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1200_Y
-(define-fun |kpe01_formal#603| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#602| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1202_Y
-(define-fun |kpe01_formal#604| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#603| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#601| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#600| state) ((_ extract 7 1) (|kpe01_formal#92| state)))))) ; $flatten\dut.$procmux$1189_Y
-(define-fun |kpe01_formal#605| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#604| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1205_Y
-(define-fun |kpe01_formal#606| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#92| state)) (|kpe01_formal#605| state))) ; $flatten\dut.$procmux$1208_Y
-(define-fun |kpe01_formal#607| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#92| state)) (|kpe01_formal#606| state))) ; $flatten\dut.$0\regs[6][7:0] [7:1]
-(define-fun |kpe01_formal#608| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#607| state) (|kpe01_formal#598| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6297
-(define-fun |kpe01_formal#609| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) ((_ extract 0 0) (|kpe01_formal#149| state)) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1000_Y
-(define-fun |kpe01_formal#610| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#278| state) (|kpe01_formal#609| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$995_Y
-(define-fun |kpe01_formal#611| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#281| state) (|kpe01_formal#609| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1002_Y
-(define-fun |kpe01_formal#612| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) ((_ extract 0 0) (|kpe01_formal#110| state)) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1006_Y
-(define-fun |kpe01_formal#613| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#275| state) (|kpe01_formal#612| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1008_Y
-(define-fun |kpe01_formal#614| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#466| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1012_Y
-(define-fun |kpe01_formal#615| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#345| state) (|kpe01_formal#614| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1014_Y
-(define-fun |kpe01_formal#616| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#363| state) (|kpe01_formal#615| state) (ite (|kpe01_formal#365| state) (|kpe01_formal#613| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#611| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#610| state) ((_ extract 0 0) (|kpe01_formal#93| state))))))) ; $flatten\dut.$procmux$997_Y
-(define-fun |kpe01_formal#617| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#230| state) (|kpe01_formal#616| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1017_Y
-(define-fun |kpe01_formal#618| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#93| state)) (|kpe01_formal#617| state))) ; $flatten\dut.$procmux$1020_Y
-(define-fun |kpe01_formal#619| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#255| state) ((_ extract 0 0) (|kpe01_formal#93| state)) (|kpe01_formal#618| state))) ; $flatten\dut.$0\regs[7][7:0] [0]
-(define-fun |kpe01_formal#620| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) ((_ extract 7 1) (|kpe01_formal#149| state)) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$941_Y
-(define-fun |kpe01_formal#621| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#278| state) (|kpe01_formal#620| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$943_Y
-(define-fun |kpe01_formal#622| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#281| state) (|kpe01_formal#620| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$950_Y
-(define-fun |kpe01_formal#623| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) ((_ extract 7 1) (|kpe01_formal#110| state)) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$954_Y
-(define-fun |kpe01_formal#624| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#275| state) (|kpe01_formal#623| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$956_Y
-(define-fun |kpe01_formal#625| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#365| state) (|kpe01_formal#624| state) (ite (|kpe01_formal#301| state) (|kpe01_formal#622| state) (ite (|kpe01_formal#131| state) (|kpe01_formal#621| state) ((_ extract 7 1) (|kpe01_formal#93| state)))))) ; $flatten\dut.$procmux$945_Y
-(define-fun |kpe01_formal#626| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#230| state) (|kpe01_formal#625| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$959_Y
-(define-fun |kpe01_formal#627| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#93| state)) (|kpe01_formal#626| state))) ; $flatten\dut.$procmux$962_Y
-(define-fun |kpe01_formal#628| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#255| state) ((_ extract 7 1) (|kpe01_formal#93| state)) (|kpe01_formal#627| state))) ; $flatten\dut.$0\regs[7][7:0] [7:1]
-(define-fun |kpe01_formal#629| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#628| state) (|kpe01_formal#619| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6295
-(define-fun |kpe01_formal#630| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#118| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#150| state))) ; $flatten\dut.$procmux$4837_Y
-(define-fun |kpe01_formal#631| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#630| state) (|kpe01_formal#150| state))) ; $flatten\dut.$procmux$4839_Y
-(define-fun |kpe01_formal#632| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#631| state) (|kpe01_formal#150| state))) ; $flatten\dut.$procmux$4841_Y
-(define-fun |kpe01_formal#633| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#632| state) (|kpe01_formal#150| state))) ; $flatten\dut.$procmux$4843_Y
-(define-fun |kpe01_formal#634| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#150| state) (|kpe01_formal#633| state))) ; $flatten\dut.$procmux$4846_Y
-(define-fun |kpe01_formal#635| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#150| state) (|kpe01_formal#634| state))) ; $flatten\dut.$0\bidir_mode[0][1:0]
-(define-fun |kpe01_formal#636| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#635| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6293
-(define-fun |kpe01_formal#637| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#117| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#151| state))) ; $flatten\dut.$procmux$4807_Y
-(define-fun |kpe01_formal#638| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#637| state) (|kpe01_formal#151| state))) ; $flatten\dut.$procmux$4809_Y
-(define-fun |kpe01_formal#639| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#638| state) (|kpe01_formal#151| state))) ; $flatten\dut.$procmux$4811_Y
-(define-fun |kpe01_formal#640| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#639| state) (|kpe01_formal#151| state))) ; $flatten\dut.$procmux$4813_Y
-(define-fun |kpe01_formal#641| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#151| state) (|kpe01_formal#640| state))) ; $flatten\dut.$procmux$4816_Y
-(define-fun |kpe01_formal#642| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#151| state) (|kpe01_formal#641| state))) ; $flatten\dut.$0\bidir_mode[1][1:0]
-(define-fun |kpe01_formal#643| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#642| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6291
-(define-fun |kpe01_formal#644| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#116| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#152| state))) ; $flatten\dut.$procmux$4778_Y
-(define-fun |kpe01_formal#645| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#644| state) (|kpe01_formal#152| state))) ; $flatten\dut.$procmux$4780_Y
-(define-fun |kpe01_formal#646| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#645| state) (|kpe01_formal#152| state))) ; $flatten\dut.$procmux$4782_Y
-(define-fun |kpe01_formal#647| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#646| state) (|kpe01_formal#152| state))) ; $flatten\dut.$procmux$4784_Y
-(define-fun |kpe01_formal#648| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#152| state) (|kpe01_formal#647| state))) ; $flatten\dut.$procmux$4787_Y
-(define-fun |kpe01_formal#649| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#152| state) (|kpe01_formal#648| state))) ; $flatten\dut.$0\bidir_mode[2][1:0]
-(define-fun |kpe01_formal#650| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#649| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6289
-(define-fun |kpe01_formal#651| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#115| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#153| state))) ; $flatten\dut.$procmux$4750_Y
-(define-fun |kpe01_formal#652| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#651| state) (|kpe01_formal#153| state))) ; $flatten\dut.$procmux$4752_Y
-(define-fun |kpe01_formal#653| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#652| state) (|kpe01_formal#153| state))) ; $flatten\dut.$procmux$4754_Y
-(define-fun |kpe01_formal#654| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#653| state) (|kpe01_formal#153| state))) ; $flatten\dut.$procmux$4756_Y
-(define-fun |kpe01_formal#655| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#153| state) (|kpe01_formal#654| state))) ; $flatten\dut.$procmux$4759_Y
-(define-fun |kpe01_formal#656| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#153| state) (|kpe01_formal#655| state))) ; $flatten\dut.$0\bidir_mode[3][1:0]
-(define-fun |kpe01_formal#657| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#656| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6287
-(define-fun |kpe01_formal#658| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#114| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4723_Y
-(define-fun |kpe01_formal#659| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#658| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4725_Y
-(define-fun |kpe01_formal#660| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#659| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4727_Y
-(define-fun |kpe01_formal#661| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#660| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4729_Y
-(define-fun |kpe01_formal#662| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#154| state) (|kpe01_formal#661| state))) ; $flatten\dut.$procmux$4732_Y
-(define-fun |kpe01_formal#663| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#154| state) (|kpe01_formal#662| state))) ; $flatten\dut.$0\bidir_mode[4][1:0]
-(define-fun |kpe01_formal#664| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#663| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6285
-(define-fun |kpe01_formal#665| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#113| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4697_Y
-(define-fun |kpe01_formal#666| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#665| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4699_Y
-(define-fun |kpe01_formal#667| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#666| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4701_Y
-(define-fun |kpe01_formal#668| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#667| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4703_Y
-(define-fun |kpe01_formal#669| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#155| state) (|kpe01_formal#668| state))) ; $flatten\dut.$procmux$4706_Y
-(define-fun |kpe01_formal#670| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#155| state) (|kpe01_formal#669| state))) ; $flatten\dut.$0\bidir_mode[5][1:0]
-(define-fun |kpe01_formal#671| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#670| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6283
-(define-fun |kpe01_formal#672| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#112| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4672_Y
-(define-fun |kpe01_formal#673| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#672| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4674_Y
-(define-fun |kpe01_formal#674| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#673| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4676_Y
-(define-fun |kpe01_formal#675| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#674| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4678_Y
-(define-fun |kpe01_formal#676| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#156| state) (|kpe01_formal#675| state))) ; $flatten\dut.$procmux$4681_Y
-(define-fun |kpe01_formal#677| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#156| state) (|kpe01_formal#676| state))) ; $flatten\dut.$0\bidir_mode[6][1:0]
-(define-fun |kpe01_formal#678| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#677| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6281
-(define-fun |kpe01_formal#679| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#111| state) ((_ extract 1 0) (|kpe01_formal#110| state)) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4648_Y
-(define-fun |kpe01_formal#680| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#353| state) (|kpe01_formal#679| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4650_Y
-(define-fun |kpe01_formal#681| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#370| state) (|kpe01_formal#680| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4652_Y
-(define-fun |kpe01_formal#682| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#230| state) (|kpe01_formal#681| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4654_Y
-(define-fun |kpe01_formal#683| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#296| state) (|kpe01_formal#157| state) (|kpe01_formal#682| state))) ; $flatten\dut.$procmux$4657_Y
-(define-fun |kpe01_formal#684| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#255| state) (|kpe01_formal#157| state) (|kpe01_formal#683| state))) ; $flatten\dut.$0\bidir_mode[7][1:0]
-(define-fun |kpe01_formal#685| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#70| state) (|kpe01_formal#684| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6279
-(define-fun |kpe01_formal#686| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (concat (|kpe01_formal#235| state) (concat (|kpe01_formal#234| state) (concat (|kpe01_formal#233| state) (|kpe01_formal#232| state))))))) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6277
-(define-fun |kpe01_formal#687| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#239| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6275
-(define-fun |kpe01_formal#688| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#167| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6273
-(define-fun |kpe01_formal#689| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (concat (|kpe01_formal#79| state) (concat (|kpe01_formal#78| state) (concat (|kpe01_formal#77| state) (|kpe01_formal#76| state)))))))) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6271
-(define-fun |kpe01_formal#690| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#159| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6269
-(define-fun |kpe01_formal#691| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#70| state) (|kpe01_formal#160| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6267
-(define-fun |kpe01_formal#692| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#96| state) #b010)) ; $kpe01_core_formal.sv:106$ne$456_Y
-(define-fun |kpe01_formal#693| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#85| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (concat (|kpe01_formal#244| state) (concat (|kpe01_formal#243| state) (concat (|kpe01_formal#242| state) (|kpe01_formal#241| state))))))))) ; $kpe01_core_formal.sv:107$lt$457_Y
-(define-fun |kpe01_formal#694| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#692| state) false  (|kpe01_formal#693| state) false)) ; $kpe01_core_formal.sv:106$logic_or$458_Y
-(define-fun |kpe01_formal#695| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#256| state)) #b1) false))) ; $kpe01_core_formal.sv:122$logic_not$469_Y
-(define-fun |kpe01_formal#696| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#695| state) false  (= ((_ extract 0 0) (|kpe01_formal#257| state)) #b1) false)) ; $kpe01_core_formal.sv:122$logic_or$470_Y
-(define-fun |kpe01_formal#697| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#258| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#73| state)) #b1) false))) ; $kpe01_core_formal.sv:117$logic_and$463_Y
-(define-fun |kpe01_formal#698| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#260| state)) #b1) false))) ; $kpe01_core_formal.sv:117$logic_not$464_Y
-(define-fun |kpe01_formal#699| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#697| state) false) (or  (|kpe01_formal#698| state) false))) ; $kpe01_core_formal.sv:117$logic_and$465_Y
-(define-fun |kpe01_formal#700| ((state |kpe01_formal_s|)) Bool (not (or  (|kpe01_formal#699| state) false))) ; $kpe01_core_formal.sv:117$logic_not$466_Y
-(define-fun |kpe01_formal#701| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#700| state) false  (|kpe01_formal#265| state) false)) ; $kpe01_core_formal.sv:117$logic_or$468_Y
-(define-fun |kpe01_formal#702| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#259| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#73| state)) #b1) false))) ; $kpe01_core_formal.sv:112$logic_and$459_Y
-(define-fun |kpe01_formal#703| ((state |kpe01_formal_s|)) Bool (not (or  (|kpe01_formal#702| state) false))) ; $kpe01_core_formal.sv:112$logic_not$460_Y
-(define-fun |kpe01_formal#704| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#257| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#256| state)) #b1) false))) ; $kpe01_core_formal.sv:112$logic_and$461_Y
-(define-fun |kpe01_formal#705| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#703| state) false  (|kpe01_formal#704| state) false)) ; $kpe01_core_formal.sv:112$logic_or$462_Y
-(define-fun |kpe01_formal#706| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#227| state) (concat (|kpe01_formal#191| state) (concat (|kpe01_formal#190| state) (concat (|kpe01_formal#189| state) (concat (|kpe01_formal#188| state) (concat (|kpe01_formal#187| state) (concat (|kpe01_formal#186| state) (|kpe01_formal#185| state))))))) (|kpe01_formal#30| state))) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_ADDR[6:0]$476
-(define-fun |kpe01_formal#707| ((state |kpe01_formal_s|)) (_ BitVec 32) (ite (|kpe01_formal#227| state) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (concat (|kpe01_formal#196| state) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (|kpe01_formal#192| state))))))))))))))))))))))))))))))) (|kpe01_formal#32| state))) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_DATA[31:0]$477
-(define-fun |kpe01_formal#708| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#227| state) #b1 #b0)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0]
-(define-fun |kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#706| state)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_ADDR[6:0]$476
-(define-fun |kpe01_formal_m:W0D dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#707| state)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_DATA[31:0]$477
-(define-fun |kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (concat (|kpe01_formal#708| state) (|kpe01_formal#708| state))))))))))))))))))))))))))))))))) ; { $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] }
-(define-fun |kpe01_formal#98#1| ((state |kpe01_formal_s|)) (Array (_ BitVec 7) (_ BitVec 32)) (ite (= (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state) #b00000000000000000000000000000000) (|kpe01_formal#98#0| state) (store (|kpe01_formal#98#0| state) (|kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| state) (bvor (bvand (|kpe01_formal_m:W0D dut.g_ff_store.u_progmem.mem| state) (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state)) (bvand (select (|kpe01_formal#98#0| state) (|kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| state)) (bvnot (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state))))))) ; dut.g_ff_store.u_progmem.mem
+(define-fun |kpe01_formal_a 3| ((state |kpe01_formal_s|)) Bool (or (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1) (not (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1)))) ; a_runoff_halts
+(define-fun |kpe01_formal#270| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#99| state) #b001)) ; $kpe01_core_formal.sv:106$eq$450_Y
+(define-fun |kpe01_formal#271| ((state |kpe01_formal_s|)) Bool (bvuge (|kpe01_formal#88| state) ((_ extract 6 0) (|kpe01_formal#100| state)))) ; $kpe01_core_formal.sv:106$ge$451_Y
+(define-fun |kpe01_formal#272| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#270| state) false) (or  (|kpe01_formal#271| state) false))) ; $0\past_runoff[0:0]
+(define-fun |kpe01_formal#273| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#99| state) #b101)) ; $0\past_halt[0:0]
+(define-fun |kpe01_formal#274| ((state |kpe01_formal_s|)) (_ BitVec 2) (bvadd (|kpe01_formal#72| state) #b01)) ; $kpe01_core_formal.sv:29$add$445_Y
+(define-fun |kpe01_formal#275| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#72| state) #b11)) ; $kpe01_core_formal.sv:29$ne$444_Y
+(define-fun |kpe01_formal#276| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#275| state) (|kpe01_formal#274| state) (|kpe01_formal#72| state))) ; $0\rst_cnt[1:0]
+(define-fun |kpe01_formal#277| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#188| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:460$eq$898_Y
+(define-fun |kpe01_formal#278| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#277| state) #b1 (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5745_Y
+(define-fun |kpe01_formal#279| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#188| state) #b0000000000000000)) ; $flatten\dut.$kpe01_core.sv:459$ne$897_Y
+(define-fun |kpe01_formal#280| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#279| state) (|kpe01_formal#278| state) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5747_Y
+(define-fun |kpe01_formal#281| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#187| state)) #b1) #b0 (|kpe01_formal#280| state))) ; $flatten\dut.$procmux$5750_Y
+(define-fun |kpe01_formal#282| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#153| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#153| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#153| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#153| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#153| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#153| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#153| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#153| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:413$eq$879_Y
+(define-fun |kpe01_formal#283| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 20 16) (|kpe01_formal#114| state)) #b01000)) ; $flatten\dut.$kpe01_core.sv:333$lt$829_Y
+(define-fun |kpe01_formal#284| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#124| state) false) (or  (|kpe01_formal#283| state) false))) ; $flatten\dut.$kpe01_core.sv:410$logic_and$873_Y
+(define-fun |kpe01_formal#285| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#284| state) false) (or  (= ((_ extract 0 0) (|kpe01_formal#145| state)) #b1) false))) ; $flatten\dut.$kpe01_core.sv:410$logic_and$874_Y
+(define-fun |kpe01_formal#286| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#285| state) false) (or  (|kpe01_formal#133| state) false))) ; $flatten\dut.$kpe01_core.sv:422$logic_and$886_Y
+(define-fun |kpe01_formal#287| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (ite (|kpe01_formal#282| state) #b1 #b0) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5757_Y
+(define-fun |kpe01_formal#288| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#114| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#114| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#114| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#114| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#114| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#114| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#114| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:411$eq$875_Y
+(define-fun |kpe01_formal#289| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#285| state) false) (or  (|kpe01_formal#288| state) false))) ; $flatten\dut.$kpe01_core.sv:410$logic_and$876_Y
+(define-fun |kpe01_formal#290| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (ite (|kpe01_formal#282| state) #b1 #b0) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5762_Y
+(define-fun |kpe01_formal#291| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b111)) ; $flatten\dut.$procmux$1006_CMP
+(define-fun |kpe01_formal#292| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b110)) ; $flatten\dut.$procmux$1198_CMP
+(define-fun |kpe01_formal#293| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b101)) ; $flatten\dut.$procmux$1266_CMP
+(define-fun |kpe01_formal#294| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b100)) ; $flatten\dut.$procmux$1267_CMP
+(define-fun |kpe01_formal#295| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b011)) ; $flatten\dut.$procmux$1268_CMP
+(define-fun |kpe01_formal#296| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b010)) ; $flatten\dut.$procmux$1269_CMP
+(define-fun |kpe01_formal#297| ((state |kpe01_formal_s|)) Bool (= ((_ extract 18 16) (|kpe01_formal#114| state)) #b001)) ; $flatten\dut.$procmux$1270_CMP
+(define-fun |kpe01_formal#298| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 16 16) (|kpe01_formal#114| state)) #b1) (= ((_ extract 17 17) (|kpe01_formal#114| state)) #b1) (= ((_ extract 18 18) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$procmux$1271_CMP
+(define-fun |kpe01_formal#299| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#298| state) (|kpe01_formal#89| state) (ite (|kpe01_formal#297| state) (|kpe01_formal#90| state) (ite (|kpe01_formal#296| state) (|kpe01_formal#91| state) (ite (|kpe01_formal#295| state) (|kpe01_formal#92| state) (ite (|kpe01_formal#294| state) (|kpe01_formal#93| state) (ite (|kpe01_formal#293| state) (|kpe01_formal#94| state) (ite (|kpe01_formal#292| state) (|kpe01_formal#95| state) (ite (|kpe01_formal#291| state) (|kpe01_formal#96| state) (|kpe01_formal#28| state)))))))))) ; $flatten\dut.$procmux$1263_Y
+(define-fun |kpe01_formal#300| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#283| state) (|kpe01_formal#299| state) (|kpe01_formal#27| state))) ; $flatten\dut.$procmux$1272_Y
+(define-fun |kpe01_formal#301| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000101)) ; $flatten\dut.$procmux$1275_CMP
+(define-fun |kpe01_formal#302| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#301| state) (|kpe01_formal#300| state) (|kpe01_formal#26| state))) ; $flatten\dut.$procmux$1274_Y
+(define-fun |kpe01_formal#303| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#233| state) (|kpe01_formal#302| state) (|kpe01_formal#25| state))) ; $flatten\dut.$procmux$1276_Y
+(define-fun |kpe01_formal#304| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#243| state)) #b1) false) (or  (|kpe01_formal#228| state) false))) ; $flatten\dut.$kpe01_core.sv:263$logic_and$640_Y
+(define-fun |kpe01_formal#305| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#304| state) (|kpe01_formal#24| state) (|kpe01_formal#303| state))) ; $flatten\dut.$procmux$1279_Y
+(define-fun |kpe01_formal#306| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#257| state) (|kpe01_formal#23| state) (|kpe01_formal#305| state))) ; $flatten\dut.$7$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$842
+(define-fun |kpe01_formal#307| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#306| state) ((_ extract 7 0) (|kpe01_formal#114| state)))) ; $flatten\dut.$kpe01_core.sv:353$eq$843_Y
+(define-fun |kpe01_formal#308| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (ite (|kpe01_formal#307| state) #b1 #b0) (|kpe01_formal#165| state))) ; $flatten\dut.$procmux$5766_Y
+(define-fun |kpe01_formal#309| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001100)) ; $flatten\dut.$procmux$1016_CMP
+(define-fun |kpe01_formal#310| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#301| state) (|kpe01_formal#308| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#290| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#287| state) (|kpe01_formal#165| state))))) ; $flatten\dut.$procmux$5759_Y
+(define-fun |kpe01_formal#311| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#310| state) (ite (|kpe01_formal#172| state) (|kpe01_formal#281| state) (|kpe01_formal#165| state)))) ; $flatten\dut.$procmux$5752_Y
+(define-fun |kpe01_formal#312| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#244| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#245| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#246| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#247| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#248| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#249| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#249| state)) #b1) (= ((_ extract 0 0) (|kpe01_formal#250| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:264$eq$668_Y
+(define-fun |kpe01_formal#313| ((state |kpe01_formal_s|)) Bool (bvugt (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))) #b10000000)) ; $flatten\dut.$kpe01_core.sv:264$gt$669_Y
+(define-fun |kpe01_formal#314| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#312| state) false  (|kpe01_formal#313| state) false)) ; $flatten\dut.$kpe01_core.sv:264$logic_or$670_Y
+(define-fun |kpe01_formal#315| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#314| state) (|kpe01_formal#165| state) #b0)) ; $flatten\dut.$procmux$5772_Y
+(define-fun |kpe01_formal#316| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) (|kpe01_formal#315| state) (|kpe01_formal#311| state))) ; $flatten\dut.$procmux$5774_Y
+(define-fun |kpe01_formal#317| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) (|kpe01_formal#165| state) (|kpe01_formal#316| state))) ; $flatten\dut.$0\z_flag[0:0]
+(define-fun |kpe01_formal#318| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#317| state) #b0)) ; $auto$rtlil.cc:3334:Mux$6375
+(define-fun |kpe01_formal#319| ((state |kpe01_formal_s|)) Bool (bvuge (concat #b0 (|kpe01_formal#88| state)) (|kpe01_formal#100| state))) ; $flatten\dut.$kpe01_core.sv:287$ge$701_Y
+(define-fun |kpe01_formal#320| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#319| state) #b1 (|kpe01_formal#230| state))) ; $flatten\dut.$procmux$5729_Y
+(define-fun |kpe01_formal#321| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 21 21) (|kpe01_formal#114| state)) #b1) (= ((_ extract 22 22) (|kpe01_formal#114| state)) #b1) (= ((_ extract 23 23) (|kpe01_formal#114| state)) #b1) (= ((_ extract 24 24) (|kpe01_formal#114| state)) #b1) (= ((_ extract 25 25) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:433$eq$891_Y
+(define-fun |kpe01_formal#322| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 16 16) (|kpe01_formal#114| state)) #b1) (= ((_ extract 17 17) (|kpe01_formal#114| state)) #b1) (= ((_ extract 18 18) (|kpe01_formal#114| state)) #b1) (= ((_ extract 19 19) (|kpe01_formal#114| state)) #b1) (= ((_ extract 20 20) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:433$eq$892_Y
+(define-fun |kpe01_formal#323| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#321| state) false) (or  (|kpe01_formal#322| state) false))) ; $flatten\dut.$kpe01_core.sv:433$logic_and$893_Y
+(define-fun |kpe01_formal#324| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#323| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5671_Y
+(define-fun |kpe01_formal#325| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5676_Y
+(define-fun |kpe01_formal#326| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5680_Y
+(define-fun |kpe01_formal#327| ((state |kpe01_formal_s|)) Bool (bvule ((_ extract 1 0) (|kpe01_formal#114| state)) #b10)) ; $flatten\dut.$kpe01_core.sv:397$le$854_Y
+(define-fun |kpe01_formal#328| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#124| state) false) (or  (|kpe01_formal#327| state) false))) ; $flatten\dut.$kpe01_core.sv:397$logic_and$855_Y
+(define-fun |kpe01_formal#329| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#328| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5684_Y
+(define-fun |kpe01_formal#330| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 25 21) (|kpe01_formal#114| state)) #b10000)) ; $flatten\dut.$kpe01_core.sv:315$lt$756_Y
+(define-fun |kpe01_formal#331| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5688_Y
+(define-fun |kpe01_formal#332| ((state |kpe01_formal_s|)) Bool (bvult ((_ extract 15 0) (|kpe01_formal#114| state)) (concat #b00000000 (|kpe01_formal#100| state)))) ; $flatten\dut.$kpe01_core.sv:344$lt$838_Y
+(define-fun |kpe01_formal#333| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#332| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5693_Y
+(define-fun |kpe01_formal#334| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#168| state)) #b1) (|kpe01_formal#333| state) (|kpe01_formal#230| state))) ; $flatten\dut.$procmux$5695_Y
+(define-fun |kpe01_formal#335| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5699_Y
+(define-fun |kpe01_formal#336| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#330| state) false) (or  (|kpe01_formal#283| state) false))) ; $flatten\dut.$kpe01_core.sv:333$logic_and$830_Y
+(define-fun |kpe01_formal#337| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#230| state) #b1)) ; $flatten\dut.$procmux$5711_Y
+(define-fun |kpe01_formal#338| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#122| state) (|kpe01_formal#154| state) (ite (|kpe01_formal#121| state) (|kpe01_formal#155| state) (ite (|kpe01_formal#120| state) (|kpe01_formal#156| state) (ite (|kpe01_formal#119| state) (|kpe01_formal#157| state) (ite (|kpe01_formal#118| state) (|kpe01_formal#158| state) (ite (|kpe01_formal#117| state) (|kpe01_formal#159| state) (ite (|kpe01_formal#116| state) (|kpe01_formal#160| state) (ite (|kpe01_formal#115| state) (|kpe01_formal#161| state) (|kpe01_formal#22| state)))))))))) ; $flatten\dut.$procmux$1910_Y
+(define-fun |kpe01_formal#339| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#330| state) (|kpe01_formal#338| state) (|kpe01_formal#6| state))) ; $flatten\dut.$procmux$2664_Y
+(define-fun |kpe01_formal#340| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#124| state) (|kpe01_formal#5| state) (|kpe01_formal#339| state))) ; $flatten\dut.$procmux$2667_Y
+(define-fun |kpe01_formal#341| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000010)) ; $flatten\dut.$procmux$1931_CMP
+(define-fun |kpe01_formal#342| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#341| state) (|kpe01_formal#340| state) (|kpe01_formal#4| state))) ; $flatten\dut.$procmux$2669_Y
+(define-fun |kpe01_formal#343| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#342| state) (|kpe01_formal#3| state))) ; $flatten\dut.$procmux$2671_Y
+(define-fun |kpe01_formal#344| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#2| state) (|kpe01_formal#343| state))) ; $flatten\dut.$procmux$2674_Y
+(define-fun |kpe01_formal#345| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#1| state) (|kpe01_formal#344| state))) ; $flatten\dut.$8$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$769
+(define-fun |kpe01_formal#346| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#345| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#345| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:316$eq$770_Y
+(define-fun |kpe01_formal#347| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#346| state) #b1 (|kpe01_formal#230| state))) ; $flatten\dut.$procmux$5716_Y
+(define-fun |kpe01_formal#348| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) (|kpe01_formal#347| state) #b1)) ; $flatten\dut.$procmux$5718_Y
+(define-fun |kpe01_formal#349| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#124| state) (|kpe01_formal#230| state) (|kpe01_formal#348| state))) ; $flatten\dut.$procmux$5721_Y
+(define-fun |kpe01_formal#350| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001110)) ; $flatten\dut.$procmux$5264_CMP
+(define-fun |kpe01_formal#351| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001011)) ; $flatten\dut.$procmux$4665_CMP
+(define-fun |kpe01_formal#352| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001010)) ; $flatten\dut.$procmux$5307_CMP
+(define-fun |kpe01_formal#353| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b001001)) ; $flatten\dut.$procmux$5444_CMP [1]
+(define-fun |kpe01_formal#354| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#353| state) (|kpe01_formal#167| state))) ; $flatten\dut.$procmux$5444_CTRL
+(define-fun |kpe01_formal#355| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000111)) ; $flatten\dut.$procmux$1022_CMP
+(define-fun |kpe01_formal#356| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#301| state) (|kpe01_formal#355| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6177
+(define-fun |kpe01_formal#357| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000100)) ; $flatten\dut.$procmux$5456_CMP
+(define-fun |kpe01_formal#358| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000011)) ; $flatten\dut.$procmux$1028_CMP
+(define-fun |kpe01_formal#359| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 26 26) (|kpe01_formal#114| state)) #b1) (= ((_ extract 27 27) (|kpe01_formal#114| state)) #b1) (= ((_ extract 28 28) (|kpe01_formal#114| state)) #b1) (= ((_ extract 29 29) (|kpe01_formal#114| state)) #b1) (= ((_ extract 30 30) (|kpe01_formal#114| state)) #b1) (= ((_ extract 31 31) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$procmux$5478_CMP
+(define-fun |kpe01_formal#360| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000001)) ; $flatten\dut.$procmux$5392_CMP
+(define-fun |kpe01_formal#361| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#359| state) (|kpe01_formal#360| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6163
+(define-fun |kpe01_formal#362| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#361| state) (|kpe01_formal#230| state) (ite (|kpe01_formal#341| state) (|kpe01_formal#349| state) (ite (|kpe01_formal#358| state) (|kpe01_formal#337| state) (ite (|kpe01_formal#357| state) (|kpe01_formal#333| state) (ite (|kpe01_formal#356| state) (|kpe01_formal#335| state) (ite (|kpe01_formal#354| state) (|kpe01_formal#334| state) (ite (|kpe01_formal#352| state) (|kpe01_formal#331| state) (ite (|kpe01_formal#351| state) (|kpe01_formal#329| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#326| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#325| state) (ite (|kpe01_formal#350| state) (|kpe01_formal#324| state) #b1)))))))))))) ; $flatten\dut.$procmux$5673_Y
+(define-fun |kpe01_formal#363| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#97| state) #b011)) ; $flatten\dut.$procmux$5377_CMP
+(define-fun |kpe01_formal#364| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#363| state) (|kpe01_formal#172| state) (|kpe01_formal#226| state) (|kpe01_formal#98| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6171
+(define-fun |kpe01_formal#365| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#364| state) (|kpe01_formal#230| state) (ite (|kpe01_formal#233| state) (|kpe01_formal#362| state) (ite (|kpe01_formal#231| state) (|kpe01_formal#320| state) #b1)))) ; $flatten\dut.$procmux$5666_Y
+(define-fun |kpe01_formal#366| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#314| state) #b1 #b0)) ; $flatten\dut.$procmux$5657_Y
+(define-fun |kpe01_formal#367| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) (|kpe01_formal#366| state) (|kpe01_formal#365| state))) ; $flatten\dut.$procmux$5737_Y
+(define-fun |kpe01_formal#368| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) #b1 (|kpe01_formal#367| state))) ; $flatten\dut.$0\halted[0:0]
+(define-fun |kpe01_formal#369| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#368| state) #b1)) ; $auto$rtlil.cc:3334:Mux$6373
+(define-fun |kpe01_formal#370| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#319| state) #b1 (|kpe01_formal#189| state))) ; $flatten\dut.$procmux$5651_Y
+(define-fun |kpe01_formal#371| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#323| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5592_Y
+(define-fun |kpe01_formal#372| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5597_Y
+(define-fun |kpe01_formal#373| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5601_Y
+(define-fun |kpe01_formal#374| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#328| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5605_Y
+(define-fun |kpe01_formal#375| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5609_Y
+(define-fun |kpe01_formal#376| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#332| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5614_Y
+(define-fun |kpe01_formal#377| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (= ((_ extract 0 0) (|kpe01_formal#168| state)) #b1) (|kpe01_formal#376| state) (|kpe01_formal#189| state))) ; $flatten\dut.$procmux$5616_Y
+(define-fun |kpe01_formal#378| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5620_Y
+(define-fun |kpe01_formal#379| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#189| state) #b1)) ; $flatten\dut.$procmux$5633_Y
+(define-fun |kpe01_formal#380| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#346| state) #b1 (|kpe01_formal#189| state))) ; $flatten\dut.$procmux$5638_Y
+(define-fun |kpe01_formal#381| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) (|kpe01_formal#380| state) #b1)) ; $flatten\dut.$procmux$5640_Y
+(define-fun |kpe01_formal#382| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#124| state) (|kpe01_formal#189| state) (|kpe01_formal#381| state))) ; $flatten\dut.$procmux$5643_Y
+(define-fun |kpe01_formal#383| ((state |kpe01_formal_s|)) Bool (= ((_ extract 31 26) (|kpe01_formal#114| state)) #b000110)) ; $flatten\dut.$procmux$5623_CMP
+(define-fun |kpe01_formal#384| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#383| state) (|kpe01_formal#359| state) (|kpe01_formal#360| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6169
+(define-fun |kpe01_formal#385| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#341| state) (|kpe01_formal#382| state) (ite (|kpe01_formal#358| state) (|kpe01_formal#379| state) (ite (|kpe01_formal#357| state) (|kpe01_formal#376| state) (ite (|kpe01_formal#356| state) (|kpe01_formal#378| state) (ite (|kpe01_formal#384| state) (|kpe01_formal#189| state) (ite (|kpe01_formal#354| state) (|kpe01_formal#377| state) (ite (|kpe01_formal#352| state) (|kpe01_formal#375| state) (ite (|kpe01_formal#351| state) (|kpe01_formal#374| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#373| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#372| state) (ite (|kpe01_formal#350| state) (|kpe01_formal#371| state) #b1)))))))))))) ; $flatten\dut.$procmux$5594_Y
+(define-fun |kpe01_formal#386| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#363| state) (|kpe01_formal#172| state) (|kpe01_formal#227| state) (|kpe01_formal#226| state) (|kpe01_formal#98| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6167
+(define-fun |kpe01_formal#387| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#386| state) (|kpe01_formal#189| state) (ite (|kpe01_formal#233| state) (|kpe01_formal#385| state) (ite (|kpe01_formal#231| state) (|kpe01_formal#370| state) #b1)))) ; $flatten\dut.$procmux$5586_Y
+(define-fun |kpe01_formal#388| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) (|kpe01_formal#366| state) (|kpe01_formal#387| state))) ; $flatten\dut.$procmux$5659_Y
+(define-fun |kpe01_formal#389| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) #b1 (|kpe01_formal#388| state))) ; $flatten\dut.$0\error[0:0]
+(define-fun |kpe01_formal#390| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#389| state) #b0)) ; $auto$rtlil.cc:3334:Mux$6371
+(define-fun |kpe01_formal#391| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#319| state) #b101 #b010)) ; $flatten\dut.$procmux$5572_Y
+(define-fun |kpe01_formal#392| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#346| state) (|kpe01_formal#13| state) (|kpe01_formal#338| state))) ; $flatten\dut.$procmux$2271_Y
+(define-fun |kpe01_formal#393| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#330| state) (|kpe01_formal#392| state) (|kpe01_formal#12| state))) ; $flatten\dut.$procmux$2273_Y
+(define-fun |kpe01_formal#394| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#124| state) (|kpe01_formal#11| state) (|kpe01_formal#393| state))) ; $flatten\dut.$procmux$2276_Y
+(define-fun |kpe01_formal#395| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#341| state) (|kpe01_formal#394| state) (|kpe01_formal#10| state))) ; $flatten\dut.$procmux$2278_Y
+(define-fun |kpe01_formal#396| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#395| state) (|kpe01_formal#9| state))) ; $flatten\dut.$procmux$2280_Y
+(define-fun |kpe01_formal#397| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#8| state) (|kpe01_formal#396| state))) ; $flatten\dut.$procmux$2283_Y
+(define-fun |kpe01_formal#398| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#7| state) (|kpe01_formal#397| state))) ; $flatten\dut.$9$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$781
+(define-fun |kpe01_formal#399| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#398| state) #b10)) ; $flatten\dut.$kpe01_core.sv:318$eq$782_Y
+(define-fun |kpe01_formal#400| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#399| state) (|kpe01_formal#21| state) (|kpe01_formal#338| state))) ; $flatten\dut.$procmux$1920_Y
+(define-fun |kpe01_formal#401| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#346| state) (|kpe01_formal#20| state) (|kpe01_formal#400| state))) ; $flatten\dut.$procmux$1923_Y
+(define-fun |kpe01_formal#402| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#330| state) (|kpe01_formal#401| state) (|kpe01_formal#19| state))) ; $flatten\dut.$procmux$1925_Y
+(define-fun |kpe01_formal#403| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#124| state) (|kpe01_formal#18| state) (|kpe01_formal#402| state))) ; $flatten\dut.$procmux$1928_Y
+(define-fun |kpe01_formal#404| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#341| state) (|kpe01_formal#403| state) (|kpe01_formal#17| state))) ; $flatten\dut.$procmux$1930_Y
+(define-fun |kpe01_formal#405| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#404| state) (|kpe01_formal#16| state))) ; $flatten\dut.$procmux$1932_Y
+(define-fun |kpe01_formal#406| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#15| state) (|kpe01_formal#405| state))) ; $flatten\dut.$procmux$1935_Y
+(define-fun |kpe01_formal#407| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#14| state) (|kpe01_formal#406| state))) ; $flatten\dut.$10$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$807
+(define-fun |kpe01_formal#408| ((state |kpe01_formal_s|)) Bool (= (|kpe01_formal#407| state) #b01)) ; $flatten\dut.$kpe01_core.sv:322$eq$808_Y
+(define-fun |kpe01_formal#409| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#408| state) #b001 (|kpe01_formal#97| state))) ; $flatten\dut.$procmux$5553_Y
+(define-fun |kpe01_formal#410| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#399| state) #b001 (|kpe01_formal#409| state))) ; $flatten\dut.$procmux$5556_Y
+(define-fun |kpe01_formal#411| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#346| state) #b101 (|kpe01_formal#410| state))) ; $flatten\dut.$procmux$5559_Y
+(define-fun |kpe01_formal#412| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#330| state) (|kpe01_formal#411| state) #b101)) ; $flatten\dut.$procmux$5561_Y
+(define-fun |kpe01_formal#413| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#124| state) #b001 (|kpe01_formal#412| state))) ; $flatten\dut.$procmux$5564_Y
+(define-fun |kpe01_formal#414| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#336| state) #b001 #b101)) ; $flatten\dut.$procmux$5548_Y
+(define-fun |kpe01_formal#415| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#332| state) #b001 #b101)) ; $flatten\dut.$procmux$5530_Y
+(define-fun |kpe01_formal#416| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#283| state) #b001 #b101)) ; $flatten\dut.$procmux$5536_Y
+(define-fun |kpe01_formal#417| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (= ((_ extract 0 0) (|kpe01_formal#168| state)) #b1) (|kpe01_formal#415| state) #b001)) ; $flatten\dut.$procmux$5532_Y
+(define-fun |kpe01_formal#418| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) #b0 #b1)) ; $auto$wreduce.cc:514:run$6184 [0]
+(define-fun |kpe01_formal#419| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#328| state) #b001 #b101)) ; $flatten\dut.$procmux$5521_Y
+(define-fun |kpe01_formal#420| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#289| state) #b001 #b101)) ; $flatten\dut.$procmux$5517_Y
+(define-fun |kpe01_formal#421| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#286| state) #b001 #b101)) ; $flatten\dut.$procmux$5513_Y
+(define-fun |kpe01_formal#422| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#323| state) #b001 #b101)) ; $flatten\dut.$procmux$5508_Y
+(define-fun |kpe01_formal#423| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#350| state) (|kpe01_formal#422| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#421| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#420| state) (ite (|kpe01_formal#351| state) (|kpe01_formal#419| state) (ite (|kpe01_formal#352| state) (concat #b10 (|kpe01_formal#418| state)) (ite (|kpe01_formal#354| state) (|kpe01_formal#417| state) (ite (|kpe01_formal#356| state) (|kpe01_formal#416| state) (ite (|kpe01_formal#357| state) (|kpe01_formal#415| state) (ite (|kpe01_formal#358| state) (|kpe01_formal#414| state) (ite (|kpe01_formal#341| state) (|kpe01_formal#413| state) (ite (|kpe01_formal#360| state) #b011 (ite (|kpe01_formal#359| state) #b001 #b101))))))))))))) ; $flatten\dut.$procmux$5510_Y
+(define-fun |kpe01_formal#424| ((state |kpe01_formal_s|)) Bool (bvule (|kpe01_formal#251| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:449$le$895_Y
+(define-fun |kpe01_formal#425| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#424| state) #b001 (|kpe01_formal#97| state))) ; $flatten\dut.$procmux$5503_Y
+(define-fun |kpe01_formal#426| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#277| state) #b001 (|kpe01_formal#97| state))) ; $flatten\dut.$procmux$5494_Y
+(define-fun |kpe01_formal#427| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#279| state) (|kpe01_formal#426| state) (|kpe01_formal#97| state))) ; $flatten\dut.$procmux$5496_Y
+(define-fun |kpe01_formal#428| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (= ((_ extract 0 0) (|kpe01_formal#187| state)) #b1) #b001 (|kpe01_formal#427| state))) ; $flatten\dut.$procmux$5499_Y
+(define-fun |kpe01_formal#429| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#227| state) (|kpe01_formal#226| state))) ; $auto$opt_reduce.cc:137:opt_pmux$6165
+(define-fun |kpe01_formal#430| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#429| state) (|kpe01_formal#97| state) (ite (|kpe01_formal#172| state) (|kpe01_formal#428| state) (ite (|kpe01_formal#363| state) (|kpe01_formal#425| state) (ite (|kpe01_formal#233| state) (|kpe01_formal#423| state) (ite (|kpe01_formal#98| state) #b010 (ite (|kpe01_formal#231| state) (|kpe01_formal#391| state) #b101))))))) ; $flatten\dut.$procmux$5491_Y
+(define-fun |kpe01_formal#431| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#314| state) #b101 #b001)) ; $flatten\dut.$procmux$5578_Y
+(define-fun |kpe01_formal#432| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#304| state) (|kpe01_formal#431| state) (|kpe01_formal#430| state))) ; $flatten\dut.$procmux$5580_Y
+(define-fun |kpe01_formal#433| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#257| state) #b101 (|kpe01_formal#432| state))) ; $flatten\dut.$0\state[2:0]
+(define-fun |kpe01_formal#434| ((state |kpe01_formal_s|)) (_ BitVec 3) (ite (|kpe01_formal#73| state) (|kpe01_formal#433| state) #b000)) ; $auto$rtlil.cc:3334:Mux$6369
+(define-fun |kpe01_formal#435| ((state |kpe01_formal_s|)) (_ BitVec 7) (bvadd (|kpe01_formal#88| state) #b0000001)) ; $flatten\dut.$kpe01_core.sv:303$add$729_Y
+(define-fun |kpe01_formal#436| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#323| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5418_Y
+(define-fun |kpe01_formal#437| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5423_Y
+(define-fun |kpe01_formal#438| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5427_Y
+(define-fun |kpe01_formal#439| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#328| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5431_Y
+(define-fun |kpe01_formal#440| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#330| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5435_Y
+(define-fun |kpe01_formal#441| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#332| state) ((_ extract 6 0) (|kpe01_formal#114| state)) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5440_Y
+(define-fun |kpe01_formal#442| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (= ((_ extract 0 0) (|kpe01_formal#168| state)) #b1) (|kpe01_formal#441| state) (|kpe01_formal#435| state))) ; $flatten\dut.$procmux$5442_Y
+(define-fun |kpe01_formal#443| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5446_Y
+(define-fun |kpe01_formal#444| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#336| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5458_Y
+(define-fun |kpe01_formal#445| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#408| state) (|kpe01_formal#435| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5463_Y
+(define-fun |kpe01_formal#446| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#399| state) (|kpe01_formal#435| state) (|kpe01_formal#445| state))) ; $flatten\dut.$procmux$5466_Y
+(define-fun |kpe01_formal#447| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#346| state) (|kpe01_formal#88| state) (|kpe01_formal#446| state))) ; $flatten\dut.$procmux$5469_Y
+(define-fun |kpe01_formal#448| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#330| state) (|kpe01_formal#447| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5471_Y
+(define-fun |kpe01_formal#449| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#124| state) (|kpe01_formal#435| state) (|kpe01_formal#448| state))) ; $flatten\dut.$procmux$5474_Y
+(define-fun |kpe01_formal#450| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#361| state) (|kpe01_formal#435| state) (ite (|kpe01_formal#341| state) (|kpe01_formal#449| state) (ite (|kpe01_formal#358| state) (|kpe01_formal#444| state) (ite (|kpe01_formal#357| state) (|kpe01_formal#441| state) (ite (|kpe01_formal#356| state) (|kpe01_formal#443| state) (ite (|kpe01_formal#354| state) (|kpe01_formal#442| state) (ite (|kpe01_formal#352| state) (|kpe01_formal#440| state) (ite (|kpe01_formal#351| state) (|kpe01_formal#439| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#438| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#437| state) (ite (|kpe01_formal#350| state) (|kpe01_formal#436| state) (|kpe01_formal#88| state))))))))))))) ; $flatten\dut.$procmux$5420_Y
+(define-fun |kpe01_formal#451| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#450| state) (|kpe01_formal#88| state))) ; $flatten\dut.$procmux$5479_Y
+(define-fun |kpe01_formal#452| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#314| state) (|kpe01_formal#88| state) #b0000000)) ; $flatten\dut.$procmux$5483_Y
+(define-fun |kpe01_formal#453| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) (|kpe01_formal#452| state) (|kpe01_formal#451| state))) ; $flatten\dut.$procmux$5485_Y
+(define-fun |kpe01_formal#454| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) (|kpe01_formal#88| state) (|kpe01_formal#453| state))) ; $flatten\dut.$0\pc[6:0]
+(define-fun |kpe01_formal#455| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#73| state) (|kpe01_formal#454| state) #b0000000)) ; $auto$rtlil.cc:3334:Mux$6367
+(define-fun |kpe01_formal#456| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#314| state) (|kpe01_formal#100| state) (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))))) ; $flatten\dut.$procmux$5405_Y
+(define-fun |kpe01_formal#457| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#304| state) (|kpe01_formal#456| state) (|kpe01_formal#100| state))) ; $flatten\dut.$procmux$5407_Y
+(define-fun |kpe01_formal#458| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#257| state) (|kpe01_formal#100| state) (|kpe01_formal#457| state))) ; $flatten\dut.$0\valid_words_q[7:0]
+(define-fun |kpe01_formal#459| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#458| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6365
+(define-fun |kpe01_formal#460| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#251| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:452$sub$896_Y
+(define-fun |kpe01_formal#461| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#424| state) #b0000000000000000 (|kpe01_formal#460| state))) ; $flatten\dut.$procmux$5374_Y
+(define-fun |kpe01_formal#462| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#114| state)) #b1) (= ((_ extract 1 1) (|kpe01_formal#114| state)) #b1) (= ((_ extract 2 2) (|kpe01_formal#114| state)) #b1) (= ((_ extract 3 3) (|kpe01_formal#114| state)) #b1) (= ((_ extract 4 4) (|kpe01_formal#114| state)) #b1) (= ((_ extract 5 5) (|kpe01_formal#114| state)) #b1) (= ((_ extract 6 6) (|kpe01_formal#114| state)) #b1) (= ((_ extract 7 7) (|kpe01_formal#114| state)) #b1) (= ((_ extract 8 8) (|kpe01_formal#114| state)) #b1) (= ((_ extract 9 9) (|kpe01_formal#114| state)) #b1) (= ((_ extract 10 10) (|kpe01_formal#114| state)) #b1) (= ((_ extract 11 11) (|kpe01_formal#114| state)) #b1) (= ((_ extract 12 12) (|kpe01_formal#114| state)) #b1) (= ((_ extract 13 13) (|kpe01_formal#114| state)) #b1) (= ((_ extract 14 14) (|kpe01_formal#114| state)) #b1) (= ((_ extract 15 15) (|kpe01_formal#114| state)) #b1)))) ; $flatten\dut.$kpe01_core.sv:307$eq$730_Y
+(define-fun |kpe01_formal#463| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#462| state) #b0000000000000001 ((_ extract 15 0) (|kpe01_formal#114| state)))) ; $flatten\dut.$kpe01_core.sv:307$ternary$731_Y
+(define-fun |kpe01_formal#464| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#360| state) (|kpe01_formal#463| state) (|kpe01_formal#251| state))) ; $flatten\dut.$procmux$5391_Y
+(define-fun |kpe01_formal#465| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#233| state) (|kpe01_formal#464| state) (ite (|kpe01_formal#363| state) (|kpe01_formal#461| state) (|kpe01_formal#251| state)))) ; $flatten\dut.$procmux$5376_Y
+(define-fun |kpe01_formal#466| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#314| state) (|kpe01_formal#251| state) #b0000000000000000)) ; $flatten\dut.$procmux$5396_Y
+(define-fun |kpe01_formal#467| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#304| state) (|kpe01_formal#466| state) (|kpe01_formal#465| state))) ; $flatten\dut.$procmux$5398_Y
+(define-fun |kpe01_formal#468| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#257| state) (|kpe01_formal#251| state) (|kpe01_formal#467| state))) ; $flatten\dut.$0\wait_count[15:0]
+(define-fun |kpe01_formal#469| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#468| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6363
+(define-fun |kpe01_formal#470| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvsub (|kpe01_formal#188| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:463$sub$899_Y
+(define-fun |kpe01_formal#471| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#277| state) #b0000000000000000 (|kpe01_formal#470| state))) ; $flatten\dut.$procmux$5341_Y
+(define-fun |kpe01_formal#472| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#279| state) (|kpe01_formal#471| state) (|kpe01_formal#188| state))) ; $flatten\dut.$procmux$5343_Y
+(define-fun |kpe01_formal#473| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (= ((_ extract 0 0) (|kpe01_formal#187| state)) #b1) #b0000000000000000 (|kpe01_formal#472| state))) ; $flatten\dut.$procmux$5346_Y
+(define-fun |kpe01_formal#474| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#330| state) (concat #b0 ((_ extract 15 1) (|kpe01_formal#114| state))) (|kpe01_formal#188| state))) ; $flatten\dut.$procmux$5356_Y
+(define-fun |kpe01_formal#475| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#352| state) (|kpe01_formal#474| state) (|kpe01_formal#188| state))) ; $flatten\dut.$procmux$5358_Y
+(define-fun |kpe01_formal#476| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#233| state) (|kpe01_formal#475| state) (ite (|kpe01_formal#172| state) (|kpe01_formal#473| state) (|kpe01_formal#188| state)))) ; $flatten\dut.$procmux$5348_Y
+(define-fun |kpe01_formal#477| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#314| state) (|kpe01_formal#188| state) #b0000000000000000)) ; $flatten\dut.$procmux$5363_Y
+(define-fun |kpe01_formal#478| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#304| state) (|kpe01_formal#477| state) (|kpe01_formal#476| state))) ; $flatten\dut.$procmux$5365_Y
+(define-fun |kpe01_formal#479| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#257| state) (|kpe01_formal#188| state) (|kpe01_formal#478| state))) ; $flatten\dut.$0\edge_timeout[15:0]
+(define-fun |kpe01_formal#480| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#479| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6361
+(define-fun |kpe01_formal#481| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#330| state) ((_ extract 25 21) (|kpe01_formal#114| state)) (|kpe01_formal#169| state))) ; $flatten\dut.$procmux$5326_Y
+(define-fun |kpe01_formal#482| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#352| state) (|kpe01_formal#481| state) (|kpe01_formal#169| state))) ; $flatten\dut.$procmux$5328_Y
+(define-fun |kpe01_formal#483| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#233| state) (|kpe01_formal#482| state) (|kpe01_formal#169| state))) ; $flatten\dut.$procmux$5330_Y
+(define-fun |kpe01_formal#484| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#304| state) (|kpe01_formal#169| state) (|kpe01_formal#483| state))) ; $flatten\dut.$procmux$5333_Y
+(define-fun |kpe01_formal#485| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#257| state) (|kpe01_formal#169| state) (|kpe01_formal#484| state))) ; $flatten\dut.$0\edge_pin_latched[4:0]
+(define-fun |kpe01_formal#486| ((state |kpe01_formal_s|)) (_ BitVec 5) (ite (|kpe01_formal#73| state) (|kpe01_formal#485| state) #b00000)) ; $auto$rtlil.cc:3334:Mux$6359
+(define-fun |kpe01_formal#487| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#330| state) ((_ extract 0 0) (|kpe01_formal#114| state)) (|kpe01_formal#170| state))) ; $flatten\dut.$procmux$5304_Y
+(define-fun |kpe01_formal#488| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#352| state) (|kpe01_formal#487| state) (|kpe01_formal#170| state))) ; $flatten\dut.$procmux$5306_Y
+(define-fun |kpe01_formal#489| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#488| state) (|kpe01_formal#170| state))) ; $flatten\dut.$procmux$5308_Y
+(define-fun |kpe01_formal#490| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) (|kpe01_formal#170| state) (|kpe01_formal#489| state))) ; $flatten\dut.$procmux$5311_Y
+(define-fun |kpe01_formal#491| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) (|kpe01_formal#170| state) (|kpe01_formal#490| state))) ; $flatten\dut.$0\edge_rising_latched[0:0]
+(define-fun |kpe01_formal#492| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#73| state) (|kpe01_formal#491| state) #b0)) ; $auto$rtlil.cc:3334:Mux$6357
+(define-fun |kpe01_formal#493| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#323| state) ((_ extract 15 0) (|kpe01_formal#114| state)) (|kpe01_formal#252| state))) ; $flatten\dut.$procmux$5282_Y
+(define-fun |kpe01_formal#494| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#350| state) (|kpe01_formal#493| state) (|kpe01_formal#252| state))) ; $flatten\dut.$procmux$5284_Y
+(define-fun |kpe01_formal#495| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#233| state) (|kpe01_formal#494| state) (|kpe01_formal#252| state))) ; $flatten\dut.$procmux$5286_Y
+(define-fun |kpe01_formal#496| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#304| state) (|kpe01_formal#252| state) (|kpe01_formal#495| state))) ; $flatten\dut.$procmux$5289_Y
+(define-fun |kpe01_formal#497| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#257| state) (|kpe01_formal#252| state) (|kpe01_formal#496| state))) ; $flatten\dut.$0\wd_limit[15:0]
+(define-fun |kpe01_formal#498| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#497| state) #b1111111111111111)) ; $auto$rtlil.cc:3334:Mux$6355
+(define-fun |kpe01_formal#499| ((state |kpe01_formal_s|)) (_ BitVec 16) (bvadd (|kpe01_formal#101| state) #b0000000000000001)) ; $flatten\dut.$kpe01_core.sv:281$add$673_Y
+(define-fun |kpe01_formal#500| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#254| state) (|kpe01_formal#499| state) (|kpe01_formal#101| state))) ; $flatten\dut.$procmux$5253_Y
+(define-fun |kpe01_formal#501| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#323| state) #b0000000000000000 (|kpe01_formal#500| state))) ; $flatten\dut.$procmux$5261_Y
+(define-fun |kpe01_formal#502| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#350| state) (|kpe01_formal#501| state) (|kpe01_formal#500| state))) ; $flatten\dut.$procmux$5263_Y
+(define-fun |kpe01_formal#503| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#233| state) (|kpe01_formal#502| state) (|kpe01_formal#500| state))) ; $flatten\dut.$procmux$5265_Y
+(define-fun |kpe01_formal#504| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#314| state) (|kpe01_formal#101| state) #b0000000000000000)) ; $flatten\dut.$procmux$5269_Y
+(define-fun |kpe01_formal#505| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#304| state) (|kpe01_formal#504| state) (|kpe01_formal#503| state))) ; $flatten\dut.$procmux$5271_Y
+(define-fun |kpe01_formal#506| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#257| state) (|kpe01_formal#101| state) (|kpe01_formal#505| state))) ; $flatten\dut.$0\wd_count[15:0]
+(define-fun |kpe01_formal#507| ((state |kpe01_formal_s|)) (_ BitVec 16) (ite (|kpe01_formal#73| state) (|kpe01_formal#506| state) #b0000000000000000)) ; $auto$rtlil.cc:3334:Mux$6353
+(define-fun |kpe01_formal#508| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#298| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5152_Y
+(define-fun |kpe01_formal#509| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#508| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5154_Y
+(define-fun |kpe01_formal#510| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#508| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5168_Y
+(define-fun |kpe01_formal#511| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#298| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5179_Y
+(define-fun |kpe01_formal#512| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#511| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5181_Y
+(define-fun |kpe01_formal#513| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#164| state) (concat #b00000 ((_ extract 23 21) (|kpe01_formal#114| state)))))) ; $flatten\dut.$kpe01_core.sv:336$shiftx$835_Y
+(define-fun |kpe01_formal#514| ((state |kpe01_formal_s|)) (_ BitVec 1) ((_ extract 0 0) (bvlshr (|kpe01_formal#171| state) (concat #b00000 ((_ extract 23 21) (|kpe01_formal#114| state)))))) ; $flatten\dut.$kpe01_core.sv:335$shiftx$834_Y
+(define-fun |kpe01_formal#515| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#124| state) (|kpe01_formal#514| state) (|kpe01_formal#513| state))) ; $flatten\dut.$kpe01_core.sv:334$ternary$836_Y
+(define-fun |kpe01_formal#516| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#298| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5192_Y
+(define-fun |kpe01_formal#517| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#516| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5194_Y
+(define-fun |kpe01_formal#518| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#517| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#512| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#510| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#509| state) ((_ extract 0 0) (|kpe01_formal#89| state))))))) ; $flatten\dut.$procmux$5156_Y
+(define-fun |kpe01_formal#519| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#518| state) ((_ extract 0 0) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$5197_Y
+(define-fun |kpe01_formal#520| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#89| state)) (|kpe01_formal#519| state))) ; $flatten\dut.$procmux$5200_Y
+(define-fun |kpe01_formal#521| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#89| state)) (|kpe01_formal#520| state))) ; $flatten\dut.$0\regs[0][7:0] [0]
+(define-fun |kpe01_formal#522| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#298| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1618_Y
+(define-fun |kpe01_formal#523| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#522| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1620_Y
+(define-fun |kpe01_formal#524| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#522| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1634_Y
+(define-fun |kpe01_formal#525| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#298| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1645_Y
+(define-fun |kpe01_formal#526| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#525| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1647_Y
+(define-fun |kpe01_formal#527| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#526| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#524| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#523| state) ((_ extract 7 1) (|kpe01_formal#89| state)))))) ; $flatten\dut.$procmux$1622_Y
+(define-fun |kpe01_formal#528| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#527| state) ((_ extract 7 1) (|kpe01_formal#89| state)))) ; $flatten\dut.$procmux$1650_Y
+(define-fun |kpe01_formal#529| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#89| state)) (|kpe01_formal#528| state))) ; $flatten\dut.$procmux$1653_Y
+(define-fun |kpe01_formal#530| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#89| state)) (|kpe01_formal#529| state))) ; $flatten\dut.$0\regs[0][7:0] [7:1]
+(define-fun |kpe01_formal#531| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#530| state) (|kpe01_formal#521| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6351
+(define-fun |kpe01_formal#532| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#297| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5088_Y
+(define-fun |kpe01_formal#533| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#532| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5090_Y
+(define-fun |kpe01_formal#534| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#532| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5103_Y
+(define-fun |kpe01_formal#535| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#297| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5113_Y
+(define-fun |kpe01_formal#536| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#535| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5115_Y
+(define-fun |kpe01_formal#537| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#297| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5125_Y
+(define-fun |kpe01_formal#538| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#537| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5127_Y
+(define-fun |kpe01_formal#539| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#538| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#536| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#534| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#533| state) ((_ extract 0 0) (|kpe01_formal#90| state))))))) ; $flatten\dut.$procmux$5092_Y
+(define-fun |kpe01_formal#540| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#539| state) ((_ extract 0 0) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$5130_Y
+(define-fun |kpe01_formal#541| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#90| state)) (|kpe01_formal#540| state))) ; $flatten\dut.$procmux$5133_Y
+(define-fun |kpe01_formal#542| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#90| state)) (|kpe01_formal#541| state))) ; $flatten\dut.$0\regs[1][7:0] [0]
+(define-fun |kpe01_formal#543| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#297| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1566_Y
+(define-fun |kpe01_formal#544| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#543| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1568_Y
+(define-fun |kpe01_formal#545| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#543| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1581_Y
+(define-fun |kpe01_formal#546| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#297| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1591_Y
+(define-fun |kpe01_formal#547| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#546| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1593_Y
+(define-fun |kpe01_formal#548| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#547| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#545| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#544| state) ((_ extract 7 1) (|kpe01_formal#90| state)))))) ; $flatten\dut.$procmux$1570_Y
+(define-fun |kpe01_formal#549| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#548| state) ((_ extract 7 1) (|kpe01_formal#90| state)))) ; $flatten\dut.$procmux$1596_Y
+(define-fun |kpe01_formal#550| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#90| state)) (|kpe01_formal#549| state))) ; $flatten\dut.$procmux$1599_Y
+(define-fun |kpe01_formal#551| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#90| state)) (|kpe01_formal#550| state))) ; $flatten\dut.$0\regs[1][7:0] [7:1]
+(define-fun |kpe01_formal#552| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#551| state) (|kpe01_formal#542| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6349
+(define-fun |kpe01_formal#553| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5028_Y
+(define-fun |kpe01_formal#554| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#553| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5030_Y
+(define-fun |kpe01_formal#555| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#553| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5042_Y
+(define-fun |kpe01_formal#556| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5051_Y
+(define-fun |kpe01_formal#557| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#556| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5053_Y
+(define-fun |kpe01_formal#558| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#296| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5062_Y
+(define-fun |kpe01_formal#559| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#558| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5064_Y
+(define-fun |kpe01_formal#560| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#559| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#557| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#555| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#554| state) ((_ extract 0 0) (|kpe01_formal#91| state))))))) ; $flatten\dut.$procmux$5032_Y
+(define-fun |kpe01_formal#561| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#560| state) ((_ extract 0 0) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$5067_Y
+(define-fun |kpe01_formal#562| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#91| state)) (|kpe01_formal#561| state))) ; $flatten\dut.$procmux$5070_Y
+(define-fun |kpe01_formal#563| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#91| state)) (|kpe01_formal#562| state))) ; $flatten\dut.$0\regs[2][7:0] [0]
+(define-fun |kpe01_formal#564| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1517_Y
+(define-fun |kpe01_formal#565| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#564| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1519_Y
+(define-fun |kpe01_formal#566| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#564| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1531_Y
+(define-fun |kpe01_formal#567| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#296| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1540_Y
+(define-fun |kpe01_formal#568| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#567| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1542_Y
+(define-fun |kpe01_formal#569| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#568| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#566| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#565| state) ((_ extract 7 1) (|kpe01_formal#91| state)))))) ; $flatten\dut.$procmux$1521_Y
+(define-fun |kpe01_formal#570| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#569| state) ((_ extract 7 1) (|kpe01_formal#91| state)))) ; $flatten\dut.$procmux$1545_Y
+(define-fun |kpe01_formal#571| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#91| state)) (|kpe01_formal#570| state))) ; $flatten\dut.$procmux$1548_Y
+(define-fun |kpe01_formal#572| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#91| state)) (|kpe01_formal#571| state))) ; $flatten\dut.$0\regs[2][7:0] [7:1]
+(define-fun |kpe01_formal#573| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#572| state) (|kpe01_formal#563| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6347
+(define-fun |kpe01_formal#574| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#295| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$4972_Y
+(define-fun |kpe01_formal#575| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#574| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$4974_Y
+(define-fun |kpe01_formal#576| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#574| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$4985_Y
+(define-fun |kpe01_formal#577| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#295| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$4993_Y
+(define-fun |kpe01_formal#578| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#577| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$4995_Y
+(define-fun |kpe01_formal#579| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#295| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$5003_Y
+(define-fun |kpe01_formal#580| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#579| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$5005_Y
+(define-fun |kpe01_formal#581| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#580| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#578| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#576| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#575| state) ((_ extract 0 0) (|kpe01_formal#92| state))))))) ; $flatten\dut.$procmux$4976_Y
+(define-fun |kpe01_formal#582| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#581| state) ((_ extract 0 0) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$5008_Y
+(define-fun |kpe01_formal#583| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#92| state)) (|kpe01_formal#582| state))) ; $flatten\dut.$procmux$5011_Y
+(define-fun |kpe01_formal#584| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#92| state)) (|kpe01_formal#583| state))) ; $flatten\dut.$0\regs[3][7:0] [0]
+(define-fun |kpe01_formal#585| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#295| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1471_Y
+(define-fun |kpe01_formal#586| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#585| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1473_Y
+(define-fun |kpe01_formal#587| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#585| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1484_Y
+(define-fun |kpe01_formal#588| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#295| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1492_Y
+(define-fun |kpe01_formal#589| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#588| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1494_Y
+(define-fun |kpe01_formal#590| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#589| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#587| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#586| state) ((_ extract 7 1) (|kpe01_formal#92| state)))))) ; $flatten\dut.$procmux$1475_Y
+(define-fun |kpe01_formal#591| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#590| state) ((_ extract 7 1) (|kpe01_formal#92| state)))) ; $flatten\dut.$procmux$1497_Y
+(define-fun |kpe01_formal#592| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#92| state)) (|kpe01_formal#591| state))) ; $flatten\dut.$procmux$1500_Y
+(define-fun |kpe01_formal#593| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#92| state)) (|kpe01_formal#592| state))) ; $flatten\dut.$0\regs[3][7:0] [7:1]
+(define-fun |kpe01_formal#594| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#593| state) (|kpe01_formal#584| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6345
+(define-fun |kpe01_formal#595| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#294| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4920_Y
+(define-fun |kpe01_formal#596| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#595| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4922_Y
+(define-fun |kpe01_formal#597| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#595| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4932_Y
+(define-fun |kpe01_formal#598| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#294| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4939_Y
+(define-fun |kpe01_formal#599| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#598| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4941_Y
+(define-fun |kpe01_formal#600| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#294| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4948_Y
+(define-fun |kpe01_formal#601| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#600| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4950_Y
+(define-fun |kpe01_formal#602| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#601| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#599| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#597| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#596| state) ((_ extract 0 0) (|kpe01_formal#93| state))))))) ; $flatten\dut.$procmux$4924_Y
+(define-fun |kpe01_formal#603| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#602| state) ((_ extract 0 0) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$4953_Y
+(define-fun |kpe01_formal#604| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#93| state)) (|kpe01_formal#603| state))) ; $flatten\dut.$procmux$4956_Y
+(define-fun |kpe01_formal#605| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#93| state)) (|kpe01_formal#604| state))) ; $flatten\dut.$0\regs[4][7:0] [0]
+(define-fun |kpe01_formal#606| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#294| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1428_Y
+(define-fun |kpe01_formal#607| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#606| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1430_Y
+(define-fun |kpe01_formal#608| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#606| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1440_Y
+(define-fun |kpe01_formal#609| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#294| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1447_Y
+(define-fun |kpe01_formal#610| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#609| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1449_Y
+(define-fun |kpe01_formal#611| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#610| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#608| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#607| state) ((_ extract 7 1) (|kpe01_formal#93| state)))))) ; $flatten\dut.$procmux$1432_Y
+(define-fun |kpe01_formal#612| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#611| state) ((_ extract 7 1) (|kpe01_formal#93| state)))) ; $flatten\dut.$procmux$1452_Y
+(define-fun |kpe01_formal#613| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#93| state)) (|kpe01_formal#612| state))) ; $flatten\dut.$procmux$1455_Y
+(define-fun |kpe01_formal#614| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#93| state)) (|kpe01_formal#613| state))) ; $flatten\dut.$0\regs[4][7:0] [7:1]
+(define-fun |kpe01_formal#615| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#614| state) (|kpe01_formal#605| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6343
+(define-fun |kpe01_formal#616| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#293| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4872_Y
+(define-fun |kpe01_formal#617| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#616| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4874_Y
+(define-fun |kpe01_formal#618| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#616| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4883_Y
+(define-fun |kpe01_formal#619| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#293| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4889_Y
+(define-fun |kpe01_formal#620| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#619| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4891_Y
+(define-fun |kpe01_formal#621| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#293| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4897_Y
+(define-fun |kpe01_formal#622| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#621| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4899_Y
+(define-fun |kpe01_formal#623| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#622| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#620| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#618| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#617| state) ((_ extract 0 0) (|kpe01_formal#94| state))))))) ; $flatten\dut.$procmux$4876_Y
+(define-fun |kpe01_formal#624| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#623| state) ((_ extract 0 0) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$4902_Y
+(define-fun |kpe01_formal#625| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#94| state)) (|kpe01_formal#624| state))) ; $flatten\dut.$procmux$4905_Y
+(define-fun |kpe01_formal#626| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#94| state)) (|kpe01_formal#625| state))) ; $flatten\dut.$0\regs[5][7:0] [0]
+(define-fun |kpe01_formal#627| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#293| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1388_Y
+(define-fun |kpe01_formal#628| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#627| state) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1390_Y
+(define-fun |kpe01_formal#629| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#627| state) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1399_Y
+(define-fun |kpe01_formal#630| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#293| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1405_Y
+(define-fun |kpe01_formal#631| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#630| state) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1407_Y
+(define-fun |kpe01_formal#632| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#631| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#629| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#628| state) ((_ extract 7 1) (|kpe01_formal#94| state)))))) ; $flatten\dut.$procmux$1392_Y
+(define-fun |kpe01_formal#633| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#632| state) ((_ extract 7 1) (|kpe01_formal#94| state)))) ; $flatten\dut.$procmux$1410_Y
+(define-fun |kpe01_formal#634| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#94| state)) (|kpe01_formal#633| state))) ; $flatten\dut.$procmux$1413_Y
+(define-fun |kpe01_formal#635| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#94| state)) (|kpe01_formal#634| state))) ; $flatten\dut.$0\regs[5][7:0] [7:1]
+(define-fun |kpe01_formal#636| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#635| state) (|kpe01_formal#626| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6341
+(define-fun |kpe01_formal#637| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#292| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1344_Y
+(define-fun |kpe01_formal#638| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#637| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1346_Y
+(define-fun |kpe01_formal#639| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#637| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1354_Y
+(define-fun |kpe01_formal#640| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#292| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1359_Y
+(define-fun |kpe01_formal#641| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#640| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1361_Y
+(define-fun |kpe01_formal#642| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#292| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1366_Y
+(define-fun |kpe01_formal#643| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#642| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1368_Y
+(define-fun |kpe01_formal#644| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#643| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#641| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#639| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#638| state) ((_ extract 0 0) (|kpe01_formal#95| state))))))) ; $flatten\dut.$procmux$1348_Y
+(define-fun |kpe01_formal#645| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#644| state) ((_ extract 0 0) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1371_Y
+(define-fun |kpe01_formal#646| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#95| state)) (|kpe01_formal#645| state))) ; $flatten\dut.$procmux$1374_Y
+(define-fun |kpe01_formal#647| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#95| state)) (|kpe01_formal#646| state))) ; $flatten\dut.$0\regs[6][7:0] [0]
+(define-fun |kpe01_formal#648| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#292| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1197_Y
+(define-fun |kpe01_formal#649| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#648| state) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1199_Y
+(define-fun |kpe01_formal#650| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#648| state) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1207_Y
+(define-fun |kpe01_formal#651| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#292| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1212_Y
+(define-fun |kpe01_formal#652| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#651| state) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1214_Y
+(define-fun |kpe01_formal#653| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#652| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#650| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#649| state) ((_ extract 7 1) (|kpe01_formal#95| state)))))) ; $flatten\dut.$procmux$1201_Y
+(define-fun |kpe01_formal#654| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#653| state) ((_ extract 7 1) (|kpe01_formal#95| state)))) ; $flatten\dut.$procmux$1217_Y
+(define-fun |kpe01_formal#655| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#95| state)) (|kpe01_formal#654| state))) ; $flatten\dut.$procmux$1220_Y
+(define-fun |kpe01_formal#656| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#95| state)) (|kpe01_formal#655| state))) ; $flatten\dut.$0\regs[6][7:0] [7:1]
+(define-fun |kpe01_formal#657| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#656| state) (|kpe01_formal#647| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6339
+(define-fun |kpe01_formal#658| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#291| state) ((_ extract 0 0) (|kpe01_formal#153| state)) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1005_Y
+(define-fun |kpe01_formal#659| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#286| state) (|kpe01_formal#658| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1007_Y
+(define-fun |kpe01_formal#660| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#289| state) (|kpe01_formal#658| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1014_Y
+(define-fun |kpe01_formal#661| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#291| state) ((_ extract 0 0) (|kpe01_formal#114| state)) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1018_Y
+(define-fun |kpe01_formal#662| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#283| state) (|kpe01_formal#661| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1020_Y
+(define-fun |kpe01_formal#663| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#291| state) (|kpe01_formal#515| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1024_Y
+(define-fun |kpe01_formal#664| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#336| state) (|kpe01_formal#663| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1026_Y
+(define-fun |kpe01_formal#665| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#358| state) (|kpe01_formal#664| state) (ite (|kpe01_formal#355| state) (|kpe01_formal#662| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#660| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#659| state) ((_ extract 0 0) (|kpe01_formal#96| state))))))) ; $flatten\dut.$procmux$1009_Y
+(define-fun |kpe01_formal#666| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#233| state) (|kpe01_formal#665| state) ((_ extract 0 0) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$1029_Y
+(define-fun |kpe01_formal#667| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#304| state) ((_ extract 0 0) (|kpe01_formal#96| state)) (|kpe01_formal#666| state))) ; $flatten\dut.$procmux$1032_Y
+(define-fun |kpe01_formal#668| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#257| state) ((_ extract 0 0) (|kpe01_formal#96| state)) (|kpe01_formal#667| state))) ; $flatten\dut.$0\regs[7][7:0] [0]
+(define-fun |kpe01_formal#669| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#291| state) ((_ extract 7 1) (|kpe01_formal#153| state)) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$953_Y
+(define-fun |kpe01_formal#670| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#286| state) (|kpe01_formal#669| state) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$955_Y
+(define-fun |kpe01_formal#671| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#289| state) (|kpe01_formal#669| state) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$962_Y
+(define-fun |kpe01_formal#672| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#291| state) ((_ extract 7 1) (|kpe01_formal#114| state)) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$966_Y
+(define-fun |kpe01_formal#673| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#283| state) (|kpe01_formal#672| state) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$968_Y
+(define-fun |kpe01_formal#674| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#355| state) (|kpe01_formal#673| state) (ite (|kpe01_formal#309| state) (|kpe01_formal#671| state) (ite (|kpe01_formal#135| state) (|kpe01_formal#670| state) ((_ extract 7 1) (|kpe01_formal#96| state)))))) ; $flatten\dut.$procmux$957_Y
+(define-fun |kpe01_formal#675| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#233| state) (|kpe01_formal#674| state) ((_ extract 7 1) (|kpe01_formal#96| state)))) ; $flatten\dut.$procmux$971_Y
+(define-fun |kpe01_formal#676| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#304| state) ((_ extract 7 1) (|kpe01_formal#96| state)) (|kpe01_formal#675| state))) ; $flatten\dut.$procmux$974_Y
+(define-fun |kpe01_formal#677| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#257| state) ((_ extract 7 1) (|kpe01_formal#96| state)) (|kpe01_formal#676| state))) ; $flatten\dut.$0\regs[7][7:0] [7:1]
+(define-fun |kpe01_formal#678| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#677| state) (|kpe01_formal#668| state)) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6337
+(define-fun |kpe01_formal#679| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#122| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4849_Y
+(define-fun |kpe01_formal#680| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#679| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4851_Y
+(define-fun |kpe01_formal#681| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#680| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4853_Y
+(define-fun |kpe01_formal#682| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#681| state) (|kpe01_formal#154| state))) ; $flatten\dut.$procmux$4855_Y
+(define-fun |kpe01_formal#683| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#154| state) (|kpe01_formal#682| state))) ; $flatten\dut.$procmux$4858_Y
+(define-fun |kpe01_formal#684| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#154| state) (|kpe01_formal#683| state))) ; $flatten\dut.$0\bidir_mode[0][1:0]
+(define-fun |kpe01_formal#685| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#684| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6335
+(define-fun |kpe01_formal#686| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#121| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4819_Y
+(define-fun |kpe01_formal#687| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#686| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4821_Y
+(define-fun |kpe01_formal#688| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#687| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4823_Y
+(define-fun |kpe01_formal#689| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#688| state) (|kpe01_formal#155| state))) ; $flatten\dut.$procmux$4825_Y
+(define-fun |kpe01_formal#690| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#155| state) (|kpe01_formal#689| state))) ; $flatten\dut.$procmux$4828_Y
+(define-fun |kpe01_formal#691| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#155| state) (|kpe01_formal#690| state))) ; $flatten\dut.$0\bidir_mode[1][1:0]
+(define-fun |kpe01_formal#692| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#691| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6333
+(define-fun |kpe01_formal#693| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#120| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4790_Y
+(define-fun |kpe01_formal#694| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#693| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4792_Y
+(define-fun |kpe01_formal#695| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#694| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4794_Y
+(define-fun |kpe01_formal#696| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#695| state) (|kpe01_formal#156| state))) ; $flatten\dut.$procmux$4796_Y
+(define-fun |kpe01_formal#697| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#156| state) (|kpe01_formal#696| state))) ; $flatten\dut.$procmux$4799_Y
+(define-fun |kpe01_formal#698| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#156| state) (|kpe01_formal#697| state))) ; $flatten\dut.$0\bidir_mode[2][1:0]
+(define-fun |kpe01_formal#699| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#698| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6331
+(define-fun |kpe01_formal#700| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#119| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4762_Y
+(define-fun |kpe01_formal#701| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#700| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4764_Y
+(define-fun |kpe01_formal#702| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#701| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4766_Y
+(define-fun |kpe01_formal#703| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#702| state) (|kpe01_formal#157| state))) ; $flatten\dut.$procmux$4768_Y
+(define-fun |kpe01_formal#704| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#157| state) (|kpe01_formal#703| state))) ; $flatten\dut.$procmux$4771_Y
+(define-fun |kpe01_formal#705| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#157| state) (|kpe01_formal#704| state))) ; $flatten\dut.$0\bidir_mode[3][1:0]
+(define-fun |kpe01_formal#706| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#705| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6329
+(define-fun |kpe01_formal#707| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#118| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#158| state))) ; $flatten\dut.$procmux$4735_Y
+(define-fun |kpe01_formal#708| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#707| state) (|kpe01_formal#158| state))) ; $flatten\dut.$procmux$4737_Y
+(define-fun |kpe01_formal#709| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#708| state) (|kpe01_formal#158| state))) ; $flatten\dut.$procmux$4739_Y
+(define-fun |kpe01_formal#710| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#709| state) (|kpe01_formal#158| state))) ; $flatten\dut.$procmux$4741_Y
+(define-fun |kpe01_formal#711| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#158| state) (|kpe01_formal#710| state))) ; $flatten\dut.$procmux$4744_Y
+(define-fun |kpe01_formal#712| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#158| state) (|kpe01_formal#711| state))) ; $flatten\dut.$0\bidir_mode[4][1:0]
+(define-fun |kpe01_formal#713| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#712| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6327
+(define-fun |kpe01_formal#714| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#117| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#159| state))) ; $flatten\dut.$procmux$4709_Y
+(define-fun |kpe01_formal#715| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#714| state) (|kpe01_formal#159| state))) ; $flatten\dut.$procmux$4711_Y
+(define-fun |kpe01_formal#716| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#715| state) (|kpe01_formal#159| state))) ; $flatten\dut.$procmux$4713_Y
+(define-fun |kpe01_formal#717| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#716| state) (|kpe01_formal#159| state))) ; $flatten\dut.$procmux$4715_Y
+(define-fun |kpe01_formal#718| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#159| state) (|kpe01_formal#717| state))) ; $flatten\dut.$procmux$4718_Y
+(define-fun |kpe01_formal#719| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#159| state) (|kpe01_formal#718| state))) ; $flatten\dut.$0\bidir_mode[5][1:0]
+(define-fun |kpe01_formal#720| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#719| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6325
+(define-fun |kpe01_formal#721| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#116| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#160| state))) ; $flatten\dut.$procmux$4684_Y
+(define-fun |kpe01_formal#722| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#721| state) (|kpe01_formal#160| state))) ; $flatten\dut.$procmux$4686_Y
+(define-fun |kpe01_formal#723| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#722| state) (|kpe01_formal#160| state))) ; $flatten\dut.$procmux$4688_Y
+(define-fun |kpe01_formal#724| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#723| state) (|kpe01_formal#160| state))) ; $flatten\dut.$procmux$4690_Y
+(define-fun |kpe01_formal#725| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#160| state) (|kpe01_formal#724| state))) ; $flatten\dut.$procmux$4693_Y
+(define-fun |kpe01_formal#726| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#160| state) (|kpe01_formal#725| state))) ; $flatten\dut.$0\bidir_mode[6][1:0]
+(define-fun |kpe01_formal#727| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#726| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6323
+(define-fun |kpe01_formal#728| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#115| state) ((_ extract 1 0) (|kpe01_formal#114| state)) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$4660_Y
+(define-fun |kpe01_formal#729| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#328| state) (|kpe01_formal#728| state) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$4662_Y
+(define-fun |kpe01_formal#730| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#351| state) (|kpe01_formal#729| state) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$4664_Y
+(define-fun |kpe01_formal#731| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#233| state) (|kpe01_formal#730| state) (|kpe01_formal#161| state))) ; $flatten\dut.$procmux$4666_Y
+(define-fun |kpe01_formal#732| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#304| state) (|kpe01_formal#161| state) (|kpe01_formal#731| state))) ; $flatten\dut.$procmux$4669_Y
+(define-fun |kpe01_formal#733| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#257| state) (|kpe01_formal#161| state) (|kpe01_formal#732| state))) ; $flatten\dut.$0\bidir_mode[7][1:0]
+(define-fun |kpe01_formal#734| ((state |kpe01_formal_s|)) (_ BitVec 2) (ite (|kpe01_formal#73| state) (|kpe01_formal#733| state) #b00)) ; $auto$rtlil.cc:3334:Mux$6321
+(define-fun |kpe01_formal#735| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#241| state) (concat (|kpe01_formal#240| state) (concat (|kpe01_formal#239| state) (concat (|kpe01_formal#238| state) (concat (|kpe01_formal#237| state) (concat (|kpe01_formal#236| state) (|kpe01_formal#235| state))))))) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6319
+(define-fun |kpe01_formal#736| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#242| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6317
+(define-fun |kpe01_formal#737| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#171| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6315
+(define-fun |kpe01_formal#738| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (concat (|kpe01_formal#86| state) (concat (|kpe01_formal#85| state) (concat (|kpe01_formal#84| state) (concat (|kpe01_formal#83| state) (concat (|kpe01_formal#82| state) (concat (|kpe01_formal#81| state) (concat (|kpe01_formal#80| state) (|kpe01_formal#79| state)))))))) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6313
+(define-fun |kpe01_formal#739| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#163| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6311
+(define-fun |kpe01_formal#740| ((state |kpe01_formal_s|)) (_ BitVec 8) (ite (|kpe01_formal#73| state) (|kpe01_formal#164| state) #b00000000)) ; $auto$rtlil.cc:3334:Mux$6309
+(define-fun |kpe01_formal#741| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#258| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#76| state)) #b1) false))) ; $kpe01_core_formal.sv:141$logic_and$471_Y
+(define-fun |kpe01_formal#742| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#260| state)) #b1) false))) ; $kpe01_core_formal.sv:141$logic_not$472_Y
+(define-fun |kpe01_formal#743| ((state |kpe01_formal_s|)) Bool (and (or  (|kpe01_formal#741| state) false) (or  (|kpe01_formal#742| state) false))) ; $kpe01_core_formal.sv:141$logic_and$473_Y
+(define-fun |kpe01_formal#744| ((state |kpe01_formal_s|)) Bool (not (or  (|kpe01_formal#743| state) false))) ; $kpe01_core_formal.sv:141$logic_not$474_Y
+(define-fun |kpe01_formal#745| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#744| state) false  (|kpe01_formal#273| state) false)) ; $kpe01_core_formal.sv:141$logic_or$476_Y
+(define-fun |kpe01_formal#746| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#259| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#76| state)) #b1) false))) ; $kpe01_core_formal.sv:136$logic_and$467_Y
+(define-fun |kpe01_formal#747| ((state |kpe01_formal_s|)) Bool (not (or  (|kpe01_formal#746| state) false))) ; $kpe01_core_formal.sv:136$logic_not$468_Y
+(define-fun |kpe01_formal#748| ((state |kpe01_formal_s|)) Bool (and (or  (= ((_ extract 0 0) (|kpe01_formal#230| state)) #b1) false) (or  (= ((_ extract 0 0) (|kpe01_formal#189| state)) #b1) false))) ; $kpe01_core_formal.sv:136$logic_and$469_Y
+(define-fun |kpe01_formal#749| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#747| state) false  (|kpe01_formal#748| state) false)) ; $kpe01_core_formal.sv:136$logic_or$470_Y
+(define-fun |kpe01_formal#750| ((state |kpe01_formal_s|)) Bool (distinct (|kpe01_formal#99| state) #b010)) ; $kpe01_core_formal.sv:130$ne$464_Y
+(define-fun |kpe01_formal#751| ((state |kpe01_formal_s|)) Bool (bvult (|kpe01_formal#88| state) ((_ extract 6 0) (|kpe01_formal#100| state)))) ; $kpe01_core_formal.sv:131$lt$465_Y
+(define-fun |kpe01_formal#752| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#750| state) false  (|kpe01_formal#751| state) false)) ; $kpe01_core_formal.sv:130$logic_or$466_Y
+(define-fun |kpe01_formal#753| ((state |kpe01_formal_s|)) Bool (not (or  (= ((_ extract 0 0) (|kpe01_formal#189| state)) #b1) false))) ; $kpe01_core_formal.sv:146$logic_not$477_Y
+(define-fun |kpe01_formal#754| ((state |kpe01_formal_s|)) Bool (or  (|kpe01_formal#753| state) false  (= ((_ extract 0 0) (|kpe01_formal#230| state)) #b1) false)) ; $kpe01_core_formal.sv:146$logic_or$478_Y
+(define-fun |kpe01_formal#755| ((state |kpe01_formal_s|)) (_ BitVec 7) (ite (|kpe01_formal#229| state) (concat (|kpe01_formal#195| state) (concat (|kpe01_formal#194| state) (concat (|kpe01_formal#193| state) (concat (|kpe01_formal#192| state) (concat (|kpe01_formal#191| state) (|kpe01_formal#190| state)))))) (|kpe01_formal#29| state))) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_ADDR[6:0]$484
+(define-fun |kpe01_formal#756| ((state |kpe01_formal_s|)) (_ BitVec 32) (ite (|kpe01_formal#229| state) (concat (|kpe01_formal#224| state) (concat (|kpe01_formal#223| state) (concat (|kpe01_formal#222| state) (concat (|kpe01_formal#221| state) (concat (|kpe01_formal#220| state) (concat (|kpe01_formal#219| state) (concat (|kpe01_formal#218| state) (concat (|kpe01_formal#217| state) (concat (|kpe01_formal#216| state) (concat (|kpe01_formal#215| state) (concat (|kpe01_formal#214| state) (concat (|kpe01_formal#213| state) (concat (|kpe01_formal#212| state) (concat (|kpe01_formal#211| state) (concat (|kpe01_formal#210| state) (concat (|kpe01_formal#209| state) (concat (|kpe01_formal#208| state) (concat (|kpe01_formal#207| state) (concat (|kpe01_formal#206| state) (concat (|kpe01_formal#205| state) (concat (|kpe01_formal#204| state) (concat (|kpe01_formal#203| state) (concat (|kpe01_formal#202| state) (concat (|kpe01_formal#201| state) (concat (|kpe01_formal#200| state) (concat (|kpe01_formal#199| state) (concat (|kpe01_formal#198| state) (concat (|kpe01_formal#197| state) (|kpe01_formal#196| state))))))))))))))))))))))))))))) (|kpe01_formal#30| state))) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_DATA[31:0]$485
+(define-fun |kpe01_formal#757| ((state |kpe01_formal_s|)) (_ BitVec 1) (ite (|kpe01_formal#229| state) #b1 #b0)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0]
+(define-fun |kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 7) (|kpe01_formal#755| state)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_ADDR[6:0]$484
+(define-fun |kpe01_formal_m:W0D dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (|kpe01_formal#756| state)) ; $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_DATA[31:0]$485
+(define-fun |kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| ((state |kpe01_formal_s|)) (_ BitVec 32) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (concat (|kpe01_formal#757| state) (|kpe01_formal#757| state))))))))))))))))))))))))))))))))) ; { $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] }
+(define-fun |kpe01_formal#102#1| ((state |kpe01_formal_s|)) (Array (_ BitVec 7) (_ BitVec 32)) (ite (= (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state) #b00000000000000000000000000000000) (|kpe01_formal#102#0| state) (store (|kpe01_formal#102#0| state) (|kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| state) (bvor (bvand (|kpe01_formal_m:W0D dut.g_ff_store.u_progmem.mem| state) (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state)) (bvand (select (|kpe01_formal#102#0| state) (|kpe01_formal_m:W0A dut.g_ff_store.u_progmem.mem| state)) (bvnot (|kpe01_formal_m:W0M dut.g_ff_store.u_progmem.mem| state))))))) ; dut.g_ff_store.u_progmem.mem
 (define-fun |kpe01_formal_a| ((state |kpe01_formal_s|)) Bool (and
   (|kpe01_formal_a 0| state)
   (|kpe01_formal_a 1| state)
   (|kpe01_formal_a 2| state)
   (|kpe01_formal_a 3| state)
 ))
-(define-fun |kpe01_formal_u| ((state |kpe01_formal_s|)) Bool 
+(define-fun |kpe01_formal_u| ((state |kpe01_formal_s|)) Bool (and
   (|kpe01_formal_u 0| state)
-)
+  (|kpe01_formal_u 1| state)
+))
 (define-fun |kpe01_formal_i| ((state |kpe01_formal_s|)) Bool (and
-  (= (= ((_ extract 0 0) (|kpe01_formal#29| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6244
-  (= (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6232
-  (= (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6226
-  (= (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6238
-  (= (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1) false) ; $auto$async2sync.cc:107:execute$6222
-  (= (|kpe01_formal#37| state) #b00000000) ; $auto$async2sync.cc:253:execute$6220
-  (= (|kpe01_formal#38| state) #b00000000) ; $auto$async2sync.cc:253:execute$6218
-  (= (|kpe01_formal#39| state) #b00000000) ; $auto$async2sync.cc:253:execute$6216
-  (= (|kpe01_formal#40| state) #b00000000) ; $auto$async2sync.cc:253:execute$6214
-  (= (|kpe01_formal#41| state) #b00000000) ; $auto$async2sync.cc:253:execute$6212
-  (= (|kpe01_formal#42| state) #b00000000) ; $auto$async2sync.cc:253:execute$6210
-  (= (|kpe01_formal#43| state) #b00) ; $auto$async2sync.cc:253:execute$6208
-  (= (|kpe01_formal#44| state) #b00) ; $auto$async2sync.cc:253:execute$6206
-  (= (|kpe01_formal#45| state) #b00) ; $auto$async2sync.cc:253:execute$6204
-  (= (|kpe01_formal#46| state) #b00) ; $auto$async2sync.cc:253:execute$6202
-  (= (|kpe01_formal#47| state) #b00) ; $auto$async2sync.cc:253:execute$6200
-  (= (|kpe01_formal#48| state) #b00) ; $auto$async2sync.cc:253:execute$6198
-  (= (|kpe01_formal#49| state) #b00) ; $auto$async2sync.cc:253:execute$6196
-  (= (|kpe01_formal#50| state) #b00) ; $auto$async2sync.cc:253:execute$6194
-  (= (|kpe01_formal#51| state) #b00000000) ; $auto$async2sync.cc:253:execute$6192
-  (= (|kpe01_formal#52| state) #b00000000) ; $auto$async2sync.cc:253:execute$6190
-  (= (|kpe01_formal#53| state) #b00000000) ; $auto$async2sync.cc:253:execute$6188
-  (= (|kpe01_formal#54| state) #b00000000) ; $auto$async2sync.cc:253:execute$6186
-  (= (|kpe01_formal#55| state) #b00000000) ; $auto$async2sync.cc:253:execute$6184
-  (= (|kpe01_formal#56| state) #b00000000) ; $auto$async2sync.cc:253:execute$6182
-  (= (|kpe01_formal#57| state) #b00000000) ; $auto$async2sync.cc:253:execute$6180
-  (= (|kpe01_formal#58| state) #b00000000) ; $auto$async2sync.cc:253:execute$6178
-  (= (|kpe01_formal#59| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6176
-  (= (|kpe01_formal#60| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6174
-  (= (= ((_ extract 0 0) (|kpe01_formal#61| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6172
-  (= (|kpe01_formal#62| state) #b00000) ; $auto$async2sync.cc:253:execute$6170
-  (= (|kpe01_formal#63| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6168
-  (= (|kpe01_formal#64| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6166
-  (= (|kpe01_formal#65| state) #b00000000) ; $auto$async2sync.cc:253:execute$6164
-  (= (|kpe01_formal#66| state) #b0000000) ; $auto$async2sync.cc:253:execute$6162
-  (= (|kpe01_formal#67| state) #b000) ; $auto$async2sync.cc:253:execute$6160
-  (= (= ((_ extract 0 0) (|kpe01_formal#68| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6158
-  (= (= ((_ extract 0 0) (|kpe01_formal#71| state)) #b1) false) ; f_past_valid
+  (= (= ((_ extract 0 0) (|kpe01_formal#31| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6263
+  (= (= ((_ extract 0 0) (|kpe01_formal#32| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6275
+  (= (= ((_ extract 0 0) (|kpe01_formal#34| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6281
+  (= (= ((_ extract 0 0) (|kpe01_formal#35| state)) #b1) false) ; $auto$async2sync.cc:107:execute$6271
+  (= (= ((_ extract 0 0) (|kpe01_formal#36| state)) #b1) true) ; $auto$async2sync.cc:116:execute$6269
+  (= (|kpe01_formal#37| state) #b00000000) ; $auto$async2sync.cc:253:execute$6251
+  (= (|kpe01_formal#38| state) #b00000000) ; $auto$async2sync.cc:253:execute$6249
+  (= (|kpe01_formal#39| state) #b00000000) ; $auto$async2sync.cc:253:execute$6247
+  (= (|kpe01_formal#40| state) #b00000000) ; $auto$async2sync.cc:253:execute$6245
+  (= (|kpe01_formal#41| state) #b00000000) ; $auto$async2sync.cc:253:execute$6243
+  (= (|kpe01_formal#42| state) #b00000000) ; $auto$async2sync.cc:253:execute$6241
+  (= (|kpe01_formal#43| state) #b00) ; $auto$async2sync.cc:253:execute$6239
+  (= (|kpe01_formal#44| state) #b00) ; $auto$async2sync.cc:253:execute$6237
+  (= (|kpe01_formal#45| state) #b00) ; $auto$async2sync.cc:253:execute$6235
+  (= (|kpe01_formal#46| state) #b00) ; $auto$async2sync.cc:253:execute$6233
+  (= (|kpe01_formal#47| state) #b00) ; $auto$async2sync.cc:253:execute$6231
+  (= (|kpe01_formal#48| state) #b00) ; $auto$async2sync.cc:253:execute$6229
+  (= (|kpe01_formal#49| state) #b00) ; $auto$async2sync.cc:253:execute$6227
+  (= (|kpe01_formal#50| state) #b00) ; $auto$async2sync.cc:253:execute$6225
+  (= (|kpe01_formal#51| state) #b00000000) ; $auto$async2sync.cc:253:execute$6223
+  (= (|kpe01_formal#52| state) #b00000000) ; $auto$async2sync.cc:253:execute$6221
+  (= (|kpe01_formal#53| state) #b00000000) ; $auto$async2sync.cc:253:execute$6219
+  (= (|kpe01_formal#54| state) #b00000000) ; $auto$async2sync.cc:253:execute$6217
+  (= (|kpe01_formal#55| state) #b00000000) ; $auto$async2sync.cc:253:execute$6215
+  (= (|kpe01_formal#56| state) #b00000000) ; $auto$async2sync.cc:253:execute$6213
+  (= (|kpe01_formal#57| state) #b00000000) ; $auto$async2sync.cc:253:execute$6211
+  (= (|kpe01_formal#58| state) #b00000000) ; $auto$async2sync.cc:253:execute$6209
+  (= (|kpe01_formal#59| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6207
+  (= (|kpe01_formal#60| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6205
+  (= (= ((_ extract 0 0) (|kpe01_formal#61| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6203
+  (= (|kpe01_formal#62| state) #b00000) ; $auto$async2sync.cc:253:execute$6201
+  (= (|kpe01_formal#63| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6199
+  (= (|kpe01_formal#64| state) #b0000000000000000) ; $auto$async2sync.cc:253:execute$6197
+  (= (|kpe01_formal#65| state) #b00000000) ; $auto$async2sync.cc:253:execute$6195
+  (= (|kpe01_formal#66| state) #b0000000) ; $auto$async2sync.cc:253:execute$6193
+  (= (|kpe01_formal#67| state) #b000) ; $auto$async2sync.cc:253:execute$6191
+  (= (= ((_ extract 0 0) (|kpe01_formal#68| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6189
+  (= (= ((_ extract 0 0) (|kpe01_formal#69| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6187
+  (= (= ((_ extract 0 0) (|kpe01_formal#70| state)) #b1) false) ; $auto$async2sync.cc:253:execute$6185
+  (= (= ((_ extract 0 0) (|kpe01_formal#74| state)) #b1) false) ; f_past_valid
   (= (= ((_ extract 0 0) (|kpe01_formal#258| state)) #b1) false) ; past_halt
-  (= (= ((_ extract 0 0) (|kpe01_formal#73| state)) #b1) false) ; past_rst
+  (= (= ((_ extract 0 0) (|kpe01_formal#76| state)) #b1) false) ; past_rst
   (= (= ((_ extract 0 0) (|kpe01_formal#259| state)) #b1) false) ; past_runoff
   (= (= ((_ extract 0 0) (|kpe01_formal#260| state)) #b1) false) ; past_start
-  (= (|kpe01_formal#69| state) #b00) ; rst_cnt
+  (= (|kpe01_formal#261| state) #b000) ; past_state
+  (= (|kpe01_formal#262| state) #b00000000) ; past_valid_words
+  (= (|kpe01_formal#72| state) #b00) ; rst_cnt
 ))
 (define-fun |kpe01_formal_h| ((state |kpe01_formal_s|)) Bool true)
 (define-fun |kpe01_formal_t| ((state |kpe01_formal_s|) (next_state |kpe01_formal_s|)) Bool (and
-  (= (|kpe01_formal#240| state) (|kpe01_formal#260| next_state)) ; $procdff$5811 \past_start
-  (= (ite (|kpe01_formal#264| state) #b1 #b0) (|kpe01_formal#259| next_state)) ; $procdff$5812 \past_runoff
-  (= (ite (|kpe01_formal#265| state) #b1 #b0) (|kpe01_formal#258| next_state)) ; $procdff$5809 \past_halt
-  (= (ite (|kpe01_formal#70| state) #b1 #b0) (|kpe01_formal#73| next_state)) ; $procdff$5810 \past_rst
-  (= #b1 (|kpe01_formal#71| next_state)) ; $procdff$5813 \f_past_valid
-  (= (|kpe01_formal#268| state) (|kpe01_formal#69| next_state)) ; $procdff$5814 \rst_cnt
-  (= (|kpe01_formal#310| state) (|kpe01_formal#68| next_state)) ; $flatten/dut.$procdff$5834 $auto$async2sync.cc:253:execute$6158
-  (= (|kpe01_formal#384| state) (|kpe01_formal#67| next_state)) ; $flatten/dut.$procdff$5849 $auto$async2sync.cc:253:execute$6160
-  (= (|kpe01_formal#406| state) (|kpe01_formal#66| next_state)) ; $flatten/dut.$procdff$5854 $auto$async2sync.cc:253:execute$6162
-  (= (|kpe01_formal#410| state) (|kpe01_formal#65| next_state)) ; $flatten/dut.$procdff$5859 $auto$async2sync.cc:253:execute$6164
-  (= (|kpe01_formal#420| state) (|kpe01_formal#64| next_state)) ; $flatten/dut.$procdff$5864 $auto$async2sync.cc:253:execute$6166
-  (= (|kpe01_formal#431| state) (|kpe01_formal#63| next_state)) ; $flatten/dut.$procdff$5869 $auto$async2sync.cc:253:execute$6168
-  (= (|kpe01_formal#437| state) (|kpe01_formal#62| next_state)) ; $flatten/dut.$procdff$5874 $auto$async2sync.cc:253:execute$6170
-  (= (|kpe01_formal#443| state) (|kpe01_formal#61| next_state)) ; $flatten/dut.$procdff$5879 $auto$async2sync.cc:253:execute$6172
-  (= (|kpe01_formal#449| state) (|kpe01_formal#60| next_state)) ; $flatten/dut.$procdff$5884 $auto$async2sync.cc:253:execute$6174
-  (= (|kpe01_formal#458| state) (|kpe01_formal#59| next_state)) ; $flatten/dut.$procdff$5889 $auto$async2sync.cc:253:execute$6176
-  (= (|kpe01_formal#482| state) (|kpe01_formal#58| next_state)) ; $flatten/dut.$procdff$5899 $auto$async2sync.cc:253:execute$6178
-  (= (|kpe01_formal#503| state) (|kpe01_formal#57| next_state)) ; $flatten/dut.$procdff$5904 $auto$async2sync.cc:253:execute$6180
-  (= (|kpe01_formal#524| state) (|kpe01_formal#56| next_state)) ; $flatten/dut.$procdff$5909 $auto$async2sync.cc:253:execute$6182
-  (= (|kpe01_formal#545| state) (|kpe01_formal#55| next_state)) ; $flatten/dut.$procdff$5914 $auto$async2sync.cc:253:execute$6184
-  (= (|kpe01_formal#566| state) (|kpe01_formal#54| next_state)) ; $flatten/dut.$procdff$5919 $auto$async2sync.cc:253:execute$6186
-  (= (|kpe01_formal#587| state) (|kpe01_formal#53| next_state)) ; $flatten/dut.$procdff$5924 $auto$async2sync.cc:253:execute$6188
-  (= (|kpe01_formal#608| state) (|kpe01_formal#52| next_state)) ; $flatten/dut.$procdff$5929 $auto$async2sync.cc:253:execute$6190
-  (= (|kpe01_formal#629| state) (|kpe01_formal#51| next_state)) ; $flatten/dut.$procdff$5934 $auto$async2sync.cc:253:execute$6192
-  (= (|kpe01_formal#636| state) (|kpe01_formal#50| next_state)) ; $flatten/dut.$procdff$5939 $auto$async2sync.cc:253:execute$6194
-  (= (|kpe01_formal#643| state) (|kpe01_formal#49| next_state)) ; $flatten/dut.$procdff$5944 $auto$async2sync.cc:253:execute$6196
-  (= (|kpe01_formal#650| state) (|kpe01_formal#48| next_state)) ; $flatten/dut.$procdff$5949 $auto$async2sync.cc:253:execute$6198
-  (= (|kpe01_formal#657| state) (|kpe01_formal#47| next_state)) ; $flatten/dut.$procdff$5954 $auto$async2sync.cc:253:execute$6200
-  (= (|kpe01_formal#664| state) (|kpe01_formal#46| next_state)) ; $flatten/dut.$procdff$5959 $auto$async2sync.cc:253:execute$6202
-  (= (|kpe01_formal#671| state) (|kpe01_formal#45| next_state)) ; $flatten/dut.$procdff$5964 $auto$async2sync.cc:253:execute$6204
-  (= (|kpe01_formal#678| state) (|kpe01_formal#44| next_state)) ; $flatten/dut.$procdff$5969 $auto$async2sync.cc:253:execute$6206
-  (= (|kpe01_formal#685| state) (|kpe01_formal#43| next_state)) ; $flatten/dut.$procdff$5974 $auto$async2sync.cc:253:execute$6208
-  (= (|kpe01_formal#686| state) (|kpe01_formal#42| next_state)) ; $flatten/dut.$procdff$6114 $auto$async2sync.cc:253:execute$6210
-  (= (|kpe01_formal#687| state) (|kpe01_formal#41| next_state)) ; $flatten/dut.$procdff$6119 $auto$async2sync.cc:253:execute$6212
-  (= (|kpe01_formal#688| state) (|kpe01_formal#40| next_state)) ; $flatten/dut.$procdff$6124 $auto$async2sync.cc:253:execute$6214
-  (= (|kpe01_formal#689| state) (|kpe01_formal#39| next_state)) ; $flatten/dut.$procdff$6129 $auto$async2sync.cc:253:execute$6216
-  (= (|kpe01_formal#690| state) (|kpe01_formal#38| next_state)) ; $flatten/dut.$procdff$6134 $auto$async2sync.cc:253:execute$6218
-  (= (|kpe01_formal#691| state) (|kpe01_formal#37| next_state)) ; $flatten/dut.$procdff$6139 $auto$async2sync.cc:253:execute$6220
-  (= (|kpe01_formal#75| state) (|kpe01_formal#36| next_state)) ; $auto$async2sync.cc:110:execute$6224 $auto$async2sync.cc:107:execute$6222
-  (= (ite (|kpe01_formal#694| state) #b1 #b0) (|kpe01_formal#35| next_state)) ; $auto$async2sync.cc:118:execute$6239 $auto$async2sync.cc:116:execute$6238
-  (= (ite (|kpe01_formal#696| state) #b1 #b0) (|kpe01_formal#34| next_state)) ; $auto$async2sync.cc:118:execute$6227 $auto$async2sync.cc:116:execute$6226
-  (= (ite (|kpe01_formal#701| state) #b1 #b0) (|kpe01_formal#31| next_state)) ; $auto$async2sync.cc:118:execute$6233 $auto$async2sync.cc:116:execute$6232
-  (= (ite (|kpe01_formal#705| state) #b1 #b0) (|kpe01_formal#29| next_state)) ; $auto$async2sync.cc:118:execute$6245 $auto$async2sync.cc:116:execute$6244
-  (= (|kpe01_formal#98#1| state) (|kpe01_formal#98#0| next_state)) ; dut.g_ff_store.u_progmem.mem
+  (= (concat (|kpe01_formal#250| state) (concat (|kpe01_formal#249| state) (concat (|kpe01_formal#248| state) (concat (|kpe01_formal#247| state) (concat (|kpe01_formal#246| state) (concat (|kpe01_formal#245| state) (|kpe01_formal#244| state))))))) (|kpe01_formal#262| next_state)) ; $procdff$5826 \past_valid_words
+  (= (|kpe01_formal#99| state) (|kpe01_formal#261| next_state)) ; $procdff$5827 \past_state
+  (= (|kpe01_formal#243| state) (|kpe01_formal#260| next_state)) ; $procdff$5823 \past_start
+  (= (ite (|kpe01_formal#272| state) #b1 #b0) (|kpe01_formal#259| next_state)) ; $procdff$5824 \past_runoff
+  (= (ite (|kpe01_formal#273| state) #b1 #b0) (|kpe01_formal#258| next_state)) ; $procdff$5821 \past_halt
+  (= (ite (|kpe01_formal#73| state) #b1 #b0) (|kpe01_formal#76| next_state)) ; $procdff$5822 \past_rst
+  (= #b1 (|kpe01_formal#74| next_state)) ; $procdff$5828 \f_past_valid
+  (= (|kpe01_formal#276| state) (|kpe01_formal#72| next_state)) ; $procdff$5829 \rst_cnt
+  (= (|kpe01_formal#318| state) (|kpe01_formal#70| next_state)) ; $flatten/dut.$procdff$5849 $auto$async2sync.cc:253:execute$6185
+  (= (|kpe01_formal#369| state) (|kpe01_formal#69| next_state)) ; $flatten/dut.$procdff$5854 $auto$async2sync.cc:253:execute$6187
+  (= (|kpe01_formal#390| state) (|kpe01_formal#68| next_state)) ; $flatten/dut.$procdff$5859 $auto$async2sync.cc:253:execute$6189
+  (= (|kpe01_formal#434| state) (|kpe01_formal#67| next_state)) ; $flatten/dut.$procdff$5864 $auto$async2sync.cc:253:execute$6191
+  (= (|kpe01_formal#455| state) (|kpe01_formal#66| next_state)) ; $flatten/dut.$procdff$5869 $auto$async2sync.cc:253:execute$6193
+  (= (|kpe01_formal#459| state) (|kpe01_formal#65| next_state)) ; $flatten/dut.$procdff$5874 $auto$async2sync.cc:253:execute$6195
+  (= (|kpe01_formal#469| state) (|kpe01_formal#64| next_state)) ; $flatten/dut.$procdff$5879 $auto$async2sync.cc:253:execute$6197
+  (= (|kpe01_formal#480| state) (|kpe01_formal#63| next_state)) ; $flatten/dut.$procdff$5884 $auto$async2sync.cc:253:execute$6199
+  (= (|kpe01_formal#486| state) (|kpe01_formal#62| next_state)) ; $flatten/dut.$procdff$5889 $auto$async2sync.cc:253:execute$6201
+  (= (|kpe01_formal#492| state) (|kpe01_formal#61| next_state)) ; $flatten/dut.$procdff$5894 $auto$async2sync.cc:253:execute$6203
+  (= (|kpe01_formal#498| state) (|kpe01_formal#60| next_state)) ; $flatten/dut.$procdff$5899 $auto$async2sync.cc:253:execute$6205
+  (= (|kpe01_formal#507| state) (|kpe01_formal#59| next_state)) ; $flatten/dut.$procdff$5904 $auto$async2sync.cc:253:execute$6207
+  (= (|kpe01_formal#531| state) (|kpe01_formal#58| next_state)) ; $flatten/dut.$procdff$5914 $auto$async2sync.cc:253:execute$6209
+  (= (|kpe01_formal#552| state) (|kpe01_formal#57| next_state)) ; $flatten/dut.$procdff$5919 $auto$async2sync.cc:253:execute$6211
+  (= (|kpe01_formal#573| state) (|kpe01_formal#56| next_state)) ; $flatten/dut.$procdff$5924 $auto$async2sync.cc:253:execute$6213
+  (= (|kpe01_formal#594| state) (|kpe01_formal#55| next_state)) ; $flatten/dut.$procdff$5929 $auto$async2sync.cc:253:execute$6215
+  (= (|kpe01_formal#615| state) (|kpe01_formal#54| next_state)) ; $flatten/dut.$procdff$5934 $auto$async2sync.cc:253:execute$6217
+  (= (|kpe01_formal#636| state) (|kpe01_formal#53| next_state)) ; $flatten/dut.$procdff$5939 $auto$async2sync.cc:253:execute$6219
+  (= (|kpe01_formal#657| state) (|kpe01_formal#52| next_state)) ; $flatten/dut.$procdff$5944 $auto$async2sync.cc:253:execute$6221
+  (= (|kpe01_formal#678| state) (|kpe01_formal#51| next_state)) ; $flatten/dut.$procdff$5949 $auto$async2sync.cc:253:execute$6223
+  (= (|kpe01_formal#685| state) (|kpe01_formal#50| next_state)) ; $flatten/dut.$procdff$5954 $auto$async2sync.cc:253:execute$6225
+  (= (|kpe01_formal#692| state) (|kpe01_formal#49| next_state)) ; $flatten/dut.$procdff$5959 $auto$async2sync.cc:253:execute$6227
+  (= (|kpe01_formal#699| state) (|kpe01_formal#48| next_state)) ; $flatten/dut.$procdff$5964 $auto$async2sync.cc:253:execute$6229
+  (= (|kpe01_formal#706| state) (|kpe01_formal#47| next_state)) ; $flatten/dut.$procdff$5969 $auto$async2sync.cc:253:execute$6231
+  (= (|kpe01_formal#713| state) (|kpe01_formal#46| next_state)) ; $flatten/dut.$procdff$5974 $auto$async2sync.cc:253:execute$6233
+  (= (|kpe01_formal#720| state) (|kpe01_formal#45| next_state)) ; $flatten/dut.$procdff$5979 $auto$async2sync.cc:253:execute$6235
+  (= (|kpe01_formal#727| state) (|kpe01_formal#44| next_state)) ; $flatten/dut.$procdff$5984 $auto$async2sync.cc:253:execute$6237
+  (= (|kpe01_formal#734| state) (|kpe01_formal#43| next_state)) ; $flatten/dut.$procdff$5989 $auto$async2sync.cc:253:execute$6239
+  (= (|kpe01_formal#735| state) (|kpe01_formal#42| next_state)) ; $flatten/dut.$procdff$6129 $auto$async2sync.cc:253:execute$6241
+  (= (|kpe01_formal#736| state) (|kpe01_formal#41| next_state)) ; $flatten/dut.$procdff$6134 $auto$async2sync.cc:253:execute$6243
+  (= (|kpe01_formal#737| state) (|kpe01_formal#40| next_state)) ; $flatten/dut.$procdff$6139 $auto$async2sync.cc:253:execute$6245
+  (= (|kpe01_formal#738| state) (|kpe01_formal#39| next_state)) ; $flatten/dut.$procdff$6144 $auto$async2sync.cc:253:execute$6247
+  (= (|kpe01_formal#739| state) (|kpe01_formal#38| next_state)) ; $flatten/dut.$procdff$6149 $auto$async2sync.cc:253:execute$6249
+  (= (|kpe01_formal#740| state) (|kpe01_formal#37| next_state)) ; $flatten/dut.$procdff$6154 $auto$async2sync.cc:253:execute$6251
+  (= (ite (|kpe01_formal#745| state) #b1 #b0) (|kpe01_formal#36| next_state)) ; $auto$async2sync.cc:118:execute$6270 $auto$async2sync.cc:116:execute$6269
+  (= (|kpe01_formal#78| state) (|kpe01_formal#35| next_state)) ; $auto$async2sync.cc:110:execute$6273 $auto$async2sync.cc:107:execute$6271
+  (= (ite (|kpe01_formal#749| state) #b1 #b0) (|kpe01_formal#34| next_state)) ; $auto$async2sync.cc:118:execute$6282 $auto$async2sync.cc:116:execute$6281
+  (= (ite (|kpe01_formal#752| state) #b1 #b0) (|kpe01_formal#32| next_state)) ; $auto$async2sync.cc:118:execute$6276 $auto$async2sync.cc:116:execute$6275
+  (= (ite (|kpe01_formal#754| state) #b1 #b0) (|kpe01_formal#31| next_state)) ; $auto$async2sync.cc:118:execute$6264 $auto$async2sync.cc:116:execute$6263
+  (= (|kpe01_formal#102#1| state) (|kpe01_formal#102#0| next_state)) ; dut.g_ff_store.u_progmem.mem
 )) ; end of module kpe01_formal
 ; yosys-smt2-topmod kpe01_formal
 ; end of yosys output

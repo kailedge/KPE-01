@@ -25,15 +25,14 @@ Successfully finished Verilog frontend.
 4. Executing Verilog-2005 frontend: kpe01_core.sv
 Parsing formal SystemVerilog input from `kpe01_core.sv' to AST representation.
 Generating RTLIL representation for module `\kpe01_core'.
-Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:242
-Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:241
+Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:247
+Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:246
 Successfully finished Verilog frontend.
 
 5. Executing Verilog-2005 frontend: kpe01_core_formal.sv
 Parsing formal SystemVerilog input from `kpe01_core_formal.sv' to AST representation.
 Generating RTLIL representation for module `\kpe01_formal'.
-kpe01_core_formal.sv:112: Warning: Identifier `\halted' is implicitly declared.
-kpe01_core_formal.sv:112: Warning: Identifier `\error' is implicitly declared.
+kpe01_core_formal.sv:114: Warning: Identifier `\S_STOP' is implicitly declared.
 Successfully finished Verilog frontend.
 
 6. Executing PREP pass.
@@ -57,8 +56,8 @@ Parameter \PROGRAM_DEPTH = 128
 6.1.3. Executing AST frontend in derive mode using pre-parsed AST for module `\kpe01_core'.
 Parameter \PROGRAM_DEPTH = 128
 Generating RTLIL representation for module `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000'.
-Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:242
-Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:241
+Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:247
+Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:246
 
 6.1.4. Analyzing design hierarchy..
 Top module:  \kpe01_formal
@@ -88,78 +87,83 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 6.2. Executing PROC pass (convert processes to netlists).
 
 6.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
-Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
 Cleaned up 1 empty switch.
 
 6.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
-Removed 1 dead cases from process $kpe01_core.sv:222$proc$903 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 1 switch rules as full_case in process $kpe01_core.sv:222$proc$903 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Removed 1 dead cases from process $kpe01_core.sv:221$proc$900 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 1 switch rules as full_case in process $kpe01_core.sv:221$proc$900 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Removed 4 dead cases from process $kpe01_core.sv:233$proc$546 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 36 switch rules as full_case in process $kpe01_core.sv:233$proc$546 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 3 switch rules as full_case in process $kpe01_core.sv:203$proc$518 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 1 switch rules as full_case in process $kpe01_core.sv:181$proc$512 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
-Marked 1 switch rules as full_case in process $kpe01_progmem_ff.sv:18$proc$475 in module $paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.
+Removed 1 dead cases from process $kpe01_core.sv:227$proc$911 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 1 switch rules as full_case in process $kpe01_core.sv:227$proc$911 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Removed 1 dead cases from process $kpe01_core.sv:226$proc$908 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 1 switch rules as full_case in process $kpe01_core.sv:226$proc$908 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Removed 4 dead cases from process $kpe01_core.sv:238$proc$554 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 36 switch rules as full_case in process $kpe01_core.sv:238$proc$554 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 3 switch rules as full_case in process $kpe01_core.sv:208$proc$526 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 1 switch rules as full_case in process $kpe01_core.sv:186$proc$520 in module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
+Marked 1 switch rules as full_case in process $kpe01_progmem_ff.sv:18$proc$483 in module $paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.
 Marked 1 switch rules as full_case in process $kpe01_alu.sv:9$proc$1 in module kpe01_alu.
 Removed a total of 6 dead cases.
 
 6.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
 Removed 6 redundant assignments.
-Promoted 52 assignments to connections.
+Promoted 58 assignments to connections.
 
 6.2.4. Executing PROC_INIT pass (extract init attributes).
-Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:80$proc$473'.
+Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:91$proc$481'.
   Set init value: \past_halt = 1'0
   Set init value: \past_rst = 1'0
   Set init value: \past_start = 1'0
   Set init value: \past_runoff = 1'0
-Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:76$proc$472'.
+  Set init value: \past2_rst = 1'0
+  Set init value: \past_valid_words = 8'00000000
+  Set init value: \past_state = 3'000
+Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:87$proc$480'.
   Set init value: \f_past_valid = 1'0
-Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:27$proc$471'.
+Found init rule in `\kpe01_formal.$kpe01_core_formal.sv:27$proc$479'.
   Set init value: \rst_cnt = 2'00
 
 6.2.5. Executing PROC_ARST pass (detect async resets in processes).
-Found async reset \rst_n in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-Found async reset \rst_n in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Found async reset \rst_n in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
+Found async reset \rst_n in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
 
 6.2.6. Executing PROC_ROM pass (convert switches to ROMs).
 Converted 0 switches.
-<suppressed ~46 debug messages>
+<suppressed ~48 debug messages>
 
 6.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:80$proc$473'.
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:76$proc$472'.
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:27$proc$471'.
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:95$proc$453'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:91$proc$481'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:87$proc$480'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:27$proc$479'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:119$proc$461'.
      1/4: \a_error_implies_halted_EN
      2/4: \a_halt_sticky_EN
      3/4: \a_runoff_halts_EN
      4/4: \a_no_exec_outside_image_EN
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:77$proc$447'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:112$proc$453'.
+     1/1: $kpe01_core_formal.sv:115$assume$459_EN
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:88$proc$447'.
 Creating decoders for process `\kpe01_formal.$kpe01_core_formal.sv:29$proc$443'.
      1/1: $0\rst_cnt[1:0]
-Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:222$proc$903'.
-     1/1: $1$mem2reg_rd$\regs$kpe01_core.sv:222$490_DATA[7:0]$905
-Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:221$proc$900'.
-     1/1: $1$mem2reg_rd$\regs$kpe01_core.sv:221$489_DATA[7:0]$902
-Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:227$proc$911'.
+     1/1: $1$mem2reg_rd$\regs$kpe01_core.sv:227$498_DATA[7:0]$913
+Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:226$proc$908'.
+     1/1: $1$mem2reg_rd$\regs$kpe01_core.sv:226$497_DATA[7:0]$910
+Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
      1/240: $0\regs[7][7:0] [7:1]
-     2/240: $6$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$880
+     2/240: $6$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$888
      3/240: $0\regs[7][7:0] [0]
-     4/240: $6$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$870
-     5/240: $12$lookahead\bidir_oe$545[7:0]$854
-     6/240: $7$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$853
-     7/240: $11$lookahead\bidir_oe$545[7:0]$851
-     8/240: $6$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$848
-     9/240: $6$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$849
-    10/240: $6$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$850
+     4/240: $6$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$878
+     5/240: $12$lookahead\bidir_oe$553[7:0]$862
+     6/240: $7$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$861
+     7/240: $11$lookahead\bidir_oe$553[7:0]$859
+     8/240: $6$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$856
+     9/240: $6$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$857
+    10/240: $6$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$858
     11/240: $0\regs[6][7:0] [7:1]
-    12/240: $6$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$839
-    13/240: $7$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$834
-    14/240: $6$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$833
-    15/240: $6$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$832
+    12/240: $6$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$847
+    13/240: $7$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$842
+    14/240: $6$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$841
+    15/240: $6$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$840
     16/240: $0\regs[6][7:0] [0]
     17/240: $0\regs[5][7:0] [7:1]
     18/240: $0\regs[4][7:0] [7:1]
@@ -167,195 +171,195 @@ Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'000000000000
     20/240: $0\regs[2][7:0] [7:1]
     21/240: $0\regs[1][7:0] [7:1]
     22/240: $0\regs[0][7:0] [7:1]
-    23/240: $6$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$879
-    24/240: $6$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$838
-    25/240: $6$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$824
-    26/240: $10$lookahead\bidir_oe$545[7:0]$804
-    27/240: $10$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$802
-    28/240: $10$lookahead\bidir_out$544[7:0]$803
-    29/240: $10$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$801
-    30/240: $10$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$799
-    31/240: $9$lookahead\bidir_oe$545[7:0]$782
-    32/240: $9$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$776
-    33/240: $9$lookahead\bidir_out$544[7:0]$781
-    34/240: $9$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$775
-    35/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$780
-    36/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$779
-    37/240: $9$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$778
-    38/240: $9$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$777
-    39/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$773
-    40/240: $8$lookahead\bidir_oe$545[7:0]$772
-    41/240: $8$lookahead\bidir_out$544[7:0]$771
-    42/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$770
-    43/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$769
-    44/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$768
-    45/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$767
-    46/240: $8$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$766
-    47/240: $8$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$765
-    48/240: $8$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$764
-    49/240: $8$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$763
-    50/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$761
-    51/240: $7$lookahead\bidir_oe$545[7:0]$760
-    52/240: $7$lookahead\bidir_out$544[7:0]$759
-    53/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$758
-    54/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$757
-    55/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$756
-    56/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$755
-    57/240: $7$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$752
-    58/240: $7$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$751
-    59/240: $7$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$750
-    60/240: $7$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$749
-    61/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$754
-    62/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$753
-    63/240: $6$lookahead\pins_out$543[7:0]$737
-    64/240: $6$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$726
-    65/240: $6$lookahead\bidir_oe$545[7:0]$739
-    66/240: $6$lookahead\bidir_out$544[7:0]$738
-    67/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$736
-    68/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$735
-    69/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$734
-    70/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$733
-    71/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$732
-    72/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$731
-    73/240: $6$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$730
-    74/240: $6$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$729
-    75/240: $6$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$728
-    76/240: $6$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$727
-    77/240: $5$lookahead\bidir_oe$545[7:0]$720
-    78/240: $5$lookahead\bidir_out$544[7:0]$719
-    79/240: $5$lookahead\pins_out$543[7:0]$718
-    80/240: $5$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$717
-    81/240: $5$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$716
-    82/240: $5$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$715
-    83/240: $5$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$714
-    84/240: $5$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$713
-    85/240: $5$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$712
-    86/240: $5$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$711
-    87/240: $5$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$710
-    88/240: $5$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$709
-    89/240: $5$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$708
-    90/240: $5$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$707
-    91/240: $5$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$706
-    92/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$705
-    93/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$704
-    94/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$703
-    95/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$702
-    96/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$701
-    97/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$700
-    98/240: $5$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$699
-    99/240: $5$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$698
-   100/240: $5$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$697
-   101/240: $5$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$696
-   102/240: $5$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$695
-   103/240: $5$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$694
-   104/240: $4$lookahead\bidir_oe$545[7:0]$692
-   105/240: $4$lookahead\bidir_out$544[7:0]$691
-   106/240: $4$lookahead\pins_out$543[7:0]$690
-   107/240: $4$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$689
-   108/240: $4$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$688
-   109/240: $4$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$687
-   110/240: $4$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$686
-   111/240: $4$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$685
-   112/240: $4$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$684
-   113/240: $4$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$683
-   114/240: $4$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$682
-   115/240: $4$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$681
-   116/240: $4$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$680
-   117/240: $4$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$679
-   118/240: $4$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$678
-   119/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$677
-   120/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$676
-   121/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$675
-   122/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$674
-   123/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$673
-   124/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$672
-   125/240: $4$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$671
-   126/240: $4$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$670
-   127/240: $4$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$669
-   128/240: $4$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$668
-   129/240: $4$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$667
-   130/240: $4$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$666
-   131/240: $3$lookahead\bidir_oe$545[7:0]$659
-   132/240: $3$lookahead\bidir_out$544[7:0]$658
-   133/240: $3$lookahead\pins_out$543[7:0]$657
-   134/240: $3$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$656
-   135/240: $3$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$655
-   136/240: $3$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$654
-   137/240: $3$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$653
-   138/240: $3$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$652
-   139/240: $3$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$651
-   140/240: $3$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$650
-   141/240: $3$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$649
-   142/240: $3$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$648
-   143/240: $3$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$647
-   144/240: $3$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$646
-   145/240: $3$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$645
-   146/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$644
-   147/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$643
-   148/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$642
-   149/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$641
-   150/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$640
-   151/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$639
-   152/240: $3$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$638
-   153/240: $3$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$637
-   154/240: $3$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$636
-   155/240: $3$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$635
-   156/240: $3$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$634
-   157/240: $3$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$633
-   158/240: $2$lookahead\bidir_oe$545[7:0]$628
-   159/240: $2$lookahead\bidir_out$544[7:0]$627
-   160/240: $2$lookahead\pins_out$543[7:0]$626
-   161/240: $2$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$625
-   162/240: $2$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$624
-   163/240: $2$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$623
-   164/240: $2$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$622
-   165/240: $2$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$621
-   166/240: $2$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$620
-   167/240: $2$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$619
-   168/240: $2$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$618
-   169/240: $2$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$617
-   170/240: $2$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$616
-   171/240: $2$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$615
-   172/240: $2$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$614
-   173/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$613
-   174/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$612
-   175/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$611
-   176/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$610
-   177/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$609
-   178/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$608
-   179/240: $2$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$607
-   180/240: $2$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$606
-   181/240: $2$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$605
-   182/240: $2$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$604
-   183/240: $2$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$603
-   184/240: $2$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$602
-   185/240: $1$lookahead\bidir_oe$545[7:0]$601
-   186/240: $1$lookahead\bidir_out$544[7:0]$600
-   187/240: $1$lookahead\pins_out$543[7:0]$599
-   188/240: $1$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA[7:0]$598
-   189/240: $1$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR[2:0]$597
-   190/240: $1$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA[7:0]$596
-   191/240: $1$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$595
-   192/240: $1$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA[1:0]$594
-   193/240: $1$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR[2:0]$593
-   194/240: $1$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA[7:0]$592
-   195/240: $1$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR[2:0]$591
-   196/240: $1$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA[7:0]$590
-   197/240: $1$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR[2:0]$589
-   198/240: $1$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA[7:0]$588
-   199/240: $1$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$587
-   200/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA[1:0]$586
-   201/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR[2:0]$585
-   202/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA[1:0]$584
-   203/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR[2:0]$583
-   204/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA[1:0]$582
-   205/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR[2:0]$581
-   206/240: $1$bitselwrite$pos$kpe01_core.sv:394$488[2:0]$580
-   207/240: $1$bitselwrite$pos$kpe01_core.sv:319$487[2:0]$579
-   208/240: $1$bitselwrite$pos$kpe01_core.sv:318$486[2:0]$578
-   209/240: $1$bitselwrite$pos$kpe01_core.sv:315$485[2:0]$577
-   210/240: $1$bitselwrite$pos$kpe01_core.sv:314$484[2:0]$576
-   211/240: $1$bitselwrite$pos$kpe01_core.sv:308$483[2:0]$575
+    23/240: $6$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$887
+    24/240: $6$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$846
+    25/240: $6$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$832
+    26/240: $10$lookahead\bidir_oe$553[7:0]$812
+    27/240: $10$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$810
+    28/240: $10$lookahead\bidir_out$552[7:0]$811
+    29/240: $10$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$809
+    30/240: $10$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$807
+    31/240: $9$lookahead\bidir_oe$553[7:0]$790
+    32/240: $9$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$784
+    33/240: $9$lookahead\bidir_out$552[7:0]$789
+    34/240: $9$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$783
+    35/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$788
+    36/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$787
+    37/240: $9$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$786
+    38/240: $9$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$785
+    39/240: $9$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$781
+    40/240: $8$lookahead\bidir_oe$553[7:0]$780
+    41/240: $8$lookahead\bidir_out$552[7:0]$779
+    42/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$778
+    43/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$777
+    44/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$776
+    45/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$775
+    46/240: $8$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$774
+    47/240: $8$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$773
+    48/240: $8$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$772
+    49/240: $8$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$771
+    50/240: $8$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$769
+    51/240: $7$lookahead\bidir_oe$553[7:0]$768
+    52/240: $7$lookahead\bidir_out$552[7:0]$767
+    53/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$766
+    54/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$765
+    55/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$764
+    56/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$763
+    57/240: $7$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$760
+    58/240: $7$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$759
+    59/240: $7$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$758
+    60/240: $7$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$757
+    61/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$762
+    62/240: $7$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$761
+    63/240: $6$lookahead\pins_out$551[7:0]$745
+    64/240: $6$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$734
+    65/240: $6$lookahead\bidir_oe$553[7:0]$747
+    66/240: $6$lookahead\bidir_out$552[7:0]$746
+    67/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$744
+    68/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$743
+    69/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$742
+    70/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$741
+    71/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$740
+    72/240: $6$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$739
+    73/240: $6$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$738
+    74/240: $6$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$737
+    75/240: $6$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$736
+    76/240: $6$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$735
+    77/240: $5$lookahead\bidir_oe$553[7:0]$728
+    78/240: $5$lookahead\bidir_out$552[7:0]$727
+    79/240: $5$lookahead\pins_out$551[7:0]$726
+    80/240: $5$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$725
+    81/240: $5$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$724
+    82/240: $5$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$723
+    83/240: $5$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$722
+    84/240: $5$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$721
+    85/240: $5$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$720
+    86/240: $5$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$719
+    87/240: $5$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$718
+    88/240: $5$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$717
+    89/240: $5$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$716
+    90/240: $5$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$715
+    91/240: $5$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$714
+    92/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$713
+    93/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$712
+    94/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$711
+    95/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$710
+    96/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$709
+    97/240: $5$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$708
+    98/240: $5$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$707
+    99/240: $5$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$706
+   100/240: $5$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$705
+   101/240: $5$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$704
+   102/240: $5$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$703
+   103/240: $5$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$702
+   104/240: $4$lookahead\bidir_oe$553[7:0]$700
+   105/240: $4$lookahead\bidir_out$552[7:0]$699
+   106/240: $4$lookahead\pins_out$551[7:0]$698
+   107/240: $4$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$697
+   108/240: $4$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$696
+   109/240: $4$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$695
+   110/240: $4$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$694
+   111/240: $4$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$693
+   112/240: $4$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$692
+   113/240: $4$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$691
+   114/240: $4$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$690
+   115/240: $4$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$689
+   116/240: $4$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$688
+   117/240: $4$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$687
+   118/240: $4$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$686
+   119/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$685
+   120/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$684
+   121/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$683
+   122/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$682
+   123/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$681
+   124/240: $4$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$680
+   125/240: $4$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$679
+   126/240: $4$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$678
+   127/240: $4$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$677
+   128/240: $4$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$676
+   129/240: $4$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$675
+   130/240: $4$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$674
+   131/240: $3$lookahead\bidir_oe$553[7:0]$667
+   132/240: $3$lookahead\bidir_out$552[7:0]$666
+   133/240: $3$lookahead\pins_out$551[7:0]$665
+   134/240: $3$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$664
+   135/240: $3$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$663
+   136/240: $3$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$662
+   137/240: $3$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$661
+   138/240: $3$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$660
+   139/240: $3$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$659
+   140/240: $3$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$658
+   141/240: $3$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$657
+   142/240: $3$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$656
+   143/240: $3$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$655
+   144/240: $3$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$654
+   145/240: $3$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$653
+   146/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$652
+   147/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$651
+   148/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$650
+   149/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$649
+   150/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$648
+   151/240: $3$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$647
+   152/240: $3$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$646
+   153/240: $3$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$645
+   154/240: $3$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$644
+   155/240: $3$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$643
+   156/240: $3$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$642
+   157/240: $3$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$641
+   158/240: $2$lookahead\bidir_oe$553[7:0]$636
+   159/240: $2$lookahead\bidir_out$552[7:0]$635
+   160/240: $2$lookahead\pins_out$551[7:0]$634
+   161/240: $2$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$633
+   162/240: $2$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$632
+   163/240: $2$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$631
+   164/240: $2$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$630
+   165/240: $2$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$629
+   166/240: $2$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$628
+   167/240: $2$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$627
+   168/240: $2$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$626
+   169/240: $2$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$625
+   170/240: $2$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$624
+   171/240: $2$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$623
+   172/240: $2$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$622
+   173/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$621
+   174/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$620
+   175/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$619
+   176/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$618
+   177/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$617
+   178/240: $2$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$616
+   179/240: $2$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$615
+   180/240: $2$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$614
+   181/240: $2$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$613
+   182/240: $2$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$612
+   183/240: $2$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$611
+   184/240: $2$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$610
+   185/240: $1$lookahead\bidir_oe$553[7:0]$609
+   186/240: $1$lookahead\bidir_out$552[7:0]$608
+   187/240: $1$lookahead\pins_out$551[7:0]$607
+   188/240: $1$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA[7:0]$606
+   189/240: $1$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR[2:0]$605
+   190/240: $1$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA[7:0]$604
+   191/240: $1$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$603
+   192/240: $1$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA[1:0]$602
+   193/240: $1$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR[2:0]$601
+   194/240: $1$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA[7:0]$600
+   195/240: $1$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR[2:0]$599
+   196/240: $1$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA[7:0]$598
+   197/240: $1$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR[2:0]$597
+   198/240: $1$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA[7:0]$596
+   199/240: $1$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$595
+   200/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA[1:0]$594
+   201/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR[2:0]$593
+   202/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA[1:0]$592
+   203/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR[2:0]$591
+   204/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA[1:0]$590
+   205/240: $1$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR[2:0]$589
+   206/240: $1$bitselwrite$pos$kpe01_core.sv:399$496[2:0]$588
+   207/240: $1$bitselwrite$pos$kpe01_core.sv:324$495[2:0]$587
+   208/240: $1$bitselwrite$pos$kpe01_core.sv:323$494[2:0]$586
+   209/240: $1$bitselwrite$pos$kpe01_core.sv:320$493[2:0]$585
+   210/240: $1$bitselwrite$pos$kpe01_core.sv:319$492[2:0]$584
+   211/240: $1$bitselwrite$pos$kpe01_core.sv:313$491[2:0]$583
    212/240: $1\k[31:0]
    213/240: $0\bidir_mode[7][1:0]
    214/240: $0\bidir_mode[6][1:0]
@@ -371,8 +375,8 @@ Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'000000000000
    224/240: $0\regs[2][7:0] [0]
    225/240: $0\regs[1][7:0] [0]
    226/240: $0\regs[0][7:0] [0]
-   227/240: $6$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR[2:0]$869
-   228/240: $6$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR[2:0]$823
+   227/240: $6$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR[2:0]$877
+   228/240: $6$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR[2:0]$831
    229/240: $0\wd_count[15:0]
    230/240: $0\wd_limit[15:0]
    231/240: $0\edge_rising_latched[0:0]
@@ -385,211 +389,219 @@ Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'000000000000
    238/240: $0\error[0:0]
    239/240: $0\halted[0:0]
    240/240: $0\z_flag[0:0]
-Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
+Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
      1/4: $2\edge_seen[0:0]
      2/4: $1\edge_seen[0:0]
      3/4: $1\previous_inputs[7:0]
      4/4: $1\selected_inputs[7:0]
-Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating decoders for process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
      1/6: $0\bidir_prev[7:0]
      2/6: $0\bidir_sync2[7:0]
      3/6: $0\bidir_sync1[7:0]
      4/6: $0\pins_prev[7:0]
      5/6: $0\pins_sync2[7:0]
      6/6: $0\pins_sync1[7:0]
-Creating decoders for process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
-     1/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$481
-     2/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$474_DATA[31:0]$480
-     3/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$474_ADDR[6:0]$479
+Creating decoders for process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
+     1/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$489
+     2/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$482_DATA[31:0]$488
+     3/3: $1$memwr$\mem$kpe01_progmem_ff.sv:19$482_ADDR[6:0]$487
 Creating decoders for process `\kpe01_alu.$kpe01_alu.sv:9$proc$1'.
      1/2: $1\y[7:0]
      2/2: $1\legal[0:0]
 
 6.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
-No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:222$490_DATA' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:222$proc$903'.
-No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:221$489_DATA' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:221$proc$900'.
-No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\selected_inputs' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
-No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\previous_inputs' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
-No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_seen' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
+No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:227$498_DATA' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:227$proc$911'.
+No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:226$497_DATA' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:226$proc$908'.
+No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\selected_inputs' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
+No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\previous_inputs' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
+No latch inferred for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_seen' from process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
 No latch inferred for signal `\kpe01_alu.\y' from process `\kpe01_alu.$kpe01_alu.sv:9$proc$1'.
 No latch inferred for signal `\kpe01_alu.\legal' from process `\kpe01_alu.$kpe01_alu.sv:9$proc$1'.
 
 6.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
-Creating register for signal `\kpe01_formal.\past_halt' using process `\kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-  created $dff cell `$procdff$5809' with positive edge clock.
-Creating register for signal `\kpe01_formal.\past_rst' using process `\kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-  created $dff cell `$procdff$5810' with positive edge clock.
-Creating register for signal `\kpe01_formal.\past_start' using process `\kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-  created $dff cell `$procdff$5811' with positive edge clock.
-Creating register for signal `\kpe01_formal.\past_runoff' using process `\kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-  created $dff cell `$procdff$5812' with positive edge clock.
-Creating register for signal `\kpe01_formal.\f_past_valid' using process `\kpe01_formal.$kpe01_core_formal.sv:77$proc$447'.
-  created $dff cell `$procdff$5813' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_halt' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5821' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_rst' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5822' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_start' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5823' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_runoff' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5824' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past2_rst' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5825' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_valid_words' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5826' with positive edge clock.
+Creating register for signal `\kpe01_formal.\past_state' using process `\kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+  created $dff cell `$procdff$5827' with positive edge clock.
+Creating register for signal `\kpe01_formal.\f_past_valid' using process `\kpe01_formal.$kpe01_core_formal.sv:88$proc$447'.
+  created $dff cell `$procdff$5828' with positive edge clock.
 Creating register for signal `\kpe01_formal.\rst_cnt' using process `\kpe01_formal.$kpe01_core_formal.sv:29$proc$443'.
-  created $dff cell `$procdff$5814' with positive edge clock.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_out' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-  created $adff cell `$procdff$5819' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_out' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-  created $adff cell `$procdff$5824' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_oe' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-  created $adff cell `$procdff$5829' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\z_flag' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+  created $dff cell `$procdff$5829' with positive edge clock.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_out' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5834' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\halted' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_out' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5839' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\error' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_oe' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5844' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\state' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\z_flag' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5849' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pc' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\halted' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5854' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\valid_words_q' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\error' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5859' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wait_count' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\state' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5864' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_timeout' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pc' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5869' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_pin_latched' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\valid_words_q' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5874' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_rising_latched' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wait_count' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5879' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wd_limit' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_timeout' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5884' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wd_count' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_pin_latched' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5889' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\k' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\edge_rising_latched' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5894' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[0]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wd_limit' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5899' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[1]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\wd_count' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5904' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[2]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\k' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5909' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[3]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[0]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5914' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[4]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[1]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5919' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[5]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[2]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5924' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[6]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[3]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5929' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[7]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[4]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5934' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[0]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[5]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5939' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[1]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[6]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5944' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[2]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\regs[7]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5949' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[3]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[0]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5954' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[4]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[1]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5959' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[5]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[2]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5964' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[6]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[3]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5969' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[7]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[4]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5974' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:308$483' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[5]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5979' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:314$484' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[6]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5984' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:315$485' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_mode[7]' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5989' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:318$486' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:313$491' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5994' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:319$487' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:319$492' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$5999' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:394$488' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:320$493' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6004' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:323$494' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6009' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:311$491_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:324$495' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6014' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$bitselwrite$pos$kpe01_core.sv:399$496' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6019' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:313$492_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6024' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:316$499_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6029' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:317$493_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6034' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:329$494_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:318$500_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6039' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:329$494_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6044' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:348$495_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\bidir_mode$kpe01_core.sv:322$501_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6049' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:348$495_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:334$502_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6054' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:361$496_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:334$502_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6059' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:361$496_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:353$503_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6064' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_rd$\regs$kpe01_core.sv:353$503_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6069' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\bidir_mode$kpe01_core.sv:393$497_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:366$504_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6074' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:407$498_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:366$504_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6079' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:407$498_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6084' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:418$499_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\bidir_mode$kpe01_core.sv:398$505_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6089' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:418$499_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:412$506_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6094' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\pins_out$543' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:412$506_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6099' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\bidir_out$544' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:423$507_ADDR' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6104' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\bidir_oe$545' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$mem2reg_wr$\regs$kpe01_core.sv:423$507_DATA' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6109' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_sync1' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\pins_out$551' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6114' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_sync2' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\bidir_out$552' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6119' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_prev' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$lookahead\bidir_oe$553' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
   created $adff cell `$procdff$6124' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_sync1' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_sync1' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
   created $adff cell `$procdff$6129' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_sync2' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_sync2' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
   created $adff cell `$procdff$6134' with positive edge clock and positive level reset.
-Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_prev' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\pins_prev' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
   created $adff cell `$procdff$6139' with positive edge clock and positive level reset.
-Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$474_ADDR' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
-  created $dff cell `$procdff$6140' with positive edge clock.
-Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$474_DATA' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
-  created $dff cell `$procdff$6141' with positive edge clock.
-Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
-  created $dff cell `$procdff$6142' with positive edge clock.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_sync1' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
+  created $adff cell `$procdff$6144' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_sync2' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
+  created $adff cell `$procdff$6149' with positive edge clock and positive level reset.
+Creating register for signal `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.\bidir_prev' using process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
+  created $adff cell `$procdff$6154' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$482_ADDR' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
+  created $dff cell `$procdff$6155' with positive edge clock.
+Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$482_DATA' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
+  created $dff cell `$procdff$6156' with positive edge clock.
+Creating register for signal `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN' using process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
+  created $dff cell `$procdff$6157' with positive edge clock.
 
 6.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
 
 6.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:80$proc$473'.
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:76$proc$472'.
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:27$proc$471'.
-Found and cleaned up 1 empty switch in `\kpe01_formal.$kpe01_core_formal.sv:95$proc$453'.
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:95$proc$453'.
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:86$proc$448'.
-Removing empty process `kpe01_formal.$kpe01_core_formal.sv:77$proc$447'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:91$proc$481'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:87$proc$480'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:27$proc$479'.
+Found and cleaned up 1 empty switch in `\kpe01_formal.$kpe01_core_formal.sv:119$proc$461'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:119$proc$461'.
+Found and cleaned up 2 empty switches in `\kpe01_formal.$kpe01_core_formal.sv:112$proc$453'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:112$proc$453'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:100$proc$448'.
+Removing empty process `kpe01_formal.$kpe01_core_formal.sv:88$proc$447'.
 Found and cleaned up 1 empty switch in `\kpe01_formal.$kpe01_core_formal.sv:29$proc$443'.
 Removing empty process `kpe01_formal.$kpe01_core_formal.sv:29$proc$443'.
-Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:222$proc$903'.
-Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:222$proc$903'.
-Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:221$proc$900'.
-Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:221$proc$900'.
-Found and cleaned up 37 empty switches in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:233$proc$546'.
-Found and cleaned up 3 empty switches in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
-Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:203$proc$518'.
-Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:181$proc$512'.
-Found and cleaned up 1 empty switch in `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
-Removing empty process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$475'.
+Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:227$proc$911'.
+Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:227$proc$911'.
+Found and cleaned up 1 empty switch in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:226$proc$908'.
+Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:226$proc$908'.
+Found and cleaned up 37 empty switches in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
+Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:238$proc$554'.
+Found and cleaned up 3 empty switches in `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
+Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:208$proc$526'.
+Removing empty process `$paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.$kpe01_core.sv:186$proc$520'.
+Found and cleaned up 1 empty switch in `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
+Removing empty process `$paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff.$kpe01_progmem_ff.sv:18$proc$483'.
 Found and cleaned up 1 empty switch in `\kpe01_alu.$kpe01_alu.sv:9$proc$1'.
 Removing empty process `kpe01_alu.$kpe01_alu.sv:9$proc$1'.
-Cleaned up 46 empty switches.
+Cleaned up 48 empty switches.
 
 6.2.12. Executing OPT_EXPR pass (perform const folding).
 Optimizing module kpe01_formal.
@@ -641,7 +653,6 @@ Warning: Wire kpe01_formal.\prog_wdata [3] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [2] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [1] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [0] is used but has no driver.
-Warning: Wire kpe01_formal.\prog_valid_words [7] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_rsel is used but has no driver.
 Warning: Wire kpe01_formal.\prog_raddr [6] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_raddr [5] is used but has no driver.
@@ -666,6 +677,9 @@ Warning: Wire kpe01_formal.\bidir_in [3] is used but has no driver.
 Warning: Wire kpe01_formal.\bidir_in [2] is used but has no driver.
 Warning: Wire kpe01_formal.\bidir_in [1] is used but has no driver.
 Warning: Wire kpe01_formal.\bidir_in [0] is used but has no driver.
+Warning: Wire kpe01_formal.\S_STOP is used but has no driver.
+Warning: Wire kpe01_formal.\prog_start is used but has no driver.
+Warning: Wire kpe01_formal.\prog_valid_words [7] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [6] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [5] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [4] is used but has no driver.
@@ -673,13 +687,10 @@ Warning: Wire kpe01_formal.\prog_valid_words [3] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [2] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [1] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_valid_words [0] is used but has no driver.
-Warning: Wire kpe01_formal.\error is used but has no driver.
-Warning: Wire kpe01_formal.\halted is used but has no driver.
-Warning: Wire kpe01_formal.\prog_start is used but has no driver.
 Checking module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000...
 Checking module $paramod$ce43f36a2df3688dc65eb6e639ceafc84911b7db\kpe01_progmem_ff...
 Checking module kpe01_alu...
-Found and reported 75 problems.
+Found and reported 74 problems.
 
 6.4. Executing FLATTEN pass (flatten design).
 Deleting now unused module $paramod\kpe01_core\PROGRAM_DEPTH=32'00000000000000000000000010000000.
@@ -694,8 +705,7 @@ Optimizing module kpe01_formal.
 
 6.7. Executing CHECK pass (checking for obvious problems).
 Checking module kpe01_formal...
-Warning: Wire kpe01_formal.\error is used but has no driver.
-Warning: Wire kpe01_formal.\halted is used but has no driver.
+Warning: Wire kpe01_formal.\S_STOP is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [31] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [30] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_wdata [29] is used but has no driver.
@@ -769,12 +779,12 @@ Warning: Wire kpe01_formal.\prog_raddr [1] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_raddr [0] is used but has no driver.
 Warning: Wire kpe01_formal.\prog_rsel is used but has no driver.
 Warning: Wire kpe01_formal.\prog_we is used but has no driver.
-Found and reported 75 problems.
+Found and reported 74 problems.
 
 6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \kpe01_formal..
-Removed 1113 unused cells and 2231 unused wires.
-<suppressed ~1125 debug messages>
+Removed 1028 unused cells and 2157 unused wires.
+<suppressed ~1039 debug messages>
 
 6.9. Executing OPT pass (performing simple optimizations).
 
@@ -783,50 +793,54 @@ Optimizing module kpe01_formal.
 
 6.9.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\kpe01_formal'.
-Computing hashes of 836 cells of `\kpe01_formal'.
+Computing hashes of 933 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-Computing hashes of 568 cells of `\kpe01_formal'.
+Computing hashes of 623 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-Computing hashes of 564 cells of `\kpe01_formal'.
+Computing hashes of 616 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-Computing hashes of 563 cells of `\kpe01_formal'.
+Computing hashes of 615 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-<suppressed ~819 debug messages>
-Removed a total of 273 cells.
+<suppressed ~954 debug messages>
+Removed a total of 318 cells.
 
 6.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
 Running muxtree optimizer on module \kpe01_formal..
   Creating internal representation of mux trees.
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
-    dead port 2/2 on $mux $flatten\dut.$procmux$5771.
+    dead port 2/2 on $mux $flatten\dut.$procmux$5783.
 Removed 1 multiplexer ports.
-<suppressed ~451 debug messages>
+<suppressed ~496 debug messages>
 
 6.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \kpe01_formal.
-    New ctrl vector for $pmux cell $flatten\dut.$procmux$5408: { $flatten\dut.$procmux$5252_CMP $flatten\dut.$procmux$1559_CMP $flatten\dut.$procmux$1571_CMP $flatten\dut.$procmux$4653_CMP $flatten\dut.$procmux$5295_CMP $flatten\dut.$procmux$5432_CTRL $flatten\dut.$procmux$1532_CMP $flatten\dut.$procmux$1263_CMP $flatten\dut.$procmux$5444_CMP $flatten\dut.$procmux$1358_CMP $flatten\dut.$procmux$2267_CMP $auto$opt_reduce.cc:137:opt_pmux$6148 }
-    New ctrl vector for $pmux cell $flatten\dut.$procmux$5479: { $auto$opt_reduce.cc:137:opt_pmux$6150 $flatten\dut.$procmux$5337_CMP $flatten\dut.$procmux$5365_CMP $flatten\dut.$procmux$1534_CMP $flatten\dut.$procmux$5558_CMP $flatten\dut.$procmux$5562_CMP }
-    New ctrl vector for $pmux cell $flatten\dut.\u_alu.$procmux$5801: $auto$opt_reduce.cc:137:opt_pmux$6152
-    Consolidated identical input bits for $mux cell $flatten\dut.\g_ff_store.u_progmem.$procmux$5783:
-      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478
-      New ports: A=1'0, B=1'1, Y=$flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0]
-      New connections: $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [31:1] = { $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$474_EN[31:0]$478 [0] }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5420: { $flatten\dut.$procmux$5264_CMP $flatten\dut.$procmux$1571_CMP $flatten\dut.$procmux$1583_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$1544_CMP $flatten\dut.$procmux$1275_CMP $flatten\dut.$procmux$5456_CMP $flatten\dut.$procmux$1370_CMP $flatten\dut.$procmux$2279_CMP $auto$opt_reduce.cc:137:opt_pmux$6163 }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5491: { $auto$opt_reduce.cc:137:opt_pmux$6165 $flatten\dut.$procmux$5349_CMP $flatten\dut.$procmux$5377_CMP $flatten\dut.$procmux$1546_CMP $flatten\dut.$kpe01_core.sv:132$eq$511_Y $flatten\dut.$procmux$5574_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5586: { $auto$opt_reduce.cc:137:opt_pmux$6167 $flatten\dut.$procmux$1546_CMP $flatten\dut.$procmux$5574_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5594: { $flatten\dut.$procmux$5264_CMP $flatten\dut.$procmux$1571_CMP $flatten\dut.$procmux$1583_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$1544_CMP $auto$opt_reduce.cc:137:opt_pmux$6169 $flatten\dut.$procmux$1275_CMP $flatten\dut.$procmux$5456_CMP $flatten\dut.$procmux$1370_CMP $flatten\dut.$procmux$2279_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5666: { $auto$opt_reduce.cc:137:opt_pmux$6171 $flatten\dut.$procmux$1546_CMP $flatten\dut.$procmux$5574_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5673: { $flatten\dut.$procmux$5264_CMP $flatten\dut.$procmux$1571_CMP $flatten\dut.$procmux$1583_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$1544_CMP $flatten\dut.$procmux$1275_CMP $flatten\dut.$procmux$5456_CMP $flatten\dut.$procmux$1370_CMP $flatten\dut.$procmux$2279_CMP $auto$opt_reduce.cc:137:opt_pmux$6173 }
+    New ctrl vector for $pmux cell $flatten\dut.\u_alu.$procmux$5813: $auto$opt_reduce.cc:137:opt_pmux$6175
+    Consolidated identical input bits for $mux cell $flatten\dut.\g_ff_store.u_progmem.$procmux$5795:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486
+      New ports: A=1'0, B=1'1, Y=$flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0]
+      New connections: $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [31:1] = { $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] $flatten\dut.\g_ff_store.u_progmem.$0$memwr$\mem$kpe01_progmem_ff.sv:19$482_EN[31:0]$486 [0] }
   Optimizing cells in module \kpe01_formal.
-Performed a total of 4 changes.
+Performed a total of 8 changes.
 
 6.9.5. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\kpe01_formal'.
-Computing hashes of 565 cells of `\kpe01_formal'.
+Computing hashes of 621 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-Computing hashes of 540 cells of `\kpe01_formal'.
+Computing hashes of 590 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-<suppressed ~75 debug messages>
-Removed a total of 25 cells.
+<suppressed ~93 debug messages>
+Removed a total of 31 cells.
 
 6.9.6. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \kpe01_formal..
-Removed 0 unused cells and 294 unused wires.
+Removed 0 unused cells and 343 unused wires.
 <suppressed ~1 debug messages>
 
 6.9.7. Executing OPT_EXPR pass (perform const folding).
@@ -840,27 +854,29 @@ Running muxtree optimizer on module \kpe01_formal..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~486 debug messages>
+<suppressed ~541 debug messages>
 
 6.9.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \kpe01_formal.
-    New ctrl vector for $pmux cell $flatten\dut.$procmux$5408: { $auto$opt_reduce.cc:137:opt_pmux$6148 $flatten\dut.$procmux$1919_CMP $flatten\dut.$procmux$1016_CMP $flatten\dut.$procmux$5444_CMP $auto$opt_reduce.cc:137:opt_pmux$6154 $flatten\dut.$procmux$5432_CTRL $flatten\dut.$procmux$5295_CMP $flatten\dut.$procmux$4653_CMP $flatten\dut.$procmux$1004_CMP $flatten\dut.$kpe01_core.sv:222$eq$531_Y $flatten\dut.$procmux$5252_CMP }
-    New ctrl vector for $pmux cell $flatten\dut.$procmux$5498: { $flatten\dut.$procmux$5252_CMP $flatten\dut.$kpe01_core.sv:222$eq$531_Y $flatten\dut.$procmux$1004_CMP $flatten\dut.$procmux$4653_CMP $flatten\dut.$procmux$5295_CMP $flatten\dut.$procmux$5432_CTRL $auto$opt_reduce.cc:137:opt_pmux$6156 $flatten\dut.$procmux$5444_CMP $flatten\dut.$procmux$1016_CMP $flatten\dut.$procmux$1919_CMP $flatten\dut.$procmux$5380_CMP $flatten\dut.$procmux$5466_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5420: { $auto$opt_reduce.cc:137:opt_pmux$6163 $flatten\dut.$procmux$1931_CMP $flatten\dut.$procmux$1028_CMP $flatten\dut.$procmux$5456_CMP $auto$opt_reduce.cc:137:opt_pmux$6177 $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$1016_CMP $flatten\dut.$kpe01_core.sv:227$eq$539_Y $flatten\dut.$procmux$5264_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5510: { $flatten\dut.$procmux$5264_CMP $flatten\dut.$kpe01_core.sv:227$eq$539_Y $flatten\dut.$procmux$1016_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$5444_CTRL $auto$opt_reduce.cc:137:opt_pmux$6179 $flatten\dut.$procmux$5456_CMP $flatten\dut.$procmux$1028_CMP $flatten\dut.$procmux$1931_CMP $flatten\dut.$procmux$5392_CMP $flatten\dut.$procmux$5478_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5594: { $flatten\dut.$procmux$1931_CMP $flatten\dut.$procmux$1028_CMP $flatten\dut.$procmux$5456_CMP $auto$opt_reduce.cc:137:opt_pmux$6181 $auto$opt_reduce.cc:137:opt_pmux$6169 $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$1016_CMP $flatten\dut.$kpe01_core.sv:227$eq$539_Y $flatten\dut.$procmux$5264_CMP }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$5673: { $auto$opt_reduce.cc:137:opt_pmux$6163 $flatten\dut.$procmux$1931_CMP $flatten\dut.$procmux$1028_CMP $flatten\dut.$procmux$5456_CMP $auto$opt_reduce.cc:137:opt_pmux$6183 $flatten\dut.$procmux$5444_CTRL $flatten\dut.$procmux$5307_CMP $flatten\dut.$procmux$4665_CMP $flatten\dut.$procmux$1016_CMP $flatten\dut.$kpe01_core.sv:227$eq$539_Y $flatten\dut.$procmux$5264_CMP }
   Optimizing cells in module \kpe01_formal.
-Performed a total of 2 changes.
+Performed a total of 4 changes.
 
 6.9.11. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\kpe01_formal'.
-Computing hashes of 542 cells of `\kpe01_formal'.
+Computing hashes of 594 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-Computing hashes of 541 cells of `\kpe01_formal'.
+Computing hashes of 591 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
-<suppressed ~3 debug messages>
-Removed a total of 1 cells.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
 
 6.9.12. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \kpe01_formal..
-Removed 0 unused cells and 1 unused wires.
+Removed 0 unused cells and 3 unused wires.
 <suppressed ~1 debug messages>
 
 6.9.13. Executing OPT_EXPR pass (perform const folding).
@@ -874,7 +890,7 @@ Running muxtree optimizer on module \kpe01_formal..
   Evaluating internal representation of mux trees.
   Analyzing evaluation results.
 Removed 0 multiplexer ports.
-<suppressed ~480 debug messages>
+<suppressed ~529 debug messages>
 
 6.9.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
   Optimizing cells in module \kpe01_formal.
@@ -882,7 +898,7 @@ Performed a total of 0 changes.
 
 6.9.17. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\kpe01_formal'.
-Computing hashes of 541 cells of `\kpe01_formal'.
+Computing hashes of 591 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
 Removed a total of 0 cells.
 
@@ -896,54 +912,55 @@ Optimizing module kpe01_formal.
 
 6.10. Executing WREDUCE pass (reducing word size of cells).
 Removed top 1 bits (of 2) from port B of cell kpe01_formal.$kpe01_core_formal.sv:29$add$445 ($add).
-Removed top 2 bits (of 3) from port B of cell kpe01_formal.$kpe01_core_formal.sv:92$eq$450 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$kpe01_core_formal.sv:106$ne$456 ($ne).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:458$sub$891 ($sub).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:455$eq$890 ($eq).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:447$sub$888 ($sub).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:444$le$887 ($le).
-Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:417$lt$874 ($lt).
-Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:417$lt$873 ($lt).
-Removed top 8 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:370$lt$841 ($lt).
-Removed top 1 bits (of 2) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:317$eq$800 ($eq).
-Removed top 1 bits (of 8) from port A of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:282$ge$693 ($ge).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:276$add$665 ($add).
-Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:229$sub$540 ($sub).
-Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:204$lt$519 ($lt).
-Removed top 1 bits (of 8) from port A of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:170$lt$510 ($lt).
-Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5802_CMP0 ($eq).
-Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5803_CMP0 ($eq).
-Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5804_CMP0 ($eq).
-Removed top 3 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5805_CMP0 ($eq).
-Removed top 3 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5806_CMP0 ($eq).
-Removed top 4 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5807_CMP0 ($eq).
-Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$5562_CMP0 ($eq).
-Removed top 2 bits (of 3) from mux cell kpe01_formal.$flatten\dut.$procmux$5513 ($mux).
-Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5444_CMP0 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5432_CMP1 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5432_CMP0 ($eq).
-Removed top 5 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5380_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$5365_CMP0 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5295_CMP0 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5252_CMP0 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$4653_CMP0 ($eq).
-Removed top 4 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$2267_CMP0 ($eq).
-Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2256_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2255_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2254_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_formal.$kpe01_core_formal.sv:106$eq$450 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$kpe01_core_formal.sv:130$ne$464 ($ne).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:463$sub$899 ($sub).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:460$eq$898 ($eq).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:452$sub$896 ($sub).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:449$le$895 ($le).
+Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:422$lt$882 ($lt).
+Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:422$lt$881 ($lt).
+Removed top 8 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:375$lt$849 ($lt).
+Removed top 1 bits (of 2) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:322$eq$808 ($eq).
+Removed top 1 bits (of 8) from port A of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:287$ge$701 ($ge).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:281$add$673 ($add).
+Removed top 15 bits (of 16) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:234$sub$548 ($sub).
+Removed top 1 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:209$lt$527 ($lt).
+Removed top 1 bits (of 8) from port A of cell kpe01_formal.$flatten\dut.$kpe01_core.sv:175$lt$518 ($lt).
+Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5814_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5815_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5816_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5817_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5818_CMP0 ($eq).
+Removed top 4 bits (of 5) from port B of cell kpe01_formal.$flatten\dut.\u_alu.$procmux$5819_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5623_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$5574_CMP0 ($eq).
+Removed top 2 bits (of 3) from mux cell kpe01_formal.$flatten\dut.$procmux$5525 ($mux).
+Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5456_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5444_CMP1 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5444_CMP0 ($eq).
+Removed top 5 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5392_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$5377_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5307_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$5264_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$4665_CMP0 ($eq).
+Removed top 4 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$2279_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2268_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2267_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$2266_CMP0 ($eq).
+Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1583_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1580_CMP0 ($eq).
 Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1571_CMP0 ($eq).
-Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1568_CMP0 ($eq).
-Removed top 2 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1559_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1534_CMP0 ($eq).
-Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1532_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1529_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1481_CMP0 ($eq).
-Removed top 4 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1358_CMP0 ($eq).
-Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1263_CMP0 ($eq).
-Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$923_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$922_CMP0 ($eq).
-Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$921_CMP0 ($eq).
-Removed top 2 bits (of 3) from wire kpe01_formal.$flatten\dut.$procmux$5513_Y.
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1546_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1544_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1541_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$1493_CMP0 ($eq).
+Removed top 4 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1370_CMP0 ($eq).
+Removed top 3 bits (of 6) from port B of cell kpe01_formal.$flatten\dut.$procmux$1275_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$935_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$934_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_formal.$flatten\dut.$procmux$933_CMP0 ($eq).
+Removed top 2 bits (of 3) from wire kpe01_formal.$flatten\dut.$procmux$5525_Y.
 
 6.11. Executing OPT_CLEAN pass (remove unused cells and wires).
 Finding unused cells or wires in module \kpe01_formal..
@@ -959,7 +976,7 @@ Optimizing module kpe01_formal.
 
 6.13.2. Executing OPT_MERGE pass (detect identical cells).
 Finding identical cells in module `\kpe01_formal'.
-Computing hashes of 540 cells of `\kpe01_formal'.
+Computing hashes of 590 cells of `\kpe01_formal'.
 Finding duplicate cells in `\kpe01_formal'.
 Removed a total of 0 cells.
 
@@ -976,34 +993,34 @@ Finding unused cells or wires in module \kpe01_formal..
 
         +----------Local Count, excluding submodules.
         | 
-      579 wires
-     2749 wire bits
-      111 public wires
-      906 public wire bits
+      631 wires
+     2824 wire bits
+      118 public wires
+      936 public wire bits
         1 ports
         1 port bits
-      540 cells
+      590 cells
         4   $add
-       32   $adff
+       34   $adff
         3   $and
-        4   $check
-        6   $dff
-       53   $eq
+        5   $check
+        8   $dff
+       55   $eq
         3   $ge
         1   $gt
         2   $le
-       18   $logic_and
+       19   $logic_and
        17   $logic_not
         8   $logic_or
         8   $lt
         1   $mem_v2
-      325   $mux
-        2   $ne
+      358   $mux
+        4   $ne
         3   $not
         1   $or
-       28   $pmux
+       32   $pmux
         2   $reduce_bool
-        5   $reduce_or
+        8   $reduce_or
         3   $scopeinfo
         4   $shiftx
         1   $shl
@@ -1013,8 +1030,7 @@ Finding unused cells or wires in module \kpe01_formal..
 
 6.16. Executing CHECK pass (checking for obvious problems).
 Checking module kpe01_formal...
-Warning: Wire kpe01_formal.\error is used but has no driver.
-Warning: Wire kpe01_formal.\halted is used but has no driver.
+Warning: Wire kpe01_formal.\S_STOP is used but has no driver.
 Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [6] is used but has no driver.
 Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [5] is used but has no driver.
 Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [4] is used but has no driver.
@@ -1088,7 +1104,7 @@ Warning: Wire kpe01_formal.\dut.prog_raddr [2] is used but has no driver.
 Warning: Wire kpe01_formal.\dut.prog_raddr [1] is used but has no driver.
 Warning: Wire kpe01_formal.\dut.prog_raddr [0] is used but has no driver.
 Warning: Wire kpe01_formal.\dut.prog_we is used but has no driver.
-Found and reported 75 problems.
+Found and reported 74 problems.
 
 7. Executing HIERARCHY pass (managing design hierarchy).
 Attribute `top' found on module `kpe01_formal'. Setting top module to kpe01_formal.
@@ -1106,7 +1122,7 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 9. Executing RTLIL backend.
 Output filename: ../model/design.il
 
-Warnings: 152 unique messages, 231 total
-End of script. Logfile hash: 42fc28f2ef, time: 0.17s, user: 0.16s, system: 0.01s, MEM: 30.06 MB peak
+Warnings: 150 unique messages, 227 total
+End of script. Logfile hash: 9663938178, time: 0.18s, user: 0.17s, system: 0.01s, MEM: 30.29 MB peak
 Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
-Time spent: 15% 6x read_verilog (0 sec), 14% 1x proc_mux (0 sec), ...
+Time spent: 14% 6x read_verilog (0 sec), 14% 1x proc_mux (0 sec), ...

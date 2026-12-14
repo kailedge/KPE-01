@@ -49,7 +49,14 @@ module kpe01_formal (
   logic [2:0]  debug_state;
   logic [63:0] debug_regs;
   logic [15:0] debug_watchdog;
+  logic [7:0]  debug_valid_words;
   logic        z_flag;
+  // These were missing from the instantiation in the first version of this
+  // harness, which made them implicit wires: the properties were then checking a
+  // floating signal and one of them failed for that reason alone. A port left
+  // off an instantiation does not error in Verilog, it silently becomes a wire.
+  logic        halted;
+  logic        error;
 
   kpe01_core #(.PROGRAM_DEPTH(PROGRAM_DEPTH)) dut (
     .clk(clk), .rst_n(rst_n),
@@ -61,14 +68,18 @@ module kpe01_formal (
     .bidir_open_drain(bidir_open_drain),
     .debug_pc(debug_pc), .debug_state(debug_state),
     .debug_regs(debug_regs), .debug_watchdog(debug_watchdog),
-    .z_flag(z_flag)
+    .debug_valid_words(debug_valid_words),
+    .z_flag(z_flag),
+    .halted(halted), .error(error)
   );
 
   localparam logic [2:0] S_HALT = 3'd5;
   localparam logic [2:0] S_EXEC = 3'd2;
   localparam logic [2:0] S_FETCH = 3'd1;
 
-  logic past_halt, past_rst, past_start, past_runoff;
+  logic past_halt, past_rst, past_start, past_runoff, past2_rst;
+  logic [7:0] past_valid_words;
+  logic [2:0] past_state;
   // Standard formal guard: the first cycle of a formal run has no meaningful
   // history, and asserting into that X state produces a counterexample about the
   // harness rather than the design.
@@ -82,6 +93,9 @@ module kpe01_formal (
     past_rst  = 1'b0;
     past_start = 1'b0;
     past_runoff = 1'b0;
+    past2_rst = 1'b0;
+    past_valid_words = 8'd0;
+    past_state = 3'd0;
   end
   always @(posedge clk) begin
     past_halt  <= (debug_state == S_HALT);
@@ -89,7 +103,17 @@ module kpe01_formal (
     past_start <= prog_start;
     // A fetch issued at or past the end of the image. The next cycle must stop
     // the core with the error flag set.
-    past_runoff <= (debug_state == S_FETCH) && (debug_pc >= prog_valid_words[6:0]);
+    past_runoff <= (debug_state == S_FETCH) && (debug_pc >= debug_valid_words[6:0]);
+    past2_rst   <= past_rst;
+    past_valid_words <= prog_valid_words;
+    past_state  <= debug_state;
+  end
+
+  always @(posedge clk) begin
+    if (rst_n && f_past_valid && past_rst) begin
+      if (past_state != S_STOP && past_state != S_HALT)
+        assume (prog_valid_words == past_valid_words);
+    end
   end
 
   always @(posedge clk) begin
@@ -104,7 +128,7 @@ module kpe01_formal (
       //     happen is executing an instruction from unwritten memory, so the
       //     property is stated on the execute state rather than on the counter.
       a_no_exec_outside_image: assert (debug_state != S_EXEC ||
-                                       debug_pc < prog_valid_words[6:0]);
+                                       debug_pc < debug_valid_words[6:0]);
 
       // 1b. Running off the end stops the core and raises the error flag. This
       //     is the other half of the requirement: not executing stale words is

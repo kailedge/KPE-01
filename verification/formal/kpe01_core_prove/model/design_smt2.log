@@ -32,35 +32,35 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 
         +----------Local Count, excluding submodules.
         | 
-      681 wires
-     3336 wire bits
-      143 public wires
-     1053 public wire bits
+      737 wires
+     3415 wire bits
+      150 public wires
+     1083 public wire bits
         1 ports
         1 port bits
-      715 cells
+      765 cells
         4   $add
         3   $and
-      104   $anyseq
+      100   $anyseq
         4   $assert
-        1   $assume
-       53   $eq
-       43   $ff
+        2   $assume
+       55   $eq
+       47   $ff
         3   $ge
         1   $gt
         2   $le
-       18   $logic_and
+       19   $logic_and
        17   $logic_not
         8   $logic_or
         8   $lt
         1   $mem_v2
-      389   $mux
-        2   $ne
+      426   $mux
+        4   $ne
         4   $not
         1   $or
-       28   $pmux
+       32   $pmux
         2   $reduce_bool
-        5   $reduce_or
+        8   $reduce_or
         3   $scopeinfo
         4   $shiftx
         1   $shl
@@ -75,6 +75,6 @@ Module kpe01_formal directly or indirectly contains formal properties -> setting
 6.2. Executing DEMUXMAP pass.
 Creating SMT-LIBv2 representation of module kpe01_formal.
 
-End of script. Logfile hash: 5c67eb13a4, time: 0.01s, user: 0.02s, system: 0.00s, MEM: 20.05 MB peak
+End of script. Logfile hash: 9bf3028d50, time: 0.01s, user: 0.02s, system: 0.00s, MEM: 20.09 MB peak
 Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
 Time spent: 69% 2x write_smt2 (0 sec), 24% 2x read_rtlil (0 sec), ...
