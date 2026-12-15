@@ -1,42 +1,10 @@
 {
-  "//": "LibreLane overrides for KPE-01. The Tiny Tapeout action supplies the rest",
-  "//": "(DIE_AREA, FP_DEF_TEMPLATE, CLOCK_PORT, VDD/GND pins, RT_MAX_LAYER) itself",
-
-  "//": "FP_SIZING must be absolute for DIE_AREA to be used. With LibreLane",
-  "//": "3.1.0rc1's default of relative, the floorplan sized the die by",
-  "//": "utilization (946.605 x 965.325 um) instead of the 1724.16 x 710.64 um",
-  "//": "tile that DIE_AREA names, the pin template was then applied at template",
-  "//": "coordinates inside that die, and VGND shorted to uio_out[5] at the IR",
-  "//": "drop check (PSM-0043, then PSM-0069). See docs/precheck-plan.md.",
+  "//": "PDN_CFG replaces the PDK's power grid with the Metal4 one the shuttle requires; src/pdn_cfg.tcl says why.",
   "FP_SIZING": "absolute",
-
-  "//": "GRT_ADJUSTMENT is the guard band the global router assumes it does not",
-  "//": "have. 0.3 failed at global routing with [GRT-0116] at 37.5% core",
-  "//": "utilization; 0 passed global routing and then spent hours in detailed",
-  "//": "routing. 0.15 keeps a partial guard band so global routing leaves",
-  "//": "headroom instead of planning against capacity the detailed router",
-  "//": "cannot actually use.",
   "GRT_ADJUSTMENT": 0.15,
-
-  "//": "CLOCK_PERIOD is in nanoseconds. The template default is 20 ns (50 MHz).",
-  "//": "This design's info.yaml claims clock_hz 60000000, so the flow must time it",
-  "//": "at 60 MHz or the datasheet would claim a clock that was never checked.",
-  "//": "60 MHz = 16.666... ns; 16.67 is used so the flow is never asked for a",
-  "//": "period shorter than the claim.",
-  "//": "FALLBACK: if this does not close, set 20 here AND change clock_hz in",
-  "//": "info.yaml to 50000000. Never leave the two disagreeing.",
   "CLOCK_PERIOD": 16.67,
-
-  "//": "Placement density. Measured cell area is 385,084 um2 against a ~1,201,676",
-  "//": "um2 placeable core (32%), so the 60% template default has room in total,",
-  "//": "but 60 packs cells locally and the router is where that shows up. 50",
-  "//": "spreads them and trades wire length for routability. Raise toward 70-80",
-  "//": "only if global placement fails with GPL-0302; drop to 45 only if 50 still",
-  "//": "congests, because below that the placer itself starts to struggle.",
   "PL_TARGET_DENSITY_PCT": 50,
-
-  "//": "Keep the linter on. The RTL is clean under verilator --lint-only -Wall",
-  "//": "for both the submission and the debug build.",
+  "PDN_CFG": "dir::pdn_cfg.tcl",
   "RUN_LINTER": 1,
   "LINTER_INCLUDE_PDK_MODELS": 1
 }
