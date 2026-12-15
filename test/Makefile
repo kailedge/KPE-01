@@ -54,6 +54,28 @@ COMPILE_ARGS += -I$(SRC_DIR)
 
 VERILOG_SOURCES += $(PWD)/tb.v
 TOPLEVEL = tb
+# Both names are set on purpose. cocotb 1.x reads MODULE and cocotb 2.x reads
+# COCOTB_TEST_MODULES. The CI container resolves cocotb-config to the 1.x
+# makefiles, so setting only the 2.x name left MODULE empty there: the job
+# went green having discovered no tests at all.
+MODULE = test
 COCOTB_TEST_MODULES = test
 
 include $(shell cocotb-config --makefiles)/Makefile.sim
+
+# A green run must mean tests ran. cocotb returns success when it discovers no
+# tests (wrong module variable, or a module that fails to import), so check the
+# results file rather than trusting the exit status. The results file is
+# removed first so the check always reads a run from this invocation: a stale
+# results.xml from an earlier run would make the check vacuous.
+RESULT_XML := $(if $(COCOTB_RESULTS_FILE),$(COCOTB_RESULTS_FILE),results.xml)
+.PHONY: check_ran FORCE
+check_ran: FORCE
+	@rm -f $(RESULT_XML)
+	@$(MAKE) --no-print-directory $(RESULT_XML)
+	@python3 -c "import sys,xml.etree.ElementTree as ET; \
+n=len(ET.parse('$(RESULT_XML)').getroot().findall('.//testcase')); \
+print('testcases in $(RESULT_XML):', n); \
+sys.exit(0 if n else 1)" || { echo "ERROR: no tests ran; this is not a pass"; exit 1; }
+FORCE:
+.DEFAULT_GOAL := check_ran
