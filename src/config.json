@@ -18,6 +18,12 @@
   "//": "cannot actually use.",
   "GRT_ADJUSTMENT": 0.15,
 
+  "//": "CLOCK_PORT names the design's own clock, so the flow constrains the inside of the",
+  "//": "design. Unset, LibreLane times a virtual clock, every register-to-register path",
+  "//": "goes unconstrained and the run reports zero violations while timing nothing.",
+  "//": "That is what run 49425232606 did. verification/check_flow_config.py fails on it.",
+  "CLOCK_PORT": "clk",
+
   "//": "CLOCK_PERIOD is in nanoseconds. The template default is 20 ns (50 MHz).",
   "//": "This design's info.yaml claims clock_hz 60000000, so the flow must time it",
   "//": "at 60 MHz or the datasheet would claim a clock that was never checked.",

@@ -21,6 +21,11 @@ jobs:
         uses: actions/checkout@v7
         with:
           submodules: recursive
+      # Run 49425232606 hardened and passed with CLOCK_PORT unset, so the flow
+      # timed a virtual clock and left every register-to-register path
+      # unconstrained while reporting zero violations. Fail here instead.
+      - name: Check the hardening config names a clock port
+        run: python3 verification/check_flow_config.py src/config.json
       - name: Build GDS
         uses: TinyTapeout/tt-gds-action@ttihp27a
         with:
