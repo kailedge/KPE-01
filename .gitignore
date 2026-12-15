@@ -41,3 +41,6 @@ test/__pycache__/
 # The public report is built here but is not published from the repository
 # until the author approves the disclosure and picks a licence.
 report/
+
+# copied in by the flow's gl_test job; never committed
+test/gate_level_netlist.v
