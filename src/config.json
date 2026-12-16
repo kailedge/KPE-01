@@ -1,0 +1,19 @@
+{
+  "FP_SIZING": "absolute",
+  "GRT_ADJUSTMENT": 0.15,
+  "CLOCK_PERIOD": 16.67,
+  "PL_TARGET_DENSITY_PCT": 50,
+  "//": "The PDN keys below replace the PDK's TopMetal1 grid with the Metal4 one the shuttle requires. They are LibreLane config variables, not a sourced tcl: a custom PDN_CFG was tried in run 49452104261 and had no effect, the artifact came out byte-identical to the baseline.",
+  "PDN_MULTILAYER": false,
+  "PDN_VERTICAL_LAYER": "Metal4",
+  "PDN_VWIDTH": 2.1,
+  "PDN_VPITCH": 50.0,
+  "PDN_VOFFSET": 10.0,
+  "PDN_VSPACING": 2.0,
+  "PDN_EXTEND_TO": "boundary",
+  "PDN_ENABLE_PINS": true,
+  "PDN_ENABLE_RAILS": true,
+  "PDN_CORE_RING": false,
+  "RUN_LINTER": 1,
+  "LINTER_INCLUDE_PDK_MODELS": 1
+}

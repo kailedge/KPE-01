@@ -1,0 +1,14 @@
+; Bidirectional pin exercise with an edge wait.
+; The external board must provide a pull-up when open-drain is selected.
+        WDOG 4000
+start:
+        PIN_MODE 0, OPEN_DRAIN
+        DRIVE 8, 0             ; pull the line low
+        WAIT 20
+        DRIVE 8, 1             ; release
+        WAIT_EDGE 8, RISING, 500
+        BRANCH_Z timeout
+        BRANCH start
+timeout:
+        SET R0, 1
+        HALT

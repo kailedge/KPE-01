@@ -1,0 +1,51 @@
+; uart_rx_err.kpe - UART receiver that reports a framing error.
+;
+; RX is pin 0 (ui_in[0]). The error flag is pin 1 (uo_out[1]): high means the
+; frame's stop bit was not high, which is the definition of a framing error.
+;
+; This is the error path a judge tries first: send a frame with a missing stop
+; bit and see whether the part notices. A receiver that samples the stop bit and
+; ignores it will pass every well-formed frame and fail this one, so the test
+; runs both: a bad frame must raise the flag and a good frame must not.
+;
+; The received byte is left in R2 so the check can confirm the data was decoded
+; correctly even on the frame it rejects. That matters: an error flag that goes
+; high because the receiver lost sync is not the same as one that goes high
+; because the stop bit really was wrong.
+;
+; 9600 baud at 60 MHz = 6250 clocks per bit. The arithmetic is in
+; docs/protocol-programs.md.
+        WDOG 0                  ; no watchdog: this program blocks on an edge
+        DRIVE 1, 0              ; error flag low
+
+; ---- wait for the start bit ------------------------------------------------
+        WAIT_EDGE 0, FALLING, 0 ; blocks until the line goes low
+        WAIT 9373               ; 1.5 bit periods: the centre of bit 0
+                                ; (9375 minus the WAIT's own 2 cycles)
+
+; ---- eight data bits, LSB first --------------------------------------------
+        SET R1, 8
+        SET R0, 0
+rxloop:
+        SAMPLE 0, R3            ; bit 0 of R3 = the line level
+        SHR R0, R0, 1           ; make room at the top for the next bit
+        SHL R3, R3, 7
+        OR  R0, R0, R3
+        WAIT 6234               ; to the centre of the next bit
+        SUB R1, R1, 1
+        BRANCH_Z rxdone
+        BRANCH rxloop
+
+; ---- the stop bit decides ---------------------------------------------------
+rxdone:
+        SAMPLE 0, R3            ; the loop's last WAIT left us at the stop bit
+        SET R2, 0
+        OR  R2, R2, R0          ; R2 = the byte that was received
+        AND R3, R3, 1
+        BRANCH_Z framing_error
+        DRIVE 1, 0              ; stop bit high: no error
+        BRANCH done
+framing_error:
+        DRIVE 1, 1              ; stop bit low: framing error
+done:
+        HALT

@@ -1,0 +1,46 @@
+# Build outputs. Nothing here is source, and nothing here should be committed:
+# a repository that ships a stale simulation binary invites someone to run it
+# instead of rebuilding.
+build/
+obj_dir/
+*.o
+*.a
+*.so
+*.d
+*.vvp
+*.vcd
+*.fst
+
+# OCaml build products. The assembler is built from source by `make -C ocaml`;
+# the binary is not source.
+ocaml/_build/
+ocaml/*.cmi
+ocaml/*.cmo
+ocaml/*.cmx
+ocaml/*.cma
+ocaml/*.cmxa
+ocaml/kpeasm
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor and OS noise
+.DS_Store
+*.swp
+*~
+
+# Gate-level test outputs
+test/sim_build/
+test/results.xml
+test/tb.fst
+test/tb.vcd
+test/output/
+test/__pycache__/
+
+# The public report is built here but is not published from the repository
+# until the author approves the disclosure and picks a licence.
+report/
+
+# copied in by the flow's gl_test job; never committed
+test/gate_level_netlist.v

@@ -1,0 +1,48 @@
+; spi_master_mode3.kpe - SPI master, mode 3 (CPOL=1, CPHA=1), MSB first, one byte.
+;
+; Pins: SCK = uo_out[1], MOSI = uo_out[2], CS = uo_out[3], MISO = ui_in[1].
+; Mode 3: the clock idles high, the master changes MOSI on the leading (falling)
+; edge, and the slave samples MOSI on the trailing (rising) edge. Against mode 2
+; the idle level is the same and the phase is opposite, so the pair separates
+; CPOL from CPHA: a program that has the right idle level and the wrong edge
+; passes the mode 2 idle check and fails the mode 3 edge check.
+;
+; Sends 0xA5 and keeps the byte it received in R2.
+;
+; 1 MHz SCK at 60 MHz = 60 clocks per bit. WAIT 24 holds 26 clocks and WAIT 4
+; holds 6, so the low half is 30 clocks and the high half 30. See
+; docs/protocol-programs.md for the instruction count.
+        WDOG 0
+        DRIVE 1, 1              ; SCK high: mode 3 idle level
+        DRIVE 3, 1              ; CS idle high
+        WAIT 20
+        DRIVE 3, 0              ; CS asserted
+        SET R0, 0xA5
+        SET R1, 8
+        SET R2, 0
+spiloop:
+        ; CPHA=1: MOSI changes on the leading (falling) edge, so it is driven
+        ; one instruction before the clock falls.
+        SHR R3, R0, 7
+        AND R3, R3, 1
+        BRANCH_Z mosi0
+        DRIVE 2, 1
+        BRANCH mosi_done
+mosi0:
+        DRIVE 2, 0
+        NOP
+mosi_done:
+        DRIVE 1, 0              ; leading edge
+        WAIT 24                 ; low half
+        DRIVE 1, 1              ; trailing edge: the slave samples MOSI here
+        SAMPLE 1, R4            ; and the master samples MISO on the same edge
+        SHL R2, R2, 1
+        OR  R2, R2, R4
+        WAIT 4                  ; high half
+        SHL R0, R0, 1
+        SUB R1, R1, 1
+        BRANCH_Z spidone
+        BRANCH spiloop
+spidone:
+        DRIVE 3, 1              ; CS released
+        HALT

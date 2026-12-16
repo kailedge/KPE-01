@@ -1,0 +1,91 @@
+{
+  "project": "KPE-01",
+  "revision": "0.4",
+  "isa": "v3",
+  "status": "verified-in-simulation; loader loopback passes in two simulators; GDS built and precheck passed on commit c25e54c (run 49476450983); no timing closure claimed",
+  "target": {
+    "process": "IHP SG13G2 (CMOS5L), 130 nm",
+    "tiles": "8x4",
+    "tile_count": 32,
+    "tile_size_um": [
+      202,
+      155
+    ],
+    "nominal_tile_area_um2": 1001920,
+    "clock_hz": 60000000,
+    "submission_top": "tt_um_kpe01",
+    "pins": "8 dedicated inputs, 8 dedicated outputs, 8 bidirectional, plus clk and rst_n",
+    "die_area_um2": 1225257.0,
+    "placeable_core_um2": 1201676.0,
+    "clock_period_ns": 16.67
+  },
+  "verified_configuration": {
+    "PROGRAM_DEPTH": 128,
+    "PC_WIDTH": 7,
+    "watchdog_default_counted_cycles": 65535
+  },
+  "measured_area_um2": {
+    "submission_top_total": 380607.3,
+    "wrapper_tt_um_kpe01": 0.0,
+    "kpe01_top_wrapper": 355.6,
+    "kpe01_loader": 31454.9,
+    "kpe01_core": 27462.3,
+    "kpe01_alu": 1897.7,
+    "progmem_128x32_flipflops": 323913.3,
+    "sram_macro_RM_IHPSG13_1P_256x32": 49488.5,
+    "sram_option_estimated_total": 110834.0,
+    "fraction_of_nominal_8x4_budget": 0.311,
+    "note": "abc mapping against sg13g2_stdcell_typ_1p20V_25C.lib, submission top with debug logic compiled out. Synthesis, not placed and routed. Not comparable to the hardening flow's numbers."
+  },
+  "verification": {
+    "directed_cases": 38,
+    "directed_assertions": 106,
+    "directed_failures": 0,
+    "model_cases": 38,
+    "model_failures": 0,
+    "random_cases": 300,
+    "random_cycles": 61680,
+    "random_fields_per_cycle": 11,
+    "random_failures": 0,
+    "verilator_vs_cxxrtl_cases": 338,
+    "verilator_vs_cxxrtl_failures": 0,
+    "loader_loopback_cxxrtl": "pass",
+    "loader_loopback_verilator": "pass",
+    "loader_loopback_checks": [
+      "magic frame accepted",
+      "short frame reports error 8 and recovers",
+      "LOAD of a 9-word program in two chunks",
+      "READBACK matches before COMMIT",
+      "STATUS clean before COMMIT",
+      "COMMIT accepted and configuration mode left",
+      "dedicated uo_out pin driven by the running program",
+      "bidirectional uio pad driven by the running program"
+    ],
+    "seed": 20270118
+  },
+  "not_done": [
+    "Tiny Tapeout precheck",
+    "GDS",
+    "static timing analysis (no STA tool in this toolchain; no timing closure claimed)",
+    "SRAM macro integration (built behind USE_SRAM but not functionally equivalent without a prefetch; flip-flop store is the default)",
+    "physical loader and board bring-up",
+    "licence choice (file deliberately absent until the author decides)",
+    "AI-use disclosure (draft, awaiting author approval)"
+  ],
+  "decisions": {
+    "commit_starts_program": "COMMIT commits and starts; START restarts from address zero",
+    "readback_before_commit": "READBACK reads staged words; the core is held stopped for all of configuration",
+    "magic_frame_required": "the magic frame is required in addition to cfg_n so a floating pad cannot wedge the part in configuration mode",
+    "program_store": "128x32 flip-flop store is the default; the SRAM variant builds behind a parameter but the macro is not integrated",
+    "reply_contract": "a reply is queued on command completion, loaded at the next byte boundary, and read by the host on the following transfer",
+    "error_7_removed": "error 7 cannot occur; a short LOAD frame times out in the data state and reports error 8"
+  },
+  "build": {
+    "assembler": "make -C ocaml",
+    "verification": "python3 verification/run_verification.py --random 300",
+    "loopback": "sh verification/build_loopback.sh",
+    "synthesis": "sh synthesis/synth.sh",
+    "debug_ports": "compiled out of the submission top; define KPE_DEBUG_PORTS for the simulation harnesses only",
+    "lint": "verilator --lint-only -Wall is clean for both the submission top and the debug build"
+  }
+}

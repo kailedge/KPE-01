@@ -1,0 +1,58 @@
+; spi_master_mode2.kpe - SPI master, mode 2 (CPOL=1, CPHA=0), MSB first, one byte.
+;
+; Pins: SCK = uo_out[1], MOSI = uo_out[2], CS = uo_out[3], MISO = ui_in[1].
+; Mode 2: the clock idles high, so the leading edge is the falling edge. The
+; slave samples MOSI on that leading edge, and the master changes MOSI on the
+; trailing (rising) edge. A program that assumed an idle-low clock cannot pass
+; this check: the first thing the checker asserts is the idle level.
+;
+; Sends 0xA5 and keeps the byte it received in R2.
+;
+; 1 MHz SCK at 60 MHz = 60 clocks per bit. CPHA=0 changes data on the trailing
+; edge, so the next bit is computed during the low half and driven immediately
+; after the clock rises. WAIT 14 holds 16 clocks, so each half is 30 clocks.
+; See docs/protocol-programs.md for the instruction count.
+        WDOG 0
+        DRIVE 1, 1              ; SCK high: mode 2 idle level
+        DRIVE 3, 1              ; CS idle high
+        WAIT 20
+        DRIVE 3, 0              ; CS asserted
+        SET R0, 0xA5
+        SET R1, 8
+        SET R2, 0
+        ; CPHA=0: the first bit has to be valid before the first leading edge.
+        SHR R3, R0, 7
+        AND R3, R3, 1
+        BRANCH_Z first0
+        DRIVE 2, 1
+        BRANCH firstdone
+first0:
+        DRIVE 2, 0
+        NOP
+firstdone:
+spiloop:
+        DRIVE 1, 0              ; leading edge: the slave samples MOSI here
+        SAMPLE 1, R4            ; and the master samples MISO on the same edge
+        SHL R2, R2, 1
+        OR  R2, R2, R4
+        ; the next bit is computed while the clock is low, so that it can be
+        ; driven on the trailing edge rather than a third of a period later
+        SHL R0, R0, 1
+        SHR R3, R0, 7
+        AND R3, R3, 1
+        WAIT 14                 ; low half
+        DRIVE 1, 1              ; trailing edge: MOSI may change now
+        BRANCH_Z mosi0
+        DRIVE 2, 1
+        BRANCH mosi_done
+mosi0:
+        DRIVE 2, 0
+        NOP                     ; keeps both paths the same length
+mosi_done:
+        SUB R1, R1, 1
+        BRANCH_Z spidone
+        WAIT 14                 ; high half
+        BRANCH spiloop
+spidone:
+        DRIVE 3, 1              ; CS released
+        HALT

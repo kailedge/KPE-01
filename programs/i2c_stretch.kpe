@@ -1,0 +1,102 @@
+; i2c_stretch.kpe - I2C master that waits for a clock it released to go high.
+;
+; Same transfer as i2c_master.kpe at 100 kHz, with one difference that matters:
+; after releasing SCL the master does not assume the line went high. It samples
+; the pad until it reads high, with a bounded number of attempts, and only then
+; continues. That is what a slave needs in order to stretch the clock, which I2C
+; permits and real devices do.
+;
+; A master that skips the poll passes every transfer against a slave that never
+; stretches, and loses the first byte against one that does. The test drives
+; both: a normal transfer, a transfer where SCL is held low for 600 extra
+; clocks, and a transfer where SCL is held low forever and the master must time
+; out and raise the error flag on uo_out[1] instead of hanging.
+;
+; The poll costs a fixed six clocks when the line is already high, and that cost
+; is taken out of the high-phase WAIT so the bit period is still 600 clocks.
+;
+; Pins: SCL = bidirectional pad 0 (DRIVE/SAMPLE pin 8), SDA = pad 1 (pin 9).
+; Both are open drain, which is the whole point of I2C: a device can only pull
+; a line low, and the pull-up brings it high when nobody is pulling. So a line
+; is driven low with DRIVE x, 0 and released with DRIVE x, 1; driving 1 does
+; not mean "high", it means "let go". Releasing rather than driving high is what
+; lets a slave hold SDA low to acknowledge without two devices fighting.
+;
+; Writes 0xA5 and keeps the acknowledge bit it read in R2.
+;
+; 100 kHz at 60 MHz = 600 clocks per bit, 300 per half period. The wait
+; constants are derived in docs/protocol-programs.md and confirmed by measuring
+; the captured clock.
+        WDOG 0
+        PIN_MODE 0, OPEN_DRAIN
+        PIN_MODE 1, OPEN_DRAIN
+        DRIVE 8, 1              ; release SCL
+        DRIVE 9, 1              ; release SDA
+        WAIT 200                ; let the bus settle high before touching it
+
+; ---- START: SDA falls while SCL is high ------------------------------------
+        DRIVE 9, 0
+        WAIT 296
+        DRIVE 8, 0              ; SCL low; the start condition is complete
+        WAIT 296
+
+; ---- eight data bits, MSB first --------------------------------------------
+        SET R0, 0xA5
+        SET R1, 8
+bitloop:
+        SHR R3, R0, 7
+        AND R3, R3, 1
+        BRANCH_Z sda0
+        DRIVE 9, 1              ; release SDA: a one
+        BRANCH sda_done
+sda0:
+        DRIVE 9, 0              ; pull SDA low: a zero
+        NOP                     ; keeps both paths the same length
+sda_done:
+        WAIT 278                ; SDA settled while SCL is low; 278 + 22 cycles
+                                ; of loop overhead = the 300-clock low phase
+        DRIVE 8, 1              ; release SCL: the slave samples SDA now
+        ; ---- wait for the clock to actually rise -------------------------
+        SET R5, 240             ; bound: 240 attempts x 6 clocks = 1440 clocks
+sclpoll:
+        SAMPLE 8, R4            ; bit 0 of R4 = the SCL pad
+        AND R4, R4, 1
+        BRANCH_NZ sclup
+        SUB R5, R5, 1
+        BRANCH_Z sclstuck
+        BRANCH sclpoll
+sclup:
+        WAIT 288                ; 288 + 12 = the 300-clock high phase
+        DRIVE 8, 0              ; SCL low again
+        SHL R0, R0, 1
+        SUB R1, R1, 1
+        BRANCH_Z ackclk
+        BRANCH bitloop
+
+; ---- the ninth clock: release SDA and read the acknowledge -----------------
+ackclk:
+        DRIVE 9, 1              ; release SDA so the slave can pull it low
+        WAIT 288                ; 288 + 12 cycles of entry overhead = 300
+        DRIVE 8, 1              ; SCL high
+        WAIT 56                 ; let SDA settle before sampling
+        SAMPLE 9, R2            ; R2 bit 0 = the acknowledge bit, 0 means ACK
+        WAIT 236
+        DRIVE 8, 0
+        WAIT 296
+
+; ---- SCL never came back: give up rather than hang -------------------------
+sclstuck:
+        DRIVE 1, 1              ; stuck clock flag
+        HALT
+
+; ---- STOP: SDA rises while SCL is high -------------------------------------
+; SDA has to be low before the stop, or releasing it produces no edge at all
+; and the slave sees the bus simply go idle instead of a stop. The acknowledge
+; clock left SDA released, so pull it low first, while SCL is still low.
+        DRIVE 9, 0              ; SDA low, with SCL low: a valid data change
+        WAIT 296
+        DRIVE 8, 1              ; SCL high
+        WAIT 296
+        DRIVE 9, 1              ; release SDA: the stop condition
+        WAIT 296
+        HALT

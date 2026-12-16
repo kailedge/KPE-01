@@ -1,0 +1,82 @@
+# Tiny Tapeout hardening and precheck for KPE-01.
+#
+# Action tag and pdk input must match the shuttle. This design targets the
+# March 2027 CMOS5L shuttle, so the tag is the IHP one (ttihp27a, which Jane
+# Street names explicitly) and pdk is ihp-sg13cmos5l. The sky130 template's
+# ttsky27a / sky130A pair would harden this design with the wrong PDK.
+#
+# This flow has run. On commit c25e54c (run 49476450983) the gds, precheck,
+# gl_test and docs jobs all succeeded; the workflow's overall conclusion was red
+# only because the viewer job failed at its checkout step. See PROVENANCE.md.
+name: gds
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  gds:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      # Run 49425232606 hardened and passed with CLOCK_PORT unset, so the flow
+      # timed a virtual clock and left every register-to-register path
+      # unconstrained while reporting zero violations. A config must now either
+      # name a clock port or declare itself deliberately unconstrained in
+      # hardening-clock.json, which names the tagged baseline it refers to.
+      - name: Check the hardening config pins down the clock
+        run: python3 verification/check_flow_config.py src/config.json
+      - name: Build GDS
+        uses: TinyTapeout/tt-gds-action@ttihp27a
+        with:
+          pdk: ihp-sg13cmos5l
+
+  precheck:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Run Tiny Tapeout Precheck
+        uses: TinyTapeout/tt-gds-action/precheck@ttihp27a
+
+  gl_test:
+    needs: gds
+    runs-on: ubuntu-26.04
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: GL test
+        uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
+
+  viewer:
+    needs: gds
+    runs-on: ubuntu-26.04
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Viewer
+        uses: TinyTapeout/tt-gds-action/viewer@ttihp27a
+
+  docs:
+    runs-on: ubuntu-26.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - name: Build docs
+        uses: TinyTapeout/tt-gds-action/docs@ttihp27a
+        with:
+          # The action defaults to sky130A. Left alone it would check this
+          # design's info.yaml against the wrong PDK, so the datasheet job would
+          # be testing a rule set that does not apply to this shuttle.
+          pdk: ihp-sg13cmos5l

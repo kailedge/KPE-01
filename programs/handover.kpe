@@ -1,0 +1,13 @@
+; Drives one dedicated output (pin 0, uo_out) and one bidirectional pad
+; (pad 0, uio) so a loopback can prove both pad groups move under program
+; control. Runs forever; the watchdog is the only way out.
+        WDOG 20000
+start:
+        PIN_MODE 0, PUSH_PULL
+        DRIVE 0, 1
+        DRIVE 8, 1
+        WAIT 10
+        DRIVE 0, 0
+        DRIVE 8, 0
+        WAIT 10
+        BRANCH start

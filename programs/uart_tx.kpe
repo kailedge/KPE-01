@@ -1,0 +1,41 @@
+; uart_tx.kpe - UART transmitter.
+;
+; 9600 baud at a 60 MHz clock = 6250 clocks per bit exactly.
+; Pin 0 (uo_out[0]) is TX. Idle high, start bit low, 8 data bits LSB first,
+; stop bit high. Sends 0xA5 once and halts.
+;
+; The two paths through the bit loop are padded to the same length: a bit that
+; is 1 takes DRIVE+BRANCH, a bit that is 0 takes DRIVE+NOP. Without that padding
+; the bit period would depend on the data, which is a real UART defect and not
+; just an untidy waveform. See docs/protocol-programs.md for the arithmetic.
+        SET R0, 0xA5            ; the byte to send
+        DRIVE 0, 1              ; idle high
+        WAIT 6248               ; idle before the frame, not part of a bit
+        DRIVE 0, 0              ; start bit
+        WAIT 6240               ; 6240 + 10 cycles of overhead = 6250
+        SET R1, 8               ; eight data bits
+loop:
+        AND R2, R0, 1           ; isolate bit 0, sets Z from it
+        BRANCH_Z send0
+        DRIVE 0, 1
+        BRANCH shift
+send0:
+        DRIVE 0, 0
+        NOP                     ; keeps both paths the same length
+shift:
+        WAIT 6232               ; 6232 + 18 cycles of loop overhead = 6250
+        SHR R0, R0, 1
+        SUB R1, R1, 1
+        BRANCH_Z stop
+        BRANCH loop
+stop:
+        ; The branch out of the loop is six clocks shorter than a normal
+        ; iteration (no BRANCH, AND and BRANCH_Z to walk), so without this
+        ; padding the last data bit is six clocks short and the stop bit starts
+        ; six clocks early. Three NOPs put the stop edge back on the boundary.
+        NOP
+        NOP
+        NOP
+        DRIVE 0, 1              ; stop bit, held for a whole bit
+        WAIT 6250
+        HALT

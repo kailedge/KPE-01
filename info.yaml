@@ -1,0 +1,62 @@
+# Tiny Tapeout project information. Draft for Rev 0.4: the top level exists and
+# elaborates, but the GDS has not been built and the precheck has not been run.
+project:
+  title:      "KPE-01 programmable protocol emulator"
+  author:     "Prasad Gopal"
+  discord:    ""
+  description: "A reprogrammable protocol-emulation engine: a small sequencer with an 8-bit ALU, 8 dedicated inputs, 8 dedicated outputs and 8 bidirectional pads, loaded over a serial frame."
+  language:   "SystemVerilog"
+  clock_hz:   60000000
+
+  # 8x4 tiles: the competition allocates up to 32 tiles, about 202x155 um each,
+  # roughly 1.0 mm2 of nominal tile area. Measured mapped cell area for this
+  # design, flattened submission top, is 383,669 um2: 31.3% of the 1,225,257 um2
+  # die from the tooling's tile table and 38.4% of the round 1 mm2 brief figure.
+  # Both are cell area before clock tree and routing.
+  tiles: "8x4"
+
+  top_module: "tt_um_kpe01"
+
+  source_files:
+    - "kpe01_pkg.sv"
+    - "kpe01_alu.sv"
+    - "kpe01_progmem_ff.sv"
+    - "kpe01_progmem_sram.sv"
+    - "kpe01_core.sv"
+    - "kpe01_loader.sv"
+    - "kpe01_top.sv"
+    - "tt_um_kpe01.sv"
+
+# Pinout: see docs/loader-protocol.md and docs/integration-notes.md.
+# In configuration mode (cfg_n low through reset) uio[0]=cfg_n, uio[1]=sck,
+# uio[2]=sdi, uio[3]=sdo, and uio[7:4] are released.
+# In emulation mode ui_in are the 8 dedicated inputs, uo_out the 8 dedicated
+# outputs, and uio the 8 bidirectional pads.
+
+pinout:
+  ui[0]:   "dedicated input 0"
+  ui[1]:   "dedicated input 1"
+  ui[2]:   "dedicated input 2"
+  ui[3]:   "dedicated input 3"
+  ui[4]:   "dedicated input 4"
+  ui[5]:   "dedicated input 5"
+  ui[6]:   "dedicated input 6"
+  ui[7]:   "dedicated input 7"
+  uo[0]:   "dedicated output 0"
+  uo[1]:   "dedicated output 1"
+  uo[2]:   "dedicated output 2"
+  uo[3]:   "dedicated output 3"
+  uo[4]:   "dedicated output 4"
+  uo[5]:   "dedicated output 5"
+  uo[6]:   "dedicated output 6"
+  uo[7]:   "dedicated output 7"
+  uio[0]:  "bidirectional pad 0, or cfg_n in configuration mode"
+  uio[1]:  "bidirectional pad 1, or sck in configuration mode"
+  uio[2]:  "bidirectional pad 2, or sdi in configuration mode"
+  uio[3]:  "bidirectional pad 3, or sdo in configuration mode"
+  uio[4]:  "bidirectional pad 4"
+  uio[5]:  "bidirectional pad 5"
+  uio[6]:  "bidirectional pad 6"
+  uio[7]:  "bidirectional pad 7"
+
+yaml_version: 6

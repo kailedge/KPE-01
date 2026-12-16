@@ -1,0 +1,92 @@
+; ps2_device.kpe - PS/2 device-to-host frame.
+;
+; PS/2 is two open-drain lines, clock and data, with pull-ups. This program
+; generates the clock, as a device does, and sends one eleven-bit frame: a start
+; bit of 0, eight data bits least significant first, an odd parity bit, and a
+; stop bit of 1. The data line changes while the clock is high and the host
+; samples it on the falling edge.
+;
+; Pins: clock = uo_out[1], data = uo_out[2]. Push-pull is used here because the
+; test drives no host clock and nothing contends for the lines; a real device
+; would put both pads in open drain, which the I2C program demonstrates.
+;
+; Sends 0x1C, the make code for the A key, once, and halts.
+;
+; 12.5 kHz at 60 MHz = 4800 clocks per bit, 2400 per half period. The wait
+; constants are derived in docs/protocol-programs.md and confirmed by measuring
+; the captured clock.
+;
+; The frame is not held in one register: a register is eight bits wide, so the
+; eleven-bit frame does not fit. The eight data bits are shifted out of R0 and
+; the start, parity and stop bits are sent explicitly. The parity bit is zero
+; because 0x1C has three ones, which is already odd.
+        WDOG 0
+        DRIVE 1, 1              ; clock idle high
+        DRIVE 2, 1              ; data idle high
+        WAIT 4800               ; idle before the frame
+
+; ---- start bit: 0 ----------------------------------------------------------
+        DRIVE 2, 0
+        WAIT 2372
+        DRIVE 1, 0              ; falling edge: the host samples the data here
+        WAIT 2404
+        DRIVE 1, 1              ; rising edge: the data may change now
+        ; The start bit's own path is shorter than a loop iteration by the
+        ; instructions the loop spends fetching the next bit, so it is padded to
+        ; the same length. Without it the first bit period is four clocks short.
+        NOP
+        NOP
+
+; ---- eight data bits, least significant first ------------------------------
+        SET R0, 0x1C
+        SET R1, 8
+dloop:
+        AND R2, R0, 1
+        BRANCH_Z d0
+        DRIVE 2, 1
+        BRANCH dset
+d0:
+        DRIVE 2, 0
+        NOP                     ; keeps both paths the same length
+dset:
+        WAIT 2372
+        DRIVE 1, 0
+        WAIT 2404
+        DRIVE 1, 1
+        SHR R0, R0, 1
+        SUB R1, R1, 1
+        BRANCH_Z parity
+        BRANCH dloop
+
+; ---- parity bit: 0, because 0x1C has an odd number of ones already ---------
+parity:
+        ; Leaving the loop skips the loop's own control instructions, so the
+        ; last data bit would be short without this padding.
+        NOP
+        NOP
+        NOP
+        NOP
+        DRIVE 2, 0
+        WAIT 2372
+        DRIVE 1, 0
+        WAIT 2404
+        DRIVE 1, 1
+
+; ---- stop bit: 1 -----------------------------------------------------------
+        ; Same reason as above: the parity block is a straight line of code and
+        ; needs padding to hold the bit period.
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        NOP
+        DRIVE 2, 1
+        WAIT 2372
+        DRIVE 1, 0
+        WAIT 2404
+        DRIVE 1, 1
+
+        WAIT 4800               ; leave the lines idle
+        HALT
