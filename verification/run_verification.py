@@ -28,7 +28,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KPEASM = os.environ.get("KPEASM", os.path.join(ROOT, "ocaml", "kpeasm"))
-SBCL = os.environ.get("SBCL", "/tmp/dl/sbcl229/bin/sbcl")
+SBCL = os.environ.get("SBCL", "sbcl")  # set SBCL if it is not on PATH
 SIM = os.environ.get("KPE_SIM", os.path.join(ROOT, "build", "kpe01_sim"))
 VSIM = os.environ.get("KPE_VSIM", os.path.join(ROOT, "build", "vobj", "kpe01_tb_verilator"))
 MODEL = os.path.join(ROOT, "reference", "kpe01_reference.lisp")
