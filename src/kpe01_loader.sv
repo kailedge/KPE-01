@@ -506,7 +506,7 @@ module kpe01_loader #(
   assign debug_snap     = dbg_snap;
 `endif
 
-`ifdef FORMAL
+`ifdef KPE_FORMAL_INNER
   // ---- formal properties -------------------------------------------------
   // The one that matters: the loader must never hand the pads to the core while
   // it still owes the host a byte. Releasing configuration mode early is exactly
