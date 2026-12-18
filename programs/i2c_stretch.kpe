@@ -76,7 +76,7 @@ sclup:
 ; ---- the ninth clock: release SDA and read the acknowledge -----------------
 ackclk:
         DRIVE 9, 1              ; release SDA so the slave can pull it low
-        WAIT 183                ; 288 + 12 cycles of entry overhead = 300
+        WAIT 193                ; 288 + 12 cycles of entry overhead = 300
         DRIVE 8, 1              ; SCL high
         WAIT 38                 ; let SDA settle before sampling
         SAMPLE 9, R2            ; R2 bit 0 = the acknowledge bit, 0 means ACK
