@@ -154,3 +154,18 @@ licence and the holder line are confirmed by the author.
 This design was produced with substantial AI assistance. `docs/writeup.md`
 contains an AI-use disclosure section. That section is a draft awaiting the
 author's word-for-word approval, because it is a public claim about his work.
+
+## Where the PDK comes from
+
+The IHP SG13CMOS5L process design kit is not vendored in this repository. It is
+open and Apache-2.0 licensed, from IHP-Open-PDK
+(https://github.com/IHP-GmbH/IHP-Open-PDK). The synthesis script takes the two
+liberty files by path:
+
+    LIB=<pdk>/ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/sg13cmos5l_stdcell_typ_1p20V_25C.lib \
+    SRAMLIB=<pdk>/ihp-sg13cmos5l/libs.ref/sg13cmos5l_sram/lib/RM_IHPSG13_1P_256x32_c2_bm_bist_typ_1p20V_25C.lib \
+    sh synthesis/synth.sh
+
+The hardened build in this repository is produced by the Tiny Tapeout GitHub
+action, which supplies the PDK inside its container, so a fresh clone needs the
+PDK only to run synthesis locally.

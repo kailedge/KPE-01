@@ -7,8 +7,17 @@
 # it. See the rated frequency in README.md.
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
-LIB=${LIB:-/downloads/KPE-01_rev0.3/pdk/sg13g2_stdcell_typ_1p20V_25C.lib}
-SRAMLIB=${SRAMLIB:-/downloads/KPE-01_rev0.3/pdk/RM_IHPSG13_1P_256x32_c2_bm_bist_typ_1p20V_25C.lib}
+LIB=${LIB:-}
+if [ -z "$LIB" ]; then
+  echo "set LIB to the sg13g2 standard-cell liberty file. It is not vendored here:" >&2
+  echo "get it from IHP-Open-PDK, ihp-sg13cmos5l/libs.ref/sg13cmos5l_stdcell/lib/" >&2
+  exit 2
+fi
+SRAMLIB=${SRAMLIB:-}
+if [ -z "$SRAMLIB" ]; then
+  echo "set SRAMLIB to the SRAM liberty file, from the same PDK" >&2
+  exit 2
+fi
 YOSYS=${YOSYS:-yowasp-yosys}
 OUT="$ROOT/build/synth"
 mkdir -p "$OUT"
