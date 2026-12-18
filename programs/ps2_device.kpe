@@ -23,13 +23,13 @@
         WDOG 0
         DRIVE 1, 1              ; clock idle high
         DRIVE 2, 1              ; data idle high
-        WAIT 4800               ; idle before the frame
+        WAIT 3200               ; idle before the frame
 
 ; ---- start bit: 0 ----------------------------------------------------------
         DRIVE 2, 0
-        WAIT 2372
+        WAIT 1582
         DRIVE 1, 0              ; falling edge: the host samples the data here
-        WAIT 2404
+        WAIT 1603
         DRIVE 1, 1              ; rising edge: the data may change now
         ; The start bit's own path is shorter than a loop iteration by the
         ; instructions the loop spends fetching the next bit, so it is padded to
@@ -49,9 +49,9 @@ d0:
         DRIVE 2, 0
         NOP                     ; keeps both paths the same length
 dset:
-        WAIT 2372
+        WAIT 1582
         DRIVE 1, 0
-        WAIT 2404
+        WAIT 1603
         DRIVE 1, 1
         SHR R0, R0, 1
         SUB R1, R1, 1
@@ -67,9 +67,9 @@ parity:
         NOP
         NOP
         DRIVE 2, 0
-        WAIT 2372
+        WAIT 1582
         DRIVE 1, 0
-        WAIT 2404
+        WAIT 1603
         DRIVE 1, 1
 
 ; ---- stop bit: 1 -----------------------------------------------------------
@@ -83,10 +83,10 @@ parity:
         NOP
         NOP
         DRIVE 2, 1
-        WAIT 2372
+        WAIT 1582
         DRIVE 1, 0
-        WAIT 2404
+        WAIT 1603
         DRIVE 1, 1
 
-        WAIT 4800               ; leave the lines idle
+        WAIT 3200               ; leave the lines idle
         HALT

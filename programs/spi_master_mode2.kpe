@@ -10,12 +10,12 @@
 ;
 ; 1 MHz SCK at 60 MHz = 60 clocks per bit. CPHA=0 changes data on the trailing
 ; edge, so the next bit is computed during the low half and driven immediately
-; after the clock rises. WAIT 14 holds 16 clocks, so each half is 30 clocks.
+; after the clock rises. WAIT 10 holds 16 clocks, so each half is 30 clocks.
 ; See docs/protocol-programs.md for the instruction count.
         WDOG 0
         DRIVE 1, 1              ; SCK high: mode 2 idle level
         DRIVE 3, 1              ; CS idle high
-        WAIT 20
+        WAIT 14
         DRIVE 3, 0              ; CS asserted
         SET R0, 0xA5
         SET R1, 8
@@ -40,7 +40,7 @@ spiloop:
         SHL R0, R0, 1
         SHR R3, R0, 7
         AND R3, R3, 1
-        WAIT 14                 ; low half
+        WAIT 10                 ; low half
         DRIVE 1, 1              ; trailing edge: MOSI may change now
         BRANCH_Z mosi0
         DRIVE 2, 1
@@ -51,7 +51,7 @@ mosi0:
 mosi_done:
         SUB R1, R1, 1
         BRANCH_Z spidone
-        WAIT 14                 ; high half
+        WAIT 10                 ; high half
         BRANCH spiloop
 spidone:
         DRIVE 3, 1              ; CS released

@@ -20,9 +20,9 @@ usage: ps2_rx_timeout_check.py <capture_bin> <prog.hex> <out.csv> <cycles> <byte
 import subprocess
 import sys
 
-CLOCK_HZ = 60_000_000
+CLOCK_HZ = 40_000_000
 PS2_HZ = 12_500
-BIT_PERIOD = CLOCK_HZ // PS2_HZ      # 4800
+BIT_PERIOD = -(-CLOCK_HZ // PS2_HZ)      # 4800
 HALF = BIT_PERIOD // 2
 
 CLK_PIN = 1          # ui_in[1]

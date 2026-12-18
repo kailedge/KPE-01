@@ -25,7 +25,7 @@ import os
 import subprocess
 import sys
 
-CLOCK_HZ = 60_000_000
+CLOCK_HZ = 40_000_000
 SCK_HZ = 1_000_000
 BIT_PERIOD = CLOCK_HZ // SCK_HZ     # 60 clocks
 TOLERANCE = 2

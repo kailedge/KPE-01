@@ -10,9 +10,9 @@ usage: ps2_check.py <capture.csv> [expected_byte]
 """
 import sys
 
-CLOCK_HZ = 60_000_000
+CLOCK_HZ = 40_000_000
 PS2_HZ = 12_500
-BIT_PERIOD = CLOCK_HZ // PS2_HZ      # 4800 clocks
+BIT_PERIOD = -(-CLOCK_HZ // PS2_HZ)      # 4800 clocks
 TOLERANCE = 2
 
 CLK_BIT = 1

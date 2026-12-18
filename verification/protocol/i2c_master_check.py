@@ -29,7 +29,7 @@ that only differ in their wait constants.
 import subprocess
 import sys
 
-CLOCK_HZ = 60_000_000
+CLOCK_HZ = 40_000_000
 DEFAULT_I2C_HZ = 100_000
 TOLERANCE = 2
 
@@ -82,7 +82,7 @@ def main():
     cap, hexf, csvf, cycles = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
     want = int(sys.argv[5], 0)
     bus_hz = int(sys.argv[6], 0) if len(sys.argv) > 6 else DEFAULT_I2C_HZ
-    half_period = CLOCK_HZ // bus_hz // 2
+    half_period = -(-CLOCK_HZ // bus_hz) // 2
     ns_per_clock = 1e9 / CLOCK_HZ
     mode_name = "fast" if bus_hz > 100_000 else "standard"
     min_low_ns, min_high_ns = TIMING_MIN_NS[mode_name]

@@ -24,13 +24,13 @@
         PIN_MODE 1, OPEN_DRAIN
         DRIVE 8, 1              ; release SCL
         DRIVE 9, 1              ; release SDA
-        WAIT 200                ; let the bus settle high before touching it
+        WAIT 134                ; let the bus settle high before touching it
 
 ; ---- START: SDA falls while SCL is high ------------------------------------
         DRIVE 9, 0
-        WAIT 296
+        WAIT 198
         DRIVE 8, 0              ; SCL low; the start condition is complete
-        WAIT 296
+        WAIT 198
 
 ; ---- eight data bits, MSB first --------------------------------------------
         SET R0, 0xA5
@@ -45,10 +45,10 @@ sda0:
         DRIVE 9, 0              ; pull SDA low: a zero
         NOP                     ; keeps both paths the same length
 sda_done:
-        WAIT 278                ; SDA settled while SCL is low; 278 + 22 cycles
+        WAIT 186                ; SDA settled while SCL is low; 278 + 22 cycles
                                 ; of loop overhead = the 300-clock low phase
         DRIVE 8, 1              ; release SCL: the slave samples SDA now
-        WAIT 296
+        WAIT 198
         DRIVE 8, 0              ; SCL low again
         SHL R0, R0, 1
         SUB R1, R1, 1
@@ -58,9 +58,9 @@ sda_done:
 ; ---- the ninth clock: release SDA and read the acknowledge -----------------
 ackclk:
         DRIVE 9, 1              ; release SDA so the slave can pull it low
-        WAIT 288                ; 288 + 12 cycles of entry overhead = 300
+        WAIT 192                ; 288 + 12 cycles of entry overhead = 300
         DRIVE 8, 1              ; SCL high
-        WAIT 56                 ; let SDA settle before sampling
+        WAIT 38                 ; let SDA settle before sampling
         SAMPLE 9, R2            ; R2 bit 0 = the acknowledge bit, 0 means ACK
         AND R2, R2, 1
         BRANCH_Z got_ack
@@ -70,18 +70,18 @@ got_ack:
         DRIVE 1, 0              ; SDA was low: acknowledged
         NOP
 nack_done:
-        WAIT 228                ; 8 clocks fewer, for the five above
+        WAIT 152                ; 8 clocks fewer, for the five above
         DRIVE 8, 0
-        WAIT 296
+        WAIT 198
 
 ; ---- STOP: SDA rises while SCL is high -------------------------------------
 ; SDA has to be low before the stop, or releasing it produces no edge at all
 ; and the slave sees the bus simply go idle instead of a stop. The acknowledge
 ; clock left SDA released, so pull it low first, while SCL is still low.
         DRIVE 9, 0              ; SDA low, with SCL low: a valid data change
-        WAIT 296
+        WAIT 198
         DRIVE 8, 1              ; SCL high
-        WAIT 296
+        WAIT 198
         DRIVE 9, 1              ; release SDA: the stop condition
-        WAIT 296
+        WAIT 198
         HALT

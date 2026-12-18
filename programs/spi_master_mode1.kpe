@@ -9,12 +9,12 @@
 ; Sends 0xA5 and keeps the byte it received in R2.
 ;
 ; 1 MHz SCK at 60 MHz = 60 clocks per bit. The wait constants come from the
-; instruction counts in docs/protocol-programs.md: WAIT 24 holds 26 clocks and
-; WAIT 4 holds 6, so the high half is 30 clocks and the low half 30.
+; instruction counts in docs/protocol-programs.md: WAIT 16 holds 26 clocks and
+; WAIT 3 holds 6, so the high half is 30 clocks and the low half 30.
         WDOG 0
         DRIVE 1, 0              ; SCK low: mode 1 idle level
         DRIVE 3, 1              ; CS idle high, so asserting it is a real edge
-        WAIT 20
+        WAIT 14
         DRIVE 3, 0              ; CS asserted
         SET R0, 0xA5            ; the byte to send
         SET R1, 8
@@ -32,12 +32,12 @@ mosi0:
         NOP                     ; keeps both paths the same length
 mosi_done:
         DRIVE 1, 1              ; leading edge
-        WAIT 24                 ; high half, 26 clocks plus the two above
+        WAIT 16                 ; high half, 26 clocks plus the two above
         DRIVE 1, 0              ; trailing edge: the slave samples MOSI here
         SAMPLE 1, R4            ; and the master samples MISO on the same edge
         SHL R2, R2, 1
         OR  R2, R2, R4
-        WAIT 4                  ; low half
+        WAIT 3                  ; low half
         SHL R0, R0, 1
         SUB R1, R1, 1
         BRANCH_Z spidone

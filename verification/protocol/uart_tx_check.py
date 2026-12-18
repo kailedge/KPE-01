@@ -23,9 +23,9 @@ usage: uart_tx_check.py <capture.csv> [expected_byte] [bit_period]
 import sys
 
 PIN = 0                    # the UART line is bit 0 of uo_out
-CLOCK_HZ = 60_000_000
+CLOCK_HZ = 40_000_000
 BAUD = 9600
-BIT_PERIOD = CLOCK_HZ // BAUD      # 6250 exactly
+BIT_PERIOD = -(-CLOCK_HZ // BAUD)      # 6250 exactly
 TOLERANCE = 2
 
 

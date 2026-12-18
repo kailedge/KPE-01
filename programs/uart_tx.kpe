@@ -1,6 +1,10 @@
 ; uart_tx.kpe - UART transmitter.
 ;
-; 9600 baud at a 60 MHz clock = 6250 clocks per bit exactly.
+; 9600 baud at the rated 40 MHz clock: 40,000,000 / 9600 = 4166.67, rounded UP
+; to 4167 clocks per bit. Rounding policy: integer division of the clock by the
+; baud rate, always rounded up, because a period that is too short makes the
+; receiver sample early and a period that is too long only makes the frame
+; slightly slow. 4167 clocks gives 9599.23 baud, 0.008 per cent below 9600.
 ; Pin 0 (uo_out[0]) is TX. Idle high, start bit low, 8 data bits LSB first,
 ; stop bit high. Sends 0xA5 once and halts.
 ;
@@ -10,9 +14,9 @@
 ; just an untidy waveform. See docs/protocol-programs.md for the arithmetic.
         SET R0, 0xA5            ; the byte to send
         DRIVE 0, 1              ; idle high
-        WAIT 6248               ; idle before the frame, not part of a bit
+        WAIT 4165               ; idle before the frame, not part of a bit
         DRIVE 0, 0              ; start bit
-        WAIT 6240               ; 6240 + 10 cycles of overhead = 6250
+        WAIT 4157               ; 4157 + 10 cycles of overhead = 4167
         SET R1, 8               ; eight data bits
 loop:
         AND R2, R0, 1           ; isolate bit 0, sets Z from it
@@ -23,7 +27,7 @@ send0:
         DRIVE 0, 0
         NOP                     ; keeps both paths the same length
 shift:
-        WAIT 6232               ; 6232 + 18 cycles of loop overhead = 6250
+        WAIT 4149               ; 4149 + 18 cycles of loop overhead = 4167
         SHR R0, R0, 1
         SUB R1, R1, 1
         BRANCH_Z stop
@@ -37,5 +41,5 @@ stop:
         NOP
         NOP
         DRIVE 0, 1              ; stop bit, held for a whole bit
-        WAIT 6250
+        WAIT 4167
         HALT
