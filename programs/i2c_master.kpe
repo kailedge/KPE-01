@@ -21,9 +21,9 @@
 
 ; ---- START: SDA falls while SCL is high ------------------------------------
         DRIVE 9, 0
-        WAIT 198
+        WAIT 190
         DRIVE 8, 0              ; SCL low; the start condition is complete
-        WAIT 198
+        WAIT 190
 
 ; ---- eight data bits, MSB first --------------------------------------------
         SET R0, 0xA5
@@ -41,7 +41,7 @@ sda_done:
         WAIT 186                ; SDA settled while SCL is low; 278 + 22 cycles
                                 ; of loop overhead = the 300-clock low phase
         DRIVE 8, 1              ; release SCL: the slave samples SDA now
-        WAIT 198
+        WAIT 190
         DRIVE 8, 0              ; SCL low again
         SHL R0, R0, 1
         SUB R1, R1, 1
@@ -57,16 +57,16 @@ ackclk:
         SAMPLE 9, R2            ; R2 bit 0 = the acknowledge bit, 0 means ACK
         WAIT 158
         DRIVE 8, 0
-        WAIT 198
+        WAIT 190
 
 ; ---- STOP: SDA rises while SCL is high -------------------------------------
 ; SDA has to be low before the stop, or releasing it produces no edge at all
 ; and the slave sees the bus simply go idle instead of a stop. The acknowledge
 ; clock left SDA released, so pull it low first, while SCL is still low.
         DRIVE 9, 0              ; SDA low, with SCL low: a valid data change
-        WAIT 198
+        WAIT 190
         DRIVE 8, 1              ; SCL high
-        WAIT 198
+        WAIT 190
         DRIVE 9, 1              ; release SDA: the stop condition
-        WAIT 198
+        WAIT 190
         HALT

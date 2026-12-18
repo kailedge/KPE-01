@@ -10,9 +10,9 @@
 ; just an untidy waveform. See docs/protocol-programs.md for the arithmetic.
         SET R0, 0xA5            ; the byte to send
         DRIVE 0, 1              ; idle high
-        WAIT 2082               ; idle before the frame, not part of a bit
+        WAIT 2076               ; idle before the frame, not part of a bit
         DRIVE 0, 0              ; start bit
-        WAIT 2077               ; 3115 + 10 cycles of overhead = 3125
+        WAIT 2073               ; 2073 + 10 cycles of overhead = 2083
         SET R1, 8               ; eight data bits
 loop:
         AND R2, R0, 1           ; isolate bit 0, sets Z from it
@@ -23,7 +23,7 @@ send0:
         DRIVE 0, 0
         NOP                     ; keeps both paths the same length
 shift:
-        WAIT 2072               ; 3107 + 18 cycles of loop overhead = 3125
+        WAIT 2065               ; 2065 + 18 cycles of loop overhead = 2083
         SHR R0, R0, 1
         SUB R1, R1, 1
         BRANCH_Z stop

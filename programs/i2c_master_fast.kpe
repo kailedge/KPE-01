@@ -41,9 +41,9 @@ sda0:
         DRIVE 9, 0              ; pull SDA low: a zero
         NOP                     ; keeps both paths the same length
 sda_done:
-        WAIT 10                 ; 60 clocks here + 20 of loop overhead = 80 low
+        WAIT 30                 ; 60 clocks here + 20 of loop overhead = 80 low
         DRIVE 8, 1              ; release SCL: the slave samples SDA now
-        WAIT 11                 ; 68 + 2 = the 70-clock high phase
+        WAIT 46                 ; 68 + 2 = the 70-clock high phase
         DRIVE 8, 0              ; SCL low again
         SHL R0, R0, 1
         SUB R1, R1, 1
@@ -53,11 +53,11 @@ sda_done:
 ; ---- the ninth clock: release SDA and read the acknowledge -----------------
 ackclk:
         DRIVE 9, 1              ; release SDA so the slave can pull it low
-        WAIT 12                 ; 70 + 10 of entry overhead = the 80-clock low
+        WAIT 40                 ; 70 + 10 of entry overhead = the 80-clock low
         DRIVE 8, 1              ; SCL high
         WAIT 2                  ; 10
         SAMPLE 9, R2            ; R2 bit 0 = the acknowledge bit, 0 means ACK
-        WAIT 10                 ; 58, so the high phase is 70
+        WAIT 46                 ; 58, so the high phase is 70
         DRIVE 8, 0
         WAIT 12                 ; the low phase before the stop
 
