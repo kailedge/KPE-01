@@ -165,7 +165,7 @@ def main():
         periods = [leading[i + 1] - leading[i] for i in range(len(leading) - 1)]
         want = MODE_BIT_PERIOD[mode]
         print("  bit period: %s clocks (expected %d, %.0f kHz at %d Hz)"
-              % (periods, want, CLOCK_HZ / want, CLOCK_HZ))
+              % (periods, want, CLOCK_HZ / want / 1000.0, CLOCK_HZ))
         for p in periods:
             if abs(p - want) > PERIOD_TOLERANCE:
                 failures.append("bit period %d is outside %d +/- %d"
@@ -237,7 +237,7 @@ def main():
     want = MODE_BIT_PERIOD[mode]
     print("  ok   mode %d: 8 clocks at %d clocks each (%.0f kHz), idle level %d, data changes "
           "on the %s edge, sent %02x, received %02x"
-          % (mode, want, CLOCK_HZ / want, idle, "trailing" if cpha == 0 else "leading",
+          % (mode, want, CLOCK_HZ / want / 1000.0, idle, "trailing" if cpha == 0 else "leading",
              mosi_want, miso_want))
     return 0
 
