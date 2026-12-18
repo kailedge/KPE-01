@@ -40,7 +40,7 @@ spiloop:
         SHL R0, R0, 1
         SHR R3, R0, 7
         AND R3, R3, 1
-        WAIT 10                 ; low half
+        WAIT 4                 ; low half, 20 clocks including overhead
         DRIVE 1, 1              ; trailing edge: MOSI may change now
         BRANCH_Z mosi0
         DRIVE 2, 1
@@ -51,7 +51,7 @@ mosi0:
 mosi_done:
         SUB R1, R1, 1
         BRANCH_Z spidone
-        WAIT 10                 ; high half
+        WAIT 4                 ; high half, 20 clocks including overhead
         BRANCH spiloop
 spidone:
         DRIVE 3, 1              ; CS released
