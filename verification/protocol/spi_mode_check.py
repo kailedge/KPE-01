@@ -37,7 +37,14 @@ import sys
 
 CLOCK_HZ = 40_000_000
 SCK_HZ = 1_000_000
-BIT_PERIOD = CLOCK_HZ // SCK_HZ      # 60 clocks
+# Declared bit period per mode, in clocks at the 40 MHz rating.
+# Modes 0, 1 and 2 run at 1 MHz: 40 clocks exactly.
+# Mode 3 is the approved exception: its loop body costs 43 cycles before any
+# wait, so 1 MHz (40 clocks) is not reachable at this rating. The project owner
+# accepted 784 kHz for mode 3 on 18 December 2026, which is 40 MHz / 51 = 784 kHz
+# at a 51-clock bit period. Nothing else about mode 3 changes.
+MODE_BIT_PERIOD = {0: 40, 1: 40, 2: 40, 3: 51}
+BIT_PERIOD = CLOCK_HZ // SCK_HZ
 PERIOD_TOLERANCE = 2
 EDGE_WINDOW = 6                      # a data change is allowed this near its edge
 
@@ -156,11 +163,13 @@ def main():
         failures.append("expected 8 clock pulses, saw %d" % len(leading))
     if len(leading) > 1:
         periods = [leading[i + 1] - leading[i] for i in range(len(leading) - 1)]
-        print("  bit period: %s clocks (expected %d)" % (periods, BIT_PERIOD))
+        want = MODE_BIT_PERIOD[mode]
+        print("  bit period: %s clocks (expected %d, %.0f kHz at %d Hz)"
+              % (periods, want, CLOCK_HZ / want, CLOCK_HZ))
         for p in periods:
-            if abs(p - BIT_PERIOD) > PERIOD_TOLERANCE:
+            if abs(p - want) > PERIOD_TOLERANCE:
                 failures.append("bit period %d is outside %d +/- %d"
-                                % (p, BIT_PERIOD, PERIOD_TOLERANCE))
+                                % (p, want, PERIOD_TOLERANCE))
 
     # 3. framing
     if leading:
@@ -225,9 +234,10 @@ def main():
         print("  FAIL %s" % msg)
     if failures:
         return 1
-    print("  ok   mode %d: 8 clocks at %d clocks each, idle level %d, data changes on the "
-          "%s edge, sent %02x, received %02x"
-          % (mode, BIT_PERIOD, idle, "trailing" if cpha == 0 else "leading",
+    want = MODE_BIT_PERIOD[mode]
+    print("  ok   mode %d: 8 clocks at %d clocks each (%.0f kHz), idle level %d, data changes "
+          "on the %s edge, sent %02x, received %02x"
+          % (mode, want, CLOCK_HZ / want, idle, "trailing" if cpha == 0 else "leading",
              mosi_want, miso_want))
     return 0
 
