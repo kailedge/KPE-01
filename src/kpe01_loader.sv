@@ -260,8 +260,15 @@ module kpe01_loader #(
         end
       end
 
-      if (!cfg_mode) begin
+      // Configuration ownership is released permanently. The top drops cfg_mode
+      // when `configured` rises, but the loader must not depend on that alone:
+      // with `configured` set it ignores every received byte, so no frame can
+      // queue a reply or reopen a transaction after the pads are handed over.
+      // That is what makes "configuration mode is not released while a reply is
+      // outstanding" a property of the loader on its own, not only of the top.
+      if (!cfg_mode || configured) begin
         st <= S_OPCODE; unlocked <= 1'b0; reply_kind <= 2'd0; err_code <= 8'h00;
+        reply_left <= 8'd0;
       end else begin
         // ---- byte-gap timeout --------------------------------------
         if (sck_rise || sck_fall) gap_cnt <= '0;
