@@ -15,6 +15,9 @@ Fast-corner timing estimate: 98.86 MHz.
 Frequency estimates are based on post-route static timing analysis across three
 process-voltage-temperature corners.
 Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
+Status: physically implemented, functionally verified and timing-closed at 40 MHz.
+Antenna cleanup is complete: zero violating nets. Precheck on this commit is
+pending and is updated when that job runs.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 
