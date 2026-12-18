@@ -1,18 +1,19 @@
 # KPE-01 release candidate: freeze status
 
-Classification, in the owner's words: **release candidate, conditionally ready for
-sign-off.** The condition is one outstanding check, named in item 1 below.
+Classification: **release candidate, every checklist item met.** The one
+condition that was outstanding, a precheck on the exact commit, is now met at
+5b859e2 and the repository's status line reports it.
 
 ## Checklist
 
-1. **Precheck on the exact final commit: NOT MET.**
-   The run that produced this GDS (50280719374, head ed8cd33) had its precheck and
-   gate-level jobs fail without ever starting: zero steps, empty runner name, failed
-   within seconds, four attempts, while the same label served the gds job earlier in
-   the same run. That is a runner-availability failure, not a result, and it is not
-   counted as a pass. A build of the final commit eb2c68d is queued as run
-   50336367566; this item stays open until a precheck actually executes and passes on
-   that commit.
+1. **Precheck on the exact commit: MET at 5b859e2.**
+   Run 50352748413 at commit 5b859e2 ran every job with a real runner: gds
+   success (7 steps), gl_test success (6 steps), precheck success (4 steps) with
+   all 10 checks green, docs success; the viewer failed at its checkout step,
+   which is the private-repo pages limitation and outside the engineering
+   assessment. The earlier runs that failed with zero steps and no runner were an
+   outage and were never counted as passes. The status line in the repository now
+   states the precheck result.
 
 2. **Final-netlist gate-level simulation logs: MET.**
    `gl_test.log`: the project's own test/test.py under cocotb 1.8 with iverilog,
