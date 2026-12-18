@@ -10,8 +10,9 @@ Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 
-Status: physically implemented, functionally verified and timing-closed at 40 MHz,
-with antenna cleanup outstanding.
+Status: physically implemented, functionally verified and timing-closed at 40 MHz.
+Antenna cleanup is complete: zero violating nets. Precheck on this commit is
+pending and is updated when that job runs.
 
 ## How it works
 
