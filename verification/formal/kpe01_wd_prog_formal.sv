@@ -110,7 +110,11 @@ module kpe01_wd_prog_formal (
   always @(posedge clk) if (rst_n && f_pv) begin
     // 1. The counter advances by exactly one per in-progress cycle until it
     //    reaches the programmed limit, and stops there: no skipping, no runaway.
-    a_wd_counter_steps: assert (debug_watchdog <= 16'd3);
+    // Checked from reset only, which is what mode bmc gives: the induction step
+    // cannot prove this, because an arbitrary state may hold the power-on limit
+    // of 65535 with a counter that has no reason to stop. From reset with this
+    // image the whole execution is covered, because the program halts.
+    a_wd_counter_steps: assert (debug_watchdog <= 16'd2);
     // 2. Expiry at the exact programmed threshold: with WDOG 3 the trip happens
     //    on the cycle after the counter reaches 2, not before.
     a_wd_trip_after_threshold: assert (!f_prev_trip || (halted && error));
