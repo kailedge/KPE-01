@@ -18,6 +18,20 @@ Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. Precheck on this commit is
 pending and is updated when that job runs.
+
+The CI checks on the published commit have not run because no runner was
+available. They are pending, not a result: the jobs failed before executing a
+single step, which you can see in the Actions tab as zero-step failures.
+
+Evidence in the repository, so it does not depend on the Actions tab:
+
+- `reports/gatelevel-simulation.log` - gate-level simulation of the final netlist,
+  the project's own test under cocotb and iverilog with the open IHP cell models,
+  passing with 0 failures.
+- `reports/timing-3corner/` - post-route static timing for all three corners, from
+  the build that carries the antenna diodes.
+- `reports/release-status.md` - the freeze checklist, what is met, and what is
+  still pending.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 
