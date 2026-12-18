@@ -22,7 +22,7 @@ module kpe01_wd_edge_formal (
   assign rst_n = (rst_cnt == 2'd3);
 
   localparam int unsigned DEPTH = 8;
-  localparam logic [31:0] IMG0 = 32'h38000002;   // WDOG 2
+  localparam logic [31:0] IMG0 = 32'h38000008;   // WDOG 8 (enough for the fetch before the wait)
   localparam logic [31:0] IMG1 = 32'h28000001;   // WAIT_EDGE pin 0, RISING, no timeout
   localparam logic [31:0] IMG2 = 32'h18000000;   // HALT
   localparam logic [31:0] IMG3 = 32'h18000000;   // HALT
