@@ -29,12 +29,12 @@ mosi0:
         DRIVE 2, 0
         NOP                     ; keeps both paths the same length
 mosi_done:
-        WAIT 10                 ; first half period
+        WAIT 4                 ; first half period
         DRIVE 1, 1              ; rising edge: the slave samples MOSI now
         SAMPLE 1, R4            ; and the master samples MISO on the same edge
         SHL R2, R2, 1
         OR  R2, R2, R4
-        WAIT 10                 ; second half period
+        WAIT 4                 ; second half period
         DRIVE 1, 0              ; falling edge: MOSI may change now
         SHL R0, R0, 1
         SUB R1, R1, 1

@@ -20,7 +20,7 @@
 
 ; ---- wait for the start bit ------------------------------------------------
         WAIT_EDGE 0, FALLING, 0 ; blocks until the line goes low
-        WAIT 6250               ; 1.5 bit periods: the centre of bit 0
+        WAIT 7290               ; 1.5 bit periods: the centre of bit 0
                                 ; (9375 minus the WAIT's own 2 cycles)
 
 ; ---- eight data bits, LSB first --------------------------------------------
@@ -31,7 +31,7 @@ rxloop:
         SHR R0, R0, 1           ; make room at the top for the next bit
         SHL R3, R3, 7
         OR  R0, R0, R3
-        WAIT 4157               ; to the centre of the next bit
+        WAIT 4151               ; to the centre of the next bit
         SUB R1, R1, 1
         BRANCH_Z rxdone
         BRANCH rxloop

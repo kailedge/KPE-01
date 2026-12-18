@@ -16,7 +16,7 @@
 
 ; ---- wait for the start bit ------------------------------------------------
         WAIT_EDGE 0, FALLING, 0 ; blocks until the line goes low
-        WAIT 6250               ; 1.5 bit periods: the centre of bit 0
+        WAIT 7290               ; 1.5 bit periods: the centre of bit 0
                                 ; (9375 minus the WAIT's own 2 cycles)
 
 ; ---- receive eight data bits, LSB first ------------------------------------
@@ -27,7 +27,7 @@ rxloop:
         SHR R0, R0, 1           ; make room at the top for the next bit
         SHL R3, R3, 7
         OR  R0, R0, R3
-        WAIT 4157               ; to the centre of the next bit
+        WAIT 4151               ; to the centre of the next bit
         SUB R1, R1, 1
         BRANCH_Z rxdone
         BRANCH rxloop
@@ -37,7 +37,7 @@ rxdone:
         DRIVE 0, 1              ; the stop bit is high, so hold the line idle
         WAIT 4167
         DRIVE 0, 0              ; start bit
-        WAIT 4161               ; 6240 + 10 cycles of overhead = 6250
+        WAIT 4157               ; 6240 + 10 cycles of overhead = 6250
         SET R1, 8
 txloop:
         AND R2, R0, 1
@@ -48,7 +48,7 @@ tx0:
         DRIVE 0, 0
         NOP                     ; keeps both paths the same length
 txshift:
-        WAIT 4155               ; 6232 + 18 cycles of loop overhead = 6250
+        WAIT 4149               ; 6232 + 18 cycles of loop overhead = 6250
         SHR R0, R0, 1
         SUB R1, R1, 1
         BRANCH_Z txstop

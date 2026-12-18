@@ -32,12 +32,12 @@ mosi0:
         NOP                     ; keeps both paths the same length
 mosi_done:
         DRIVE 1, 1              ; leading edge
-        WAIT 16                 ; high half, 26 clocks plus the two above
+        WAIT 10                 ; high half, 20 clocks including overhead
         DRIVE 1, 0              ; trailing edge: the slave samples MOSI here
         SAMPLE 1, R4            ; and the master samples MISO on the same edge
         SHL R2, R2, 1
         OR  R2, R2, R4
-        WAIT 3                  ; low half
+        WAIT 17                  ; low half, 20 clocks including overhead
         SHL R0, R0, 1
         SUB R1, R1, 1
         BRANCH_Z spidone
