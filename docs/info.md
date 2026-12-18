@@ -9,6 +9,9 @@ process-voltage-temperature corners.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 
+Status: physically implemented, functionally verified and timing-closed at 40 MHz,
+with antenna cleanup outstanding.
+
 ## How it works
 
 KPE-01 is a reprogrammable protocol emulation engine. It is not a fixed
@@ -33,9 +36,12 @@ be push-pull or open drain per pad.
 The ISA is deliberately small: wait, drive, sample, branch, compare, halt, and a
 register ALU with add, subtract, and, or, xor, shifts and compares. Anything a
 protocol needs is built from those. The three worked examples in the repository
-are a UART transmitter and receiver at 9600 baud, an SPI master at 1 MHz and an
-I2C master at 100 kHz using the open-drain path, each with a test that decodes
-the waveform rather than trusting the source.
+are a UART transmitter and receiver at 9600 baud, an SPI master and an I2C master
+at 100 kHz using the open-drain path, each with a test that decodes the waveform
+rather than trusting the source.
+
+SPI: 1 MHz in modes 0, 1 and 2; 784 kHz in mode 3, the rate its loop achieves at
+the rated frequency.
 
 ## How to test
 
@@ -64,9 +70,8 @@ The simplest program to prove the part is alive drives a dedicated output:
 
 `uo_out[0]` then goes high, low, high and stays there. A receiver test is
 stronger: load `programs/uart_rx.kpe`, send a byte into `ui_in[0]` as a 9600 baud
-frame at 6250 clocks per bit (8N1, LSB first), which is 9600 baud at 60 MHz
-and 6400 baud at the 40 MHz rating, and the part
-echoes it back on `uo_out[0]`.
+frame at 4167 clocks per bit (8N1, LSB first), which is 9599.23 baud at the 40 MHz
+rating, an error of 0.008 percent, and the part echoes it back on `uo_out[0]`.
 
 ## External hardware
 
