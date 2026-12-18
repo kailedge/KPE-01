@@ -70,7 +70,11 @@ module kpe01_top_formal (
       // 5. An open-drain pad is never driven high. Reading the pin, not the
       //    core: this is the property that matters, because a pad driving high
       //    fights a slave holding the same line low.
-      a_open_drain_never_high: assert (!(debug_cod & uio_oe) || uio_out == 8'h00);
+      // The pad property is checked in kpe01_top.sv, inside `ifdef FORMAL, where
+      // cfg_mode is in scope. It has to distinguish the branch where the core
+      // owns the pads from the branch where the loader drives uio[3] as SDO, and
+      // this harness cannot see cfg_mode. An earlier per-byte version here was
+      // false in ordinary states (one pad open-drain, another driving high).
 
       // 6. Once the loader has released configuration mode it never takes the
       //    pads back without a reset. Re-entering configuration while a program

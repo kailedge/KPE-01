@@ -1,0 +1,1014 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: kpe01_pkg.sv
+Parsing formal SystemVerilog input from `kpe01_pkg.sv' to AST representation.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: kpe01_loader.sv
+Parsing formal SystemVerilog input from `kpe01_loader.sv' to AST representation.
+Generating RTLIL representation for module `\kpe01_loader'.
+Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: kpe01_loader_formal.sv
+Parsing formal SystemVerilog input from `kpe01_loader_formal.sv' to AST representation.
+Generating RTLIL representation for module `\kpe01_loader_formal'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+Used module:     \kpe01_loader
+Parameter \DEPTH = 128
+Parameter \PCW = 7
+
+4.1.2. Executing AST frontend in derive mode using pre-parsed AST for module `\kpe01_loader'.
+Parameter \DEPTH = 128
+Parameter \PCW = 7
+Generating RTLIL representation for module `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader'.
+Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+
+4.1.3. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+Used module:     $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader
+
+4.1.4. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+Used module:     $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader
+Removing unused module `\kpe01_loader'.
+Removed 1 unused modules.
+Module kpe01_loader_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+Module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:545$proc$1127 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:542$proc$1125 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:534$proc$1121 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:528$proc$1118 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 23 switch rules as full_case in process $kpe01_loader.sv:211$proc$608 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 3 switch rules as full_case in process $kpe01_loader.sv:184$proc$603 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 2 switch rules as full_case in process $kpe01_loader.sv:153$proc$594 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:140$proc$588 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:130$proc$585 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Marked 1 switch rules as full_case in process $kpe01_loader.sv:120$proc$582 in module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 6 redundant assignments.
+Promoted 44 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\kpe01_loader_formal.$kpe01_loader_formal.sv:8$proc$570'.
+  Set init value: \rst_cnt = 2'00
+Found init rule in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:509$proc$1129'.
+  Set init value: \f_past_valid = 1'0
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:545$proc$1127'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:542$proc$1125'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:528$proc$1118'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+Found async reset \rst_n in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~54 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\kpe01_loader_formal.$kpe01_loader_formal.sv:8$proc$570'.
+Creating decoders for process `\kpe01_loader_formal.$kpe01_loader_formal.sv:10$proc$564'.
+     1/1: $0\rst_cnt[1:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:509$proc$1129'.
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:545$proc$1127'.
+     1/1: $0\dbg_snap[31:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:542$proc$1125'.
+     1/1: $0\dbg_tx_last[7:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+     1/2: $0\dbg_txcnt[7:0]
+     2/2: $0\dbg_sckcnt[7:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:528$proc$1118'.
+     1/1: $0\err_last[7:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:512$proc$1103'.
+     1/2: \a_configured_implies_ack_done_EN
+     2/2: \a_no_release_mid_reply_EN
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:510$proc$1102'.
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+     1/198: $4\crc_step$func$kpe01_loader.sv:460$577.$result[15:0]$957
+     2/198: $4\crc_step$func$kpe01_loader.sv:460$577.i[31:0]$961
+     3/198: $4\crc_step$func$kpe01_loader.sv:460$577.x[15:0]$960
+     4/198: $4\crc_step$func$kpe01_loader.sv:460$577.d[7:0]$959
+     5/198: $4\crc_step$func$kpe01_loader.sv:460$577.c[15:0]$958
+     6/198: $4\crc_step$func$kpe01_loader.sv:460$576.$result[15:0]$952
+     7/198: $4\crc_step$func$kpe01_loader.sv:460$576.i[31:0]$956
+     8/198: $4\crc_step$func$kpe01_loader.sv:460$576.x[15:0]$955
+     9/198: $4\crc_step$func$kpe01_loader.sv:460$576.d[7:0]$954
+    10/198: $4\crc_step$func$kpe01_loader.sv:460$576.c[15:0]$953
+    11/198: $4\crc_step$func$kpe01_loader.sv:460$575.$result[15:0]$947
+    12/198: $4\crc_step$func$kpe01_loader.sv:460$575.i[31:0]$951
+    13/198: $4\crc_step$func$kpe01_loader.sv:460$575.x[15:0]$950
+    14/198: $4\crc_step$func$kpe01_loader.sv:460$575.d[7:0]$949
+    15/198: $4\crc_step$func$kpe01_loader.sv:460$575.c[15:0]$948
+    16/198: $4\crc_step$func$kpe01_loader.sv:460$574.$result[15:0]$942
+    17/198: $4\crc_step$func$kpe01_loader.sv:460$574.i[31:0]$946
+    18/198: $4\crc_step$func$kpe01_loader.sv:460$574.x[15:0]$945
+    19/198: $4\crc_step$func$kpe01_loader.sv:460$574.d[7:0]$944
+    20/198: $4\crc_step$func$kpe01_loader.sv:460$574.c[15:0]$943
+    21/198: $5$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA[7:0]$924
+    22/198: $5$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR[1:0]$923
+    23/198: $4$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA[7:0]$888
+    24/198: $4$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR[1:0]$887
+    25/198: $4\crc_step$func$kpe01_loader.sv:337$573.$result[15:0]$882
+    26/198: $4\crc_step$func$kpe01_loader.sv:337$573.i[31:0]$886
+    27/198: $4\crc_step$func$kpe01_loader.sv:337$573.x[15:0]$885
+    28/198: $4\crc_step$func$kpe01_loader.sv:337$573.d[7:0]$884
+    29/198: $4\crc_step$func$kpe01_loader.sv:337$573.c[15:0]$883
+    30/198: $4$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_ADDR[1:0]$840
+    31/198: $4$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_DATA[7:0]$841
+    32/198: $4\crc_step$func$kpe01_loader.sv:311$572.$result[15:0]$835
+    33/198: $4\crc_step$func$kpe01_loader.sv:311$572.i[31:0]$839
+    34/198: $4\crc_step$func$kpe01_loader.sv:311$572.x[15:0]$838
+    35/198: $4\crc_step$func$kpe01_loader.sv:311$572.d[7:0]$837
+    36/198: $4\crc_step$func$kpe01_loader.sv:311$572.c[15:0]$836
+    37/198: $4\crc_step$func$kpe01_loader.sv:284$571.$result[15:0]$791
+    38/198: $4\crc_step$func$kpe01_loader.sv:284$571.i[31:0]$794
+    39/198: $4\crc_step$func$kpe01_loader.sv:284$571.x[15:0]$793
+    40/198: $4\crc_step$func$kpe01_loader.sv:284$571.d[7:0]$792
+    41/198: $3\crc_step$func$kpe01_loader.sv:284$571.i[31:0]$756
+    42/198: $3\crc_step$func$kpe01_loader.sv:284$571.x[15:0]$755
+    43/198: $3\crc_step$func$kpe01_loader.sv:284$571.d[7:0]$754
+    44/198: $3\crc_step$func$kpe01_loader.sv:284$571.$result[15:0]$753
+    45/198: $3$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA[7:0]$790
+    46/198: $3$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR[1:0]$789
+    47/198: $3$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_DATA[7:0]$788
+    48/198: $3$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_ADDR[1:0]$787
+    49/198: $3\crc_step$func$kpe01_loader.sv:460$577.i[31:0]$786
+    50/198: $3\crc_step$func$kpe01_loader.sv:460$577.x[15:0]$785
+    51/198: $3\crc_step$func$kpe01_loader.sv:460$577.d[7:0]$784
+    52/198: $3\crc_step$func$kpe01_loader.sv:460$577.c[15:0]$783
+    53/198: $3\crc_step$func$kpe01_loader.sv:460$577.$result[15:0]$782
+    54/198: $3\crc_step$func$kpe01_loader.sv:460$576.i[31:0]$781
+    55/198: $3\crc_step$func$kpe01_loader.sv:460$576.x[15:0]$780
+    56/198: $3\crc_step$func$kpe01_loader.sv:460$576.d[7:0]$779
+    57/198: $3\crc_step$func$kpe01_loader.sv:460$576.c[15:0]$778
+    58/198: $3\crc_step$func$kpe01_loader.sv:460$576.$result[15:0]$777
+    59/198: $3\crc_step$func$kpe01_loader.sv:460$575.i[31:0]$776
+    60/198: $3\crc_step$func$kpe01_loader.sv:460$575.x[15:0]$775
+    61/198: $3\crc_step$func$kpe01_loader.sv:460$575.d[7:0]$774
+    62/198: $3\crc_step$func$kpe01_loader.sv:460$575.c[15:0]$773
+    63/198: $3\crc_step$func$kpe01_loader.sv:460$575.$result[15:0]$772
+    64/198: $3\crc_step$func$kpe01_loader.sv:460$574.i[31:0]$771
+    65/198: $3\crc_step$func$kpe01_loader.sv:460$574.x[15:0]$770
+    66/198: $3\crc_step$func$kpe01_loader.sv:460$574.d[7:0]$769
+    67/198: $3\crc_step$func$kpe01_loader.sv:460$574.c[15:0]$768
+    68/198: $3\crc_step$func$kpe01_loader.sv:460$574.$result[15:0]$767
+    69/198: $3\crc_step$func$kpe01_loader.sv:337$573.i[31:0]$766
+    70/198: $3\crc_step$func$kpe01_loader.sv:337$573.x[15:0]$765
+    71/198: $3\crc_step$func$kpe01_loader.sv:337$573.d[7:0]$764
+    72/198: $3\crc_step$func$kpe01_loader.sv:337$573.c[15:0]$763
+    73/198: $3\crc_step$func$kpe01_loader.sv:337$573.$result[15:0]$762
+    74/198: $3\crc_step$func$kpe01_loader.sv:311$572.i[31:0]$761
+    75/198: $3\crc_step$func$kpe01_loader.sv:311$572.x[15:0]$760
+    76/198: $3\crc_step$func$kpe01_loader.sv:311$572.d[7:0]$759
+    77/198: $3\crc_step$func$kpe01_loader.sv:311$572.c[15:0]$758
+    78/198: $3\crc_step$func$kpe01_loader.sv:311$572.$result[15:0]$757
+    79/198: $2$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA[7:0]$742
+    80/198: $2$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR[1:0]$741
+    81/198: $2$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_DATA[7:0]$740
+    82/198: $2$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_ADDR[1:0]$739
+    83/198: $2\crc_step$func$kpe01_loader.sv:460$577.i[31:0]$738
+    84/198: $2\crc_step$func$kpe01_loader.sv:460$577.x[15:0]$737
+    85/198: $2\crc_step$func$kpe01_loader.sv:460$577.d[7:0]$736
+    86/198: $2\crc_step$func$kpe01_loader.sv:460$577.c[15:0]$735
+    87/198: $2\crc_step$func$kpe01_loader.sv:460$577.$result[15:0]$734
+    88/198: $2\crc_step$func$kpe01_loader.sv:460$576.i[31:0]$733
+    89/198: $2\crc_step$func$kpe01_loader.sv:460$576.x[15:0]$732
+    90/198: $2\crc_step$func$kpe01_loader.sv:460$576.d[7:0]$731
+    91/198: $2\crc_step$func$kpe01_loader.sv:460$576.c[15:0]$730
+    92/198: $2\crc_step$func$kpe01_loader.sv:460$576.$result[15:0]$729
+    93/198: $2\crc_step$func$kpe01_loader.sv:460$575.i[31:0]$728
+    94/198: $2\crc_step$func$kpe01_loader.sv:460$575.x[15:0]$727
+    95/198: $2\crc_step$func$kpe01_loader.sv:460$575.d[7:0]$726
+    96/198: $2\crc_step$func$kpe01_loader.sv:460$575.c[15:0]$725
+    97/198: $2\crc_step$func$kpe01_loader.sv:460$575.$result[15:0]$724
+    98/198: $2\crc_step$func$kpe01_loader.sv:460$574.i[31:0]$723
+    99/198: $2\crc_step$func$kpe01_loader.sv:460$574.x[15:0]$722
+   100/198: $2\crc_step$func$kpe01_loader.sv:460$574.d[7:0]$721
+   101/198: $2\crc_step$func$kpe01_loader.sv:460$574.c[15:0]$720
+   102/198: $2\crc_step$func$kpe01_loader.sv:460$574.$result[15:0]$719
+   103/198: $2\crc_step$func$kpe01_loader.sv:337$573.i[31:0]$718
+   104/198: $2\crc_step$func$kpe01_loader.sv:337$573.x[15:0]$717
+   105/198: $2\crc_step$func$kpe01_loader.sv:337$573.d[7:0]$716
+   106/198: $2\crc_step$func$kpe01_loader.sv:337$573.c[15:0]$715
+   107/198: $2\crc_step$func$kpe01_loader.sv:337$573.$result[15:0]$714
+   108/198: $2\crc_step$func$kpe01_loader.sv:311$572.i[31:0]$713
+   109/198: $2\crc_step$func$kpe01_loader.sv:311$572.x[15:0]$712
+   110/198: $2\crc_step$func$kpe01_loader.sv:311$572.d[7:0]$711
+   111/198: $2\crc_step$func$kpe01_loader.sv:311$572.c[15:0]$710
+   112/198: $2\crc_step$func$kpe01_loader.sv:311$572.$result[15:0]$709
+   113/198: $2\crc_step$func$kpe01_loader.sv:284$571.i[31:0]$708
+   114/198: $2\crc_step$func$kpe01_loader.sv:284$571.x[15:0]$707
+   115/198: $2\crc_step$func$kpe01_loader.sv:284$571.d[7:0]$706
+   116/198: $2\crc_step$func$kpe01_loader.sv:284$571.$result[15:0]$705
+   117/198: $1$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA[7:0]$685
+   118/198: $1$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR[1:0]$684
+   119/198: $1$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_DATA[7:0]$683
+   120/198: $1$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_ADDR[1:0]$682
+   121/198: $1\crc_step$func$kpe01_loader.sv:460$577.i[31:0]$681
+   122/198: $1\crc_step$func$kpe01_loader.sv:460$577.x[15:0]$680
+   123/198: $1\crc_step$func$kpe01_loader.sv:460$577.d[7:0]$679
+   124/198: $1\crc_step$func$kpe01_loader.sv:460$577.c[15:0]$678
+   125/198: $1\crc_step$func$kpe01_loader.sv:460$577.$result[15:0]$677
+   126/198: $1\crc_step$func$kpe01_loader.sv:460$576.i[31:0]$676
+   127/198: $1\crc_step$func$kpe01_loader.sv:460$576.x[15:0]$675
+   128/198: $1\crc_step$func$kpe01_loader.sv:460$576.d[7:0]$674
+   129/198: $1\crc_step$func$kpe01_loader.sv:460$576.c[15:0]$673
+   130/198: $1\crc_step$func$kpe01_loader.sv:460$576.$result[15:0]$672
+   131/198: $1\crc_step$func$kpe01_loader.sv:460$575.i[31:0]$671
+   132/198: $1\crc_step$func$kpe01_loader.sv:460$575.x[15:0]$670
+   133/198: $1\crc_step$func$kpe01_loader.sv:460$575.d[7:0]$669
+   134/198: $1\crc_step$func$kpe01_loader.sv:460$575.c[15:0]$668
+   135/198: $1\crc_step$func$kpe01_loader.sv:460$575.$result[15:0]$667
+   136/198: $1\crc_step$func$kpe01_loader.sv:460$574.i[31:0]$666
+   137/198: $1\crc_step$func$kpe01_loader.sv:460$574.x[15:0]$665
+   138/198: $1\crc_step$func$kpe01_loader.sv:460$574.d[7:0]$664
+   139/198: $1\crc_step$func$kpe01_loader.sv:460$574.c[15:0]$663
+   140/198: $1\crc_step$func$kpe01_loader.sv:460$574.$result[15:0]$662
+   141/198: $1\crc_step$func$kpe01_loader.sv:337$573.i[31:0]$661
+   142/198: $1\crc_step$func$kpe01_loader.sv:337$573.x[15:0]$660
+   143/198: $1\crc_step$func$kpe01_loader.sv:337$573.d[7:0]$659
+   144/198: $1\crc_step$func$kpe01_loader.sv:337$573.c[15:0]$658
+   145/198: $1\crc_step$func$kpe01_loader.sv:337$573.$result[15:0]$657
+   146/198: $1\crc_step$func$kpe01_loader.sv:311$572.i[31:0]$656
+   147/198: $1\crc_step$func$kpe01_loader.sv:311$572.x[15:0]$655
+   148/198: $1\crc_step$func$kpe01_loader.sv:311$572.d[7:0]$654
+   149/198: $1\crc_step$func$kpe01_loader.sv:311$572.c[15:0]$653
+   150/198: $1\crc_step$func$kpe01_loader.sv:311$572.$result[15:0]$652
+   151/198: $1\crc_step$func$kpe01_loader.sv:284$571.i[31:0]$651
+   152/198: $1\crc_step$func$kpe01_loader.sv:284$571.x[15:0]$650
+   153/198: $1\crc_step$func$kpe01_loader.sv:284$571.d[7:0]$649
+   154/198: $1\crc_step$func$kpe01_loader.sv:284$571.$result[15:0]$648
+   155/198: $0\prog_start[0:0]
+   156/198: $0\prog_we[0:0]
+   157/198: $1\k[31:0]
+   158/198: $0\word_buf[2][7:0]
+   159/198: $0\word_buf[1][7:0]
+   160/198: $0\word_buf[0][7:0]
+   161/198: $0\pay_buf[3][7:0]
+   162/198: $0\pay_buf[2][7:0]
+   163/198: $0\pay_buf[1][7:0]
+   164/198: $0\pay_buf[0][7:0]
+   165/198: $0\write_count[7:0]
+   166/198: $0\ack_first[0:0]
+   167/198: $0\ack_falls[2:0]
+   168/198: $0\ack_in_flight[0:0]
+   169/198: $0\ack_armed[0:0]
+   170/198: $0\gap_cnt[11:0]
+   171/198: $0\reply_left[7:0]
+   172/198: $0\reply_kind[1:0]
+   173/198: $0\status_idx[7:0]
+   174/198: $0\rb_bidx[7:0]
+   175/198: $0\rb_word[7:0]
+   176/198: $0\rb_addr[6:0]
+   177/198: $0\commit_want[15:0]
+   178/198: $0\commit_len[7:0]
+   179/198: $0\crc_phase[0:0]
+   180/198: $0\crc_lo[7:0]
+   181/198: $0\crc_calc[15:0]
+   182/198: $0\load_done[7:0]
+   183/198: $0\load_base[6:0]
+   184/198: $0\word_idx[1:0]
+   185/198: $0\data_left[9:0]
+   186/198: $0\pay_len[2:0]
+   187/198: $0\pay_n[2:0]
+   188/198: $0\op[7:0]
+   189/198: $0\err_code[7:0]
+   190/198: $0\err_sticky[0:0]
+   191/198: $0\unlocked[0:0]
+   192/198: $0\st[2:0]
+   193/198: $0\configured[0:0]
+   194/198: $0\prog_raddr[6:0]
+   195/198: $0\prog_rsel[0:0]
+   196/198: $0\prog_valid_words[7:0]
+   197/198: $0\prog_wdata[31:0]
+   198/198: $0\prog_addr[6:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+     1/3: $0\sdo_q[0:0]
+     2/3: $0\tx_bit[2:0]
+     3/3: $0\tx_shift[7:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+     1/3: $0\rx_valid[0:0]
+     2/3: $0\rx_byte[7:0]
+     3/3: $0\rx_bit[2:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+     1/3: $0\s3[0:0]
+     2/3: $0\s2[0:0]
+     3/3: $0\s1[0:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:130$proc$585'.
+     1/1: $1\reply_byte[7:0]
+Creating decoders for process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:120$proc$582'.
+     1/1: $1\status_byte[7:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\reply_byte' from process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:130$proc$585'.
+No latch inferred for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\status_byte' from process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:120$proc$582'.
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\kpe01_loader_formal.\rst_cnt' using process `\kpe01_loader_formal.$kpe01_loader_formal.sv:10$proc$564'.
+  created $dff cell `$procdff$3131' with positive edge clock.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\dbg_snap' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:545$proc$1127'.
+  created $adff cell `$procdff$3136' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\dbg_tx_last' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:542$proc$1125'.
+  created $adff cell `$procdff$3141' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\dbg_sckcnt' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+  created $adff cell `$procdff$3146' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\dbg_txcnt' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+  created $adff cell `$procdff$3151' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\err_last' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:528$proc$1118'.
+  created $adff cell `$procdff$3156' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\f_past_valid' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:510$proc$1102'.
+  created $dff cell `$procdff$3157' with positive edge clock.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_we' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3162' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_addr' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3167' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_wdata' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3172' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_valid_words' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3177' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_start' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3182' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_rsel' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3187' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\prog_raddr' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3192' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\configured' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3197' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\st' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3202' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\unlocked' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3207' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\err_sticky' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3212' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\err_code' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3217' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\op' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3222' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_n' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3227' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_len' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3232' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\data_left' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3237' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\word_idx' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3242' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\load_base' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3247' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\load_done' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3252' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_calc' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3257' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_lo' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3262' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_phase' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3267' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\commit_len' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3272' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\commit_want' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3277' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rb_addr' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3282' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rb_word' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3287' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rb_bidx' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3292' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\status_idx' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3297' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\reply_kind' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3302' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\reply_left' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3307' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\gap_cnt' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3312' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\ack_armed' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3317' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\ack_in_flight' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3322' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\ack_falls' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3327' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\ack_first' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3332' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\write_count' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3337' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\k' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3342' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_buf[0]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3347' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_buf[1]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3352' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_buf[2]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3357' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\pay_buf[3]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3362' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\word_buf[0]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3367' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\word_buf[1]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3372' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\word_buf[2]' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3377' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:284$571.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3382' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:284$571.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3387' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:284$571.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3392' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:284$571.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3397' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:311$572.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3402' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:311$572.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3407' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:311$572.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3412' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:311$572.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3417' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:311$572.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3422' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:337$573.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3427' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:337$573.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3432' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:337$573.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3437' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:337$573.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3442' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:337$573.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3447' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$574.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3452' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$574.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3457' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$574.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3462' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$574.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3467' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$574.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3472' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$575.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3477' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$575.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3482' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$575.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3487' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$575.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3492' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$575.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3497' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$576.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3502' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$576.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3507' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$576.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3512' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$576.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3517' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$576.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3522' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$577.$result' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3527' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$577.c' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3532' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$577.d' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3537' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$577.x' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3542' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\crc_step$func$kpe01_loader.sv:460$577.i' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3547' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_ADDR' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3552' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$mem2reg_wr$\pay_buf$kpe01_loader.sv:312$578_DATA' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3557' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_ADDR' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3562' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$mem2reg_wr$\word_buf$kpe01_loader.sv:347$579_DATA' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+  created $adff cell `$procdff$3567' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\tx_shift' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+  created $adff cell `$procdff$3572' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\tx_bit' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+  created $adff cell `$procdff$3577' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\sdo_q' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+  created $adff cell `$procdff$3582' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rx_bit' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+  created $adff cell `$procdff$3587' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rx_valid' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+  created $adff cell `$procdff$3592' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\rx_byte' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+  created $adff cell `$procdff$3597' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\s1' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+  created $adff cell `$procdff$3602' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\s2' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+  created $adff cell `$procdff$3607' with positive edge clock and positive level reset.
+Creating register for signal `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.\s3' using process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+  created $adff cell `$procdff$3612' with positive edge clock and positive level reset.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `kpe01_loader_formal.$kpe01_loader_formal.sv:8$proc$570'.
+Found and cleaned up 1 empty switch in `\kpe01_loader_formal.$kpe01_loader_formal.sv:10$proc$564'.
+Removing empty process `kpe01_loader_formal.$kpe01_loader_formal.sv:10$proc$564'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:509$proc$1129'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:545$proc$1127'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:545$proc$1127'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:542$proc$1125'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:542$proc$1125'.
+Found and cleaned up 2 empty switches in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:534$proc$1121'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:528$proc$1118'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:528$proc$1118'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:512$proc$1103'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:512$proc$1103'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:510$proc$1102'.
+Found and cleaned up 40 empty switches in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:211$proc$608'.
+Found and cleaned up 3 empty switches in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:184$proc$603'.
+Found and cleaned up 2 empty switches in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:153$proc$594'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:140$proc$588'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:130$proc$585'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:130$proc$585'.
+Found and cleaned up 1 empty switch in `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:120$proc$582'.
+Removing empty process `$paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.$kpe01_loader.sv:120$proc$582'.
+Cleaned up 54 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+Optimizing module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+<suppressed ~574 debug messages>
+
+4.3. Executing CHECK pass (checking for obvious problems).
+Checking module kpe01_loader_formal...
+Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+Warning: Wire kpe01_loader_formal.\sck is used but has no driver.
+Warning: Wire kpe01_loader_formal.\sdi is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [31] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [30] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [29] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [28] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [27] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [26] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [25] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [24] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [23] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [22] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [21] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [20] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [19] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [18] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [17] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [16] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [15] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [14] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [13] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [12] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [11] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [10] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [9] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [8] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [7] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [6] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [5] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [4] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [3] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [2] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [1] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [0] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\core_halted is used but has no driver.
+Warning: Wire kpe01_loader_formal.\core_error is used but has no driver.
+Checking module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader...
+Found and reported 37 problems.
+
+4.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$71e120f5101c04b0fcb4b3ccc72e158767ee7df5\kpe01_loader.
+<suppressed ~1 debug messages>
+
+4.5. Executing FUTURE pass.
+
+4.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module kpe01_loader_formal...
+Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+Warning: Wire kpe01_loader_formal.\core_halted is used but has no driver.
+Warning: Wire kpe01_loader_formal.\sdi is used but has no driver.
+Warning: Wire kpe01_loader_formal.\sck is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [31] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [30] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [29] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [28] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [27] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [26] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [25] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [24] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [23] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [22] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [21] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [20] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [19] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [18] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [17] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [16] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [15] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [14] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [13] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [12] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [11] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [10] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [9] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [8] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [7] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [6] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [5] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [4] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [3] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [2] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [1] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\prog_rdata [0] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\core_error is used but has no driver.
+Found and reported 37 problems.
+
+4.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 667 unused cells and 1576 unused wires.
+<suppressed ~739 debug messages>
+
+4.9. Executing OPT pass (performing simple optimizations).
+
+4.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 542 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 463 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 462 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+<suppressed ~240 debug messages>
+Removed a total of 80 cells.
+
+4.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $flatten\dut.$procmux$2269: \dut.ack_armed -> 1'1
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~470 debug messages>
+
+4.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$2413: $auto$opt_reduce.cc:137:opt_pmux$3729
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$2675: { $auto$opt_reduce.cc:137:opt_pmux$3733 $auto$opt_reduce.cc:137:opt_pmux$3731 }
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$2775: $auto$opt_reduce.cc:137:opt_pmux$3735
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$2945: { $flatten\dut.$procmux$2776_CMP $auto$opt_reduce.cc:137:opt_pmux$3737 }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$3734: { $flatten\dut.$procmux$2676_CMP $flatten\dut.$procmux$2677_CMP $flatten\dut.$procmux$2678_CMP $flatten\dut.$procmux$2679_CMP $flatten\dut.$procmux$2776_CMP $flatten\dut.$procmux$2777_CMP }
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 6 changes.
+
+4.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 466 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 464 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 463 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 462 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 461 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 460 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 459 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 458 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 457 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 456 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 455 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 454 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 453 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 452 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 451 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 450 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 449 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
+
+4.9.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 1 unused cells and 105 unused wires.
+<suppressed ~2 debug messages>
+
+4.9.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.9.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.9.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~449 debug messages>
+
+4.9.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$2507: { $flatten\dut.$procmux$2224_CMP $flatten\dut.$procmux$2239_CMP $auto$opt_reduce.cc:137:opt_pmux$3739 $flatten\dut.$procmux$2531_CMP }
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 1 changes.
+
+4.9.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 449 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+4.9.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+
+4.9.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.9.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.9.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~444 debug messages>
+
+4.9.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 0 changes.
+
+4.9.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 449 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+4.9.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+
+4.9.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.9.20. Finished fast OPT passes. (There is nothing left to do.)
+
+4.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell kpe01_loader_formal.$kpe01_loader_formal.sv:10$add$566 ($add).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:463$add$1095 ($add).
+Removed top 2 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:452$add$940 ($add).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:419$add$936 ($add).
+Removed top 2 bits (of 32) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:380$eq$933 ($eq).
+Removed top 1 bits (of 2) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:348$add$929 ($add).
+Removed top 7 bits (of 10) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:345$eq$928 ($eq).
+Removed top 7 bits (of 10) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:344$sub$927 ($sub).
+Removed top 1 bits (of 9) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:319$gt$881 ($gt).
+Removed top 1 bits (of 9) from port A of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:319$add$880 ($add).
+Removed top 1 bits (of 9) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:319$add$880 ($add).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:315$eq$878 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:314$add$876 ($add).
+Removed top 1 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:286$ne$831 ($ne).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:250$eq$701 ($eq).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:247$add$700 ($add).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:237$sub$688 ($sub).
+Removed top 2 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:195$add$607 ($add).
+Removed top 2 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:163$add$597 ($add).
+Removed top 1 bits (of 3) from mux cell kpe01_loader_formal.$flatten\dut.$procmux$2945 ($pmux).
+Removed top 2 bits (of 3) from mux cell kpe01_loader_formal.$flatten\dut.$procmux$2931 ($mux).
+Removed top 1 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2777_CMP2 ($eq).
+Removed top 5 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2777_CMP1 ($eq).
+Removed top 6 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2777_CMP0 ($eq).
+Removed top 5 bits (of 8) from mux cell kpe01_loader_formal.$flatten\dut.$procmux$2772 ($mux).
+Removed top 6 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2739_CMP0 ($eq).
+Removed top 1 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2735_CMP0 ($eq).
+Removed top 7 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2678_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2677_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2676_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2523_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2485_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2308_CMP0 ($eq).
+Removed top 5 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2307_CMP0 ($eq).
+Removed top 6 bits (of 8) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2235_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2180_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell kpe01_loader_formal.$flatten\dut.$procmux$2149_CMP0 ($eq).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1094 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1090 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1086 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1082 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1078 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1074 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1070 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1066 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1061 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1057 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1053 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1049 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1045 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1041 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1037 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1033 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1028 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1024 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1020 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1016 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1012 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1008 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1004 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$1000 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$995 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$991 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$987 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$983 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$979 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$975 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$971 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$967 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$921 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$917 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$913 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$909 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$905 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$901 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$897 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$893 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$827 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$823 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$819 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$815 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$811 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$807 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$803 ($mux).
+Removed top 3 bits (of 16) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:205$ternary$799 ($mux).
+Removed top 4 bits (of 8) from mux cell kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:275$ternary$752 ($mux).
+Removed top 4 bits (of 8) from wire kpe01_loader_formal.$flatten\dut.$kpe01_loader.sv:275$ternary$752_Y.
+Removed top 5 bits (of 8) from wire kpe01_loader_formal.$flatten\dut.$procmux$2772_Y.
+Removed top 2 bits (of 3) from wire kpe01_loader_formal.$flatten\dut.$procmux$2931_Y.
+Removed top 1 bits (of 3) from wire kpe01_loader_formal.$flatten\dut.$procmux$2945_Y.
+
+4.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 0 unused cells and 46 unused wires.
+<suppressed ~1 debug messages>
+
+4.12. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.13. Executing OPT pass (performing simple optimizations).
+
+4.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+4.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 449 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+4.13.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+
+4.13.4. Finished fast OPT passes.
+
+4.14. Executing SORT pass.
+
+4.15. Printing statistics.
+
+=== kpe01_loader_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      467 wires
+     2718 wire bits
+       66 public wires
+      377 public wire bits
+        1 ports
+        1 port bits
+      449 cells
+       11   $add
+       35   $adff
+        3   $and
+        2   $check
+        2   $dff
+       34   $eq
+        2   $gt
+       10   $logic_and
+       11   $logic_not
+        8   $logic_or
+        1   $lt
+      235   $mux
+        6   $ne
+       52   $not
+       17   $pmux
+        6   $reduce_bool
+        6   $reduce_or
+        1   $scopeinfo
+        2   $sub
+        5   $xor
+
+4.16. Executing CHECK pass (checking for obvious problems).
+Checking module kpe01_loader_formal...
+Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.sdi is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.sck is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [15] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [14] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [13] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [12] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [11] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [10] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [9] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [8] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [7] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [6] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [5] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [4] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [3] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [2] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [1] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [0] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [31] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [30] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [29] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [28] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [27] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [26] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [25] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [24] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [23] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [22] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [21] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [20] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [19] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [18] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [17] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [16] is used but has no driver.
+Found and reported 35 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `kpe01_loader_formal'. Setting top module to kpe01_loader_formal.
+
+5.1. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+
+5.2. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+Removed 0 unused modules.
+Module kpe01_loader_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+Warnings: 73 unique messages, 113 total
+End of script. Logfile hash: 0732198f45, time: 0.20s, user: 0.19s, system: 0.01s, MEM: 28.71 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 17% 4x read_verilog (0 sec), 16% 2x hierarchy (0 sec), ...

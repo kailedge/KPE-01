@@ -173,6 +173,31 @@ module kpe01_top (
     .halted(core_halted), .error(core_error)
   );
 
+`ifdef FORMAL
+  // ---- Formal-only properties (never synthesised).
+  logic f_pv_od;
+  initial f_pv_od = 1'b0;
+  always @(posedge clk) f_pv_od <= 1'b1;
+
+  always @(posedge clk) if (rst_n && f_pv_od) begin
+    // An open-drain pad that the CORE is driving must never be driven high. The
+    // statement is per pad, not per byte: the harness version said the whole
+    // byte must be zero whenever any pad is in open-drain mode, which is false
+    // in ordinary states (one pad open-drain, another pad driving high), and
+    // that is why it never proved. It is also restricted to the branch where the
+    // core owns the pads, because in configuration mode uio[3] is the loader's
+    // SDO, driven push-pull by the loader, and the core's open-drain register
+    // has no effect on the pin.
+    a_open_drain_never_high_core_owns: assert (cfg_mode || ((core_od & uio_oe & uio_out) == 8'h00));
+
+    // Reachability of the configuration-branch state that the harness statement
+    // wrongly covered: configuration mode active while the core holds a pad in
+    // open-drain mode. The host can reach it with CMD_START, which starts the
+    // program without releasing configuration mode.
+    c_cfg_with_core_od: cover (cfg_mode && (core_od != 8'h00));
+  end
+`endif
+
   // ---- pad multiplexing ----------------------------------------------
   always_comb begin
     if (cfg_mode) begin

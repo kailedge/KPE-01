@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-16T02:14:25" hostname="modal" package="config" id="0" name="default" tests="8" errors="0" failures="0" time="1" skipped="2">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core_formal.sv:151.7-151.56" time="0" type="ASSERT" location="kpe01_core_formal.sv:151.7-151.56" id="a_error_implies_halted">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core_formal.sv:146.7-147.52" time="0" type="ASSERT" location="kpe01_core_formal.sv:146.7-147.52" id="a_halt_sticky">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core_formal.sv:135.7-136.77" time="0" type="ASSERT" location="kpe01_core_formal.sv:135.7-136.77" id="a_no_exec_outside_image">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core_formal.sv:141.7-141.79" time="0" type="ASSERT" location="kpe01_core_formal.sv:141.7-141.79" id="a_runoff_halts">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core.sv:514.5-514.85" time="0" type="ASSERT" location="kpe01_core.sv:514.5-514.85" id="dut.a_wd_expiry_halts">
+</testcase>
+<testcase classname="default" name="Property ASSERT in kpe01_formal at kpe01_core.sv:519.5-519.86" time="0" type="ASSERT" location="kpe01_core.sv:519.5-519.86" id="dut.a_wd_halt_held">
+</testcase>
+<testcase classname="default" name="Property COVER in kpe01_formal at kpe01_core.sv:527.5-527.33" time="0" type="COVER" location="kpe01_core.sv:527.5-527.33" id="dut.c_wd_expiry">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in kpe01_formal at kpe01_core.sv:532.5-532.69" time="0" type="COVER" location="kpe01_core.sv:532.5-532.69" id="dut.c_wd_expiry_after_counting">
+<skipped />
+</testcase>
+<system-out>SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config/src/kpe01_pkg.sv'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Copy '/downloads/KPE-01_rev0.3/src/kpe01_alu.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config/src/kpe01_alu.sv'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_ff.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config/src/kpe01_progmem_ff.sv'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Copy '/downloads/KPE-01_rev0.3/src/kpe01_core.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config/src/kpe01_core.sv'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_core_prove/config/src/kpe01_core_formal.sv'.
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] engine_0: smtbmc
+SBY  2:14:23 [verification/formal/kpe01_core_prove/config] base: starting process &quot;cd verification/formal/kpe01_core_prove/config/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:248
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:247
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: kpe01_core_formal.sv:115: Warning: Identifier `\S_STOP' is implicitly declared.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_we is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_addr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [31] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [30] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [29] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [28] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [27] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [26] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [25] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [24] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [23] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [22] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [21] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [20] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [19] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [18] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [17] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [16] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [15] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [14] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [13] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [12] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [11] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [10] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [9] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [8] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_wdata [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_rsel is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_raddr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\pins_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\bidir_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\S_STOP is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_start is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\prog_valid_words [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [31] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [30] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [29] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [28] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [27] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [26] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [25] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [24] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [23] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [22] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [21] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [20] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [19] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [18] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [17] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [16] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [15] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [14] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [13] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [12] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [11] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [10] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [9] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [8] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.bidir_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.pins_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_valid_words [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_start is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_rsel is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_raddr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: Warning: Wire kpe01_formal.\dut.prog_we is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] base: finished (returncode=0)
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: starting process &quot;cd verification/formal/kpe01_core_prove/config/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\S_STOP is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.waddr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [31] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [30] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [29] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [28] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [27] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [26] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [25] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [24] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [23] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [22] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [21] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [20] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [19] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [18] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [17] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [16] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [15] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [14] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [13] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [12] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [11] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [10] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [9] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [8] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.g_ff_store.u_progmem.wdata [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_valid_words [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_start is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_rsel is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_raddr [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.prog_we is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.pins_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [7] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [6] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [5] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [4] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [3] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [2] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [1] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: Warning: Wire kpe01_formal.\dut.bidir_in [0] is used but has no driver.
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] prep: finished (returncode=0)
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] smt2: starting process &quot;cd verification/formal/kpe01_core_prove/config/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] smt2: finished (returncode=0)
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: starting process &quot;cd verification/formal/kpe01_core_prove/config; yosys-smtbmc --presat --unroll --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
+SBY  2:14:24 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.basecase: finished (returncode=0)
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: starting process &quot;cd verification/formal/kpe01_core_prove/config; yosys-smtbmc --presat --unroll -i --noprogress -t 20  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Solver: yices
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: ##   0:00:00  Status: passed
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: finished (returncode=0)
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] engine_0.induction: Status returned by engine for induction: pass
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: engine_0 (smtbmc) returned pass for basecase
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: engine_0 (smtbmc) returned pass for induction
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: engine_0 did not produce any traces
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] summary: successful proof by k-induction.
+SBY  2:14:25 [verification/formal/kpe01_core_prove/config] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

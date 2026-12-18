@@ -1,0 +1,186 @@
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_pkg.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_alu.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_alu.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_ff.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_progmem_ff.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_sram.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_progmem_sram.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_core.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_core.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_loader.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_loader.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_top.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_top.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_smt/src/kpe01_top_formal.sv'.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] engine_0: smtbmc yices
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: starting process "cd verification/formal/kpe01_top_prove/config_smt/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:248
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:247
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Resizing cell port kpe01_top_formal.dut.debug_prog_addr from 8 bits to 7 bits.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ena is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\ui_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\uio_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] base: finished (returncode=0)
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: starting process "cd verification/formal/kpe01_top_prove/config_smt/model; yosys -ql design_prep.log design_prep.ys"
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] prep: finished (returncode=0)
+SBY  2:10:01 [verification/formal/kpe01_top_prove/config_smt] smt2: starting process "cd verification/formal/kpe01_top_prove/config_smt/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] smt2: finished (returncode=0)
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: starting process "cd verification/formal/kpe01_top_prove/config_smt; yosys-smtbmc -s yices --presat --unroll --noprogress -t 30  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 20..
+SBY  2:10:02 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 20..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 21..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 21..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 22..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 22..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 23..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 23..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 24..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 24..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 25..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 25..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 26..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 26..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 27..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 27..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 28..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 28..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 29..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 29..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: ##   0:00:01  Status: passed
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: finished (returncode=0)
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: starting process "cd verification/formal/kpe01_top_prove/config_smt; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 30  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Solver: yices
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 30..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 29..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 28..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 27..
+SBY  2:10:03 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 26..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 25..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 24..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 23..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 22..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 21..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY  2:10:04 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY  2:10:05 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:01  Trying induction in step 18..
+SBY  2:10:05 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:01  Trying induction in step 17..
+SBY  2:10:05 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:01  Trying induction in step 16..
+SBY  2:10:05 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:01  Trying induction in step 15..
+SBY  2:10:06 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:03  Trying induction in step 14..
+SBY  2:10:07 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:03  Trying induction in step 13..
+SBY  2:10:07 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:03  Trying induction in step 12..
+SBY  2:10:07 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:03  Trying induction in step 11..
+SBY  2:10:07 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:03  Trying induction in step 10..
+SBY  2:10:07 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:04  Trying induction in step 9..
+SBY  2:10:08 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:04  Trying induction in step 8..
+SBY  2:10:08 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:04  Trying induction in step 7..
+SBY  2:10:08 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:04  Trying induction in step 6..
+SBY  2:10:08 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:05  Trying induction in step 5..
+SBY  2:10:09 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:05  Trying induction in step 4..
+SBY  2:10:09 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:05  Trying induction in step 3..
+SBY  2:10:09 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:06  Trying induction in step 2..
+SBY  2:10:10 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:06  Trying induction in step 1..
+SBY  2:10:10 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:06  Trying induction in step 0..
+SBY  2:10:10 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Temporal induction failed!
+SBY  2:10:10 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Assert failed in kpe01_top_formal: a_open_drain_never_high
+SBY  2:10:10 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: ##   0:00:07  Status: failed
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: finished (returncode=1)
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] engine_0.induction: Status returned by engine for induction: FAIL
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:09 (9)
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:09 (9)
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary: engine_0 (smtbmc yices) returned pass for basecase
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary: engine_0 (smtbmc yices) returned FAIL for induction
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary: counterexample trace [induction]: verification/formal/kpe01_top_prove/config_smt/engine_0/trace_induct.vcd
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] summary:   failed assertion kpe01_top_formal.a_open_drain_never_high at kpe01_top_formal.sv:73.7-73.82
+SBY  2:10:11 [verification/formal/kpe01_top_prove/config_smt] DONE (UNKNOWN, rc=4)

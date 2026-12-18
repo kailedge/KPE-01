@@ -1,0 +1,76 @@
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_pkg.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_alu.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_alu.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_ff.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_progmem_ff.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_progmem_sram.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_progmem_sram.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_core.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_core.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_loader.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_loader.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/src/kpe01_top.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_top.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_top_prove/config_suprove/src/kpe01_top_formal.sv'.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] engine_0: aiger suprove
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: starting process "cd verification/formal/kpe01_top_prove/config_suprove/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Replacing memory \bidir_mode with list of registers. See kpe01_core.sv:248
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Replacing memory \regs with list of registers. See kpe01_core.sv:247
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Resizing cell port kpe01_top_formal.dut.debug_prog_addr from 8 bits to 7 bits.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ena is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [7] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [6] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [5] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [4] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [3] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [2] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [1] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\ui_in [0] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [7] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [6] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [5] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [4] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [3] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [2] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [1] is used but has no driver.
+SBY  2:11:28 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\uio_in [0] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] base: finished (returncode=0)
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: starting process "cd verification/formal/kpe01_top_prove/config_suprove/model; yosys -ql design_prep.log design_prep.ys"
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] prep: finished (returncode=0)
+SBY  2:11:29 [verification/formal/kpe01_top_prove/config_suprove] aig: starting process "cd verification/formal/kpe01_top_prove/config_suprove/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY  2:11:30 [verification/formal/kpe01_top_prove/config_suprove] aig: Warning: Treating undriven bit kpe01_top_formal.\clk like $anyseq.
+SBY  2:11:30 [verification/formal/kpe01_top_prove/config_suprove] aig: Warning: Treating a total of 1 undriven bits in kpe01_top_formal like $anyseq.
+SBY  2:11:30 [verification/formal/kpe01_top_prove/config_suprove] aig: finished (returncode=0)
+SBY  2:11:30 [verification/formal/kpe01_top_prove/config_suprove] engine_0: starting process "cd verification/formal/kpe01_top_prove/config_suprove; suprove model/design_aiger.aig"
+SBY  2:13:08 [verification/formal/kpe01_top_prove/config_suprove] engine_0: terminating process

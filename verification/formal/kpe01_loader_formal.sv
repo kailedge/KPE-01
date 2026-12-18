@@ -10,7 +10,17 @@ module kpe01_loader_formal (
   always @(posedge clk) if (rst_cnt != 2'd3) rst_cnt <= rst_cnt + 2'd1;
   assign rst_n = (rst_cnt == 2'd3);
 
-  logic       cfg_mode = 1'b1;
+  // cfg_mode is not a free pin in the system: the top drives it as
+  // cfg_latched & ~configured (kpe01_top.sv), so the loader stops accepting
+  // frames the moment it releases the pads. Tying it to 1'b1 here modelled a
+  // host that keeps configuring after the loader has already released, which the
+  // top makes impossible, and that is why a_no_release_mid_reply could not be
+  // proved in this harness: the solver found a second frame arriving after the
+  // commit ACK, which the real wiring forbids. The environment is modelled the
+  // way the top builds it, and the property itself is unchanged.
+  logic       cfg_latched;
+  logic       cfg_mode;
+  assign cfg_mode = cfg_latched & ~configured;
   logic       sck, sdi;
   logic       sdo;
   logic       prog_we;

@@ -1,0 +1,179 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module kpe01_loader_formal.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3177 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\prog_valid_words[7:0], Q=\dut.prog_valid_words
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3197 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\configured[0:0], Q=\dut.configured
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3202 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\st[2:0], Q=\dut.st
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3207 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\unlocked[0:0], Q=\dut.unlocked
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3217 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\err_code[7:0], Q=\dut.err_code
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3222 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\op[7:0], Q=\dut.op
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3227 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_n[2:0], Q=\dut.pay_n
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3232 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_len[2:0], Q=\dut.pay_len
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3237 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\data_left[9:0], Q=\dut.data_left
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3242 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\word_idx[1:0], Q=\dut.word_idx
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3257 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\crc_calc[15:0], Q=\dut.crc_calc
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3262 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\crc_lo[7:0], Q=\dut.crc_lo
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3267 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\crc_phase[0:0], Q=\dut.crc_phase
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3272 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\commit_len[7:0], Q=\dut.commit_len
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3277 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\commit_want[15:0], Q=\dut.commit_want
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3287 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\rb_word[7:0], Q=\dut.rb_word
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3292 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\rb_bidx[7:0], Q=\dut.rb_bidx
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3302 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\reply_kind[1:0], Q=\dut.reply_kind
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3307 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\reply_left[7:0], Q=\dut.reply_left
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3312 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\gap_cnt[11:0], Q=\dut.gap_cnt
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3317 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\ack_armed[0:0], Q=\dut.ack_armed
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3322 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\ack_in_flight[0:0], Q=\dut.ack_in_flight
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3327 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\ack_falls[2:0], Q=\dut.ack_falls
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3332 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\ack_first[0:0], Q=\dut.ack_first
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3347 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_buf[0][7:0], Q=\dut.pay_buf[0]
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3352 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_buf[1][7:0], Q=\dut.pay_buf[1]
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3357 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_buf[2][7:0], Q=\dut.pay_buf[2]
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3362 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\pay_buf[3][7:0], Q=\dut.pay_buf[3]
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3577 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\tx_bit[2:0], Q=\dut.tx_bit
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3587 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\rx_bit[2:0], Q=\dut.rx_bit
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3592 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\rx_valid[0:0], Q=\dut.rx_valid
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3597 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\rx_byte[7:0], Q=\dut.rx_byte
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3602 ($adff): ARST=\dut.rst_n, D=\dut.sck, Q=\dut.s1
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3607 ($adff): ARST=\dut.rst_n, D=\dut.s1, Q=\dut.s2
+Replacing kpe01_loader_formal.$flatten\dut.$procdff$3612 ($adff): ARST=\dut.rst_n, D=\dut.s2, Q=\dut.s3
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 6 unused cells and 6 unused wires.
+<suppressed ~7 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3612 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3607 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3602 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3597 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3592 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3587 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3577 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3362 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3357 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3352 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3347 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3332 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3327 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3322 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3317 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3312 ($sdff) from 12'x to 12'000000000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3307 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3302 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3292 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3287 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3277 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3272 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3267 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3262 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3257 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3242 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3237 ($sdff) from 10'x to 10'0000000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3232 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3227 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3222 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3217 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3207 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3202 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3197 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_loader_formal.$flatten\dut.$procdff$3177 ($sdff) from 8'x to 8'00000000
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module kpe01_loader_formal...
+Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.sdi is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [15] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [14] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [13] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [12] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [11] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [10] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [9] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [8] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [7] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [6] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [5] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [4] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [3] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [2] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [1] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [0] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [31] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [30] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [29] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [28] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [27] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [26] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [25] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [24] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [23] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [22] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [21] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [20] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [19] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [18] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [17] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.prog_rdata [16] is used but has no driver.
+Warning: Wire kpe01_loader_formal.\dut.sck is used but has no driver.
+Found and reported 35 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 556 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 555 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 1 unused cells and 34 unused wires.
+<suppressed ~2 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+Warnings: 35 unique messages, 35 total
+End of script. Logfile hash: 384efa4b18, time: 0.03s, user: 0.03s, system: 0.00s, MEM: 21.00 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 36% 4x opt_clean (0 sec), 14% 1x check (0 sec), ...

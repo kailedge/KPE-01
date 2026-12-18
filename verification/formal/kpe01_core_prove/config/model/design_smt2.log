@@ -1,0 +1,80 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `kpe01_formal'. Setting top module to kpe01_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \kpe01_formal
+
+2.2. Analyzing design hierarchy..
+Top module:  \kpe01_formal
+Removed 0 unused modules.
+Module kpe01_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== kpe01_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      755 wires
+     3433 wire bits
+      159 public wires
+     1092 public wire bits
+        1 ports
+        1 port bits
+      781 cells
+        4   $add
+        3   $and
+      101   $anyseq
+        6   $assert
+        2   $assume
+       55   $eq
+       53   $ff
+        2   $ge
+        1   $gt
+        2   $le
+       23   $logic_and
+       19   $logic_not
+       10   $logic_or
+        7   $lt
+        1   $mem_v2
+      427   $mux
+        4   $ne
+        4   $not
+        1   $or
+       32   $pmux
+        2   $reduce_bool
+        8   $reduce_or
+        3   $scopeinfo
+        4   $shiftx
+        1   $shl
+        1   $shr
+        4   $sub
+        1   $xor
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module kpe01_formal.
+
+End of script. Logfile hash: 7866357968, time: 0.01s, user: 0.01s, system: 0.01s, MEM: 20.23 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 68% 2x write_smt2 (0 sec), 24% 2x read_rtlil (0 sec), ...

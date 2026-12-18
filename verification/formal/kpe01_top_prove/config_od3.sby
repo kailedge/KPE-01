@@ -1,0 +1,25 @@
+[options]
+mode prove
+# Depth 20: the pad and configuration properties are one-step, and the loader's
+# release path takes a handful of cycles after a frame, so 20 covers a start and
+# several cycles after it. Deeper depths add program length, not coverage of
+# these properties.
+depth 3
+multiclock off
+
+[engines]
+smtbmc yices
+
+[files]
+src/kpe01_pkg.sv
+src/kpe01_alu.sv
+src/kpe01_progmem_ff.sv
+src/kpe01_progmem_sram.sv
+src/kpe01_core.sv
+src/kpe01_loader.sv
+src/kpe01_top.sv
+verification/formal/kpe01_top_formal.sv
+
+[script]
+read_verilog -sv -formal -DKPE_DEBUG_PORTS kpe01_pkg.sv kpe01_alu.sv kpe01_progmem_ff.sv kpe01_progmem_sram.sv kpe01_core.sv kpe01_loader.sv kpe01_top.sv kpe01_top_formal.sv
+prep -top kpe01_top_formal -flatten

@@ -1,0 +1,274 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module kpe01_top_formal.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+Replacing kpe01_top_formal.$flatten\dut.$procdff$8994 ($adff): ARST=\dut.rst_n, D=$flatten\dut.$0\cfg_latched[0:0], Q=\dut.cfg_latched
+Replacing kpe01_top_formal.$flatten\dut.$procdff$8999 ($adff): ARST=\dut.rst_n, D=1'1, Q=\dut.cfg_sampled
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9494 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0$lookahead\bidir_out$1134[7:0]$1162, Q=\dut.u_core.bidir_out
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9499 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0$lookahead\bidir_oe$1135[7:0]$1163, Q=\dut.u_core.bidir_oe
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9504 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\z_flag[0:0], Q=\dut.u_core.z_flag
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9509 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\halted[0:0], Q=\dut.u_core.halted
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9514 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\error[0:0], Q=\dut.u_core.error
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9519 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\state[2:0], Q=\dut.u_core.state
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9524 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\pc[6:0], Q=\dut.u_core.pc
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9529 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\valid_words_q[7:0], Q=\dut.u_core.valid_words_q
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9534 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\wait_count[15:0], Q=\dut.u_core.wait_count
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9539 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\edge_timeout[15:0], Q=\dut.u_core.edge_timeout
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9544 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\edge_pin_latched[4:0], Q=\dut.u_core.edge_pin_latched
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9549 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\edge_rising_latched[0:0], Q=\dut.u_core.edge_rising_latched
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9554 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\wd_limit[15:0], Q=\dut.u_core.wd_limit
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9559 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\wd_count[15:0], Q=\dut.u_core.wd_count
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9569 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[0][7:0], Q=\dut.u_core.regs[0]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9574 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[1][7:0], Q=\dut.u_core.regs[1]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9579 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[2][7:0], Q=\dut.u_core.regs[2]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9584 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[3][7:0], Q=\dut.u_core.regs[3]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9589 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[4][7:0], Q=\dut.u_core.regs[4]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9594 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[5][7:0], Q=\dut.u_core.regs[5]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9599 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[6][7:0], Q=\dut.u_core.regs[6]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9604 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\regs[7][7:0], Q=\dut.u_core.regs[7]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9609 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[0][1:0], Q=\dut.u_core.bidir_mode[0]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9614 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[1][1:0], Q=\dut.u_core.bidir_mode[1]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9619 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[2][1:0], Q=\dut.u_core.bidir_mode[2]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9624 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[3][1:0], Q=\dut.u_core.bidir_mode[3]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9629 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[4][1:0], Q=\dut.u_core.bidir_mode[4]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9634 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[5][1:0], Q=\dut.u_core.bidir_mode[5]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9639 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[6][1:0], Q=\dut.u_core.bidir_mode[6]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9644 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_core.$0\bidir_mode[7][1:0], Q=\dut.u_core.bidir_mode[7]
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9784 ($adff): ARST=\dut.rst_n, D=\dut.u_core.pins_in, Q=\dut.u_core.pins_sync1
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9789 ($adff): ARST=\dut.rst_n, D=\dut.u_core.pins_sync1, Q=\dut.u_core.pins_sync2
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9794 ($adff): ARST=\dut.rst_n, D=\dut.u_core.pins_sync2, Q=\dut.u_core.pins_prev
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9799 ($adff): ARST=\dut.rst_n, D=\dut.u_core.bidir_in, Q=\dut.u_core.bidir_sync1
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9804 ($adff): ARST=\dut.rst_n, D=\dut.u_core.bidir_sync1, Q=\dut.u_core.bidir_sync2
+Replacing kpe01_top_formal.$flatten\dut.\u_core.$procdff$9809 ($adff): ARST=\dut.rst_n, D=\dut.u_core.bidir_sync2, Q=\dut.u_core.bidir_prev
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9024 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\err_last[7:0], Q=\dut.u_loader.err_last
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9030 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\op[7:0], Q=\dut.u_loader.op
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9035 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_we[0:0], Q=\dut.u_loader.prog_we
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9040 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_addr[6:0], Q=\dut.u_loader.prog_addr
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9045 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_wdata[31:0], Q=\dut.u_loader.prog_wdata
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9050 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_valid_words[7:0], Q=\dut.u_loader.prog_valid_words
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9055 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_start[0:0], Q=\dut.u_loader.prog_start
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9060 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_rsel[0:0], Q=\dut.u_loader.prog_rsel
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9065 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\prog_raddr[6:0], Q=\dut.u_loader.prog_raddr
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9075 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\configured[0:0], Q=\dut.u_loader.configured
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9080 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\st[2:0], Q=\dut.u_loader.st
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9085 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\unlocked[0:0], Q=\dut.u_loader.unlocked
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9090 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\err_sticky[0:0], Q=\dut.u_loader.err_sticky
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9095 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\err_code[7:0], Q=\dut.u_loader.err_code
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9100 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_n[2:0], Q=\dut.u_loader.pay_n
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9105 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_len[2:0], Q=\dut.u_loader.pay_len
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9110 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\data_left[9:0], Q=\dut.u_loader.data_left
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9115 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\word_idx[1:0], Q=\dut.u_loader.word_idx
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9120 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\load_base[6:0], Q=\dut.u_loader.load_base
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9125 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\load_done[7:0], Q=\dut.u_loader.load_done
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9130 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\crc_calc[15:0], Q=\dut.u_loader.crc_calc
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9135 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\crc_lo[7:0], Q=\dut.u_loader.crc_lo
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9140 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\crc_phase[0:0], Q=\dut.u_loader.crc_phase
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9145 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\commit_len[7:0], Q=\dut.u_loader.commit_len
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9150 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\commit_want[15:0], Q=\dut.u_loader.commit_want
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9155 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rb_addr[6:0], Q=\dut.u_loader.rb_addr
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9160 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rb_word[7:0], Q=\dut.u_loader.rb_word
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9165 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rb_bidx[7:0], Q=\dut.u_loader.rb_bidx
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9170 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\status_idx[7:0], Q=\dut.u_loader.status_idx
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9175 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\reply_kind[1:0], Q=\dut.u_loader.reply_kind
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9180 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\reply_left[7:0], Q=\dut.u_loader.reply_left
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9185 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\gap_cnt[11:0], Q=\dut.u_loader.gap_cnt
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9190 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\ack_armed[0:0], Q=\dut.u_loader.ack_armed
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9195 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\ack_in_flight[0:0], Q=\dut.u_loader.ack_in_flight
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9200 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\ack_falls[2:0], Q=\dut.u_loader.ack_falls
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9205 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\ack_first[0:0], Q=\dut.u_loader.ack_first
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9215 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_buf[0][7:0], Q=\dut.u_loader.pay_buf[0]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9220 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_buf[1][7:0], Q=\dut.u_loader.pay_buf[1]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9225 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_buf[2][7:0], Q=\dut.u_loader.pay_buf[2]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9230 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\pay_buf[3][7:0], Q=\dut.u_loader.pay_buf[3]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9235 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\word_buf[0][7:0], Q=\dut.u_loader.word_buf[0]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9240 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\word_buf[1][7:0], Q=\dut.u_loader.word_buf[1]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9245 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\word_buf[2][7:0], Q=\dut.u_loader.word_buf[2]
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9440 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\tx_shift[7:0], Q=\dut.u_loader.tx_shift
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9445 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\tx_bit[2:0], Q=\dut.u_loader.tx_bit
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9450 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\sdo_q[0:0], Q=\dut.u_loader.sdo_q
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9455 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rx_bit[2:0], Q=\dut.u_loader.rx_bit
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9460 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rx_valid[0:0], Q=\dut.u_loader.rx_valid
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9465 ($adff): ARST=\dut.rst_n, D=$flatten\dut.\u_loader.$0\rx_byte[7:0], Q=\dut.u_loader.rx_byte
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9470 ($adff): ARST=\dut.rst_n, D=\dut.u_core.bidir_in [1], Q=\dut.u_loader.s1
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9475 ($adff): ARST=\dut.rst_n, D=\dut.u_loader.s1, Q=\dut.u_loader.s2
+Replacing kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9480 ($adff): ARST=\dut.rst_n, D=\dut.u_loader.s2, Q=\dut.u_loader.s3
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 20 unused cells and 20 unused wires.
+<suppressed ~21 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9480 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9475 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9470 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9465 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9460 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9455 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9450 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9445 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9440 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9245 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9240 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9235 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9230 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9225 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9220 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9215 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9205 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9200 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9195 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9190 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9185 ($sdff) from 12'x to 12'000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9180 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9175 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9170 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9165 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9160 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9155 ($sdff) from 7'x to 7'0000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9150 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9145 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9140 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9135 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9130 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9125 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9120 ($sdff) from 7'x to 7'0000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9115 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9110 ($sdff) from 10'x to 10'0000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9105 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9100 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9095 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9090 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9085 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9080 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9075 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9065 ($sdff) from 7'x to 7'0000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9060 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9055 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9050 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9045 ($sdff) from 32'x to 0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9040 ($sdff) from 7'x to 7'0000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9035 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9030 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_loader.$procdff$9024 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9809 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9804 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9799 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9794 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9789 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9784 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9644 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9639 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9634 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9629 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9624 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9619 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9614 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9609 ($sdff) from 2'x to 2'00
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9604 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9599 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9594 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9589 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9584 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9579 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9574 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9569 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9559 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9554 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9549 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9544 ($sdff) from 5'x to 5'00000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9539 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9534 ($sdff) from 16'x to 16'0000000000000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9529 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9524 ($sdff) from 7'x to 7'0000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9519 ($sdff) from 3'x to 3'000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9514 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9509 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9504 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9499 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.\u_core.$procdff$9494 ($sdff) from 8'x to 8'00000000
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.$procdff$8999 ($sdff) from 1'x to 1'0
+Setting unused undefined initial value of kpe01_top_formal.$flatten\dut.$procdff$8994 ($sdff) from 1'x to 1'0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 3 unused cells and 3 unused wires.
+<suppressed ~4 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module kpe01_top_formal...
+Warning: Wire kpe01_top_formal.\dut.ena is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [7] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [6] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [5] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [4] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [3] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [2] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [1] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.pins_in [0] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [7] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [6] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [5] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [4] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [3] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [2] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [0] is used but has no driver.
+Warning: Wire kpe01_top_formal.\dut.u_core.bidir_in [1] is used but has no driver.
+Found and reported 17 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_top_formal.
+<suppressed ~1 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_top_formal'.
+Computing hashes of 1463 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+Computing hashes of 1459 cells of `\kpe01_top_formal'.
+Finding duplicate cells in `\kpe01_top_formal'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 0 unused cells and 19 unused wires.
+<suppressed ~2 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_top_formal..
+Removed 0 unused cells and 32 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+Warnings: 17 unique messages, 17 total
+End of script. Logfile hash: 6253935601, time: 0.08s, user: 0.08s, system: 0.00s, MEM: 26.12 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 37% 4x opt_clean (0 sec), 12% 1x check (0 sec), ...

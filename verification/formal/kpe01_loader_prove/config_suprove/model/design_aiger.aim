@@ -1,0 +1,4 @@
+input 0 0 clk
+latch 187 0 rst_cnt
+latch 188 1 rst_cnt
+latch 189 0 dut.f_past_valid

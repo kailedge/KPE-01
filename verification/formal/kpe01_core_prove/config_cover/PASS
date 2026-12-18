@@ -1,0 +1,9 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+engine_0 (smtbmc) returned pass
+cover trace: engine_0/trace0.vcd
+cover trace: engine_0/trace0.yw
+  reached cover statement kpe01_formal.dut.c_wd_expiry at kpe01_core.sv:527.5-527.33 step 7
+cover trace: engine_0/trace1.vcd
+cover trace: engine_0/trace1.yw
+  reached cover statement kpe01_formal.dut.c_wd_expiry_after_counting at kpe01_core.sv:532.5-532.69 step 8

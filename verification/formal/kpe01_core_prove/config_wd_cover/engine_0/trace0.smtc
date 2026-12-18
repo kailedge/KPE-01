@@ -1,0 +1,70 @@
+initial
+assume (= [$auto$async2sync.cc:107:execute$6354] false)
+assume (= [$auto$async2sync.cc:116:execute$6358] true)
+assume (= [$auto$async2sync.cc:116:execute$6364] true)
+assume (= [$auto$async2sync.cc:253:execute$6244] false)
+assume (= [$auto$async2sync.cc:253:execute$6250] #b000)
+assume (= [$auto$async2sync.cc:253:execute$6252] #b0000000)
+assume (= [$auto$async2sync.cc:253:execute$6254] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6256] #b0000000000000000)
+assume (= [$auto$async2sync.cc:253:execute$6258] #b0000000000000000)
+assume (= [$auto$async2sync.cc:253:execute$6260] #b00000)
+assume (= [$auto$async2sync.cc:253:execute$6262] false)
+assume (= [$auto$async2sync.cc:253:execute$6264] #b0000000000000000)
+assume (= [$auto$async2sync.cc:253:execute$6266] #b0000000000000000)
+assume (= [$auto$async2sync.cc:253:execute$6268] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6270] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6272] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6274] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6276] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6278] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6280] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6282] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6284] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6286] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6288] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6290] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6292] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6294] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6296] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6298] #b00)
+assume (= [$auto$async2sync.cc:253:execute$6300] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6302] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6304] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6306] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6308] #b00000000)
+assume (= [$auto$async2sync.cc:253:execute$6310] #b00000000)
+assume (= [dut.f_pv_wd] false)
+assume (= [dut.f_pv_wd2] false)
+assume (= [past_rst] false)
+assume (= [past_state] #b000)
+assume (= [past_valid_words] #b00000000)
+assume (= [rst_cnt] #b00)
+assume (= (select [dut.g_ff_store.u_progmem.mem] #b0000000) #b00000000000000000000000000000000)
+assume (= (select [dut.g_ff_store.u_progmem.mem] #b1100000) #b00111000000000000000000000000011)
+assume (= (select [dut.g_ff_store.u_progmem.mem] #b1110000) #b00111000000000000000000000000001)
+assume (= (select [dut.g_ff_store.u_progmem.mem] #b0000001) #b00000000000000000000000000000000)
+
+state 0
+assume (= [clk] false)
+
+state 1
+assume (= [clk] false)
+
+state 2
+assume (= [clk] false)
+
+state 3
+assume (= [clk] false)
+
+state 4
+assume (= [clk] false)
+
+state 5
+assume (= [clk] false)
+
+state 6
+assume (= [clk] false)
+
+state 7
+assume (= [clk] false)

@@ -1,0 +1,7 @@
+# running in verification/formal/kpe01_loader_prove/config_suprove/src/
+read_verilog -sv -formal -DKPE_DEBUG_PORTS kpe01_pkg.sv kpe01_loader.sv kpe01_loader_formal.sv
+prep -top kpe01_loader_formal -flatten
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

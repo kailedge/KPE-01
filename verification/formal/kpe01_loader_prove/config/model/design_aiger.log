@@ -1,0 +1,575 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `kpe01_loader_formal'. Setting top module to kpe01_loader_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+
+2.2. Analyzing design hierarchy..
+Top module:  \kpe01_loader_formal
+Removed 0 unused modules.
+Module kpe01_loader_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+<suppressed ~256 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 554 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~493 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1000:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:204$xor$996_Y [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3680 [2] $flatten\dut.$kpe01_loader.sv:204$xor$996_Y [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3680 [1] $flatten\dut.$kpe01_loader.sv:204$xor$996_Y [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3680 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$4085 [3] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4088 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$4085 [2:0] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [7:5] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1004:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3682 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3682 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3682 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4092 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1001_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1008:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3684 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3684 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3684 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4096 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1005_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1012:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3686 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3686 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3686 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4100 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1009_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1016:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3688 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3688 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3688 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4104 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1013_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1020:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3690 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3690 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3690 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4108 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1017_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1024:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3692 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3692 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3692 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4112 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1021_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1028:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3694 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3694 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3694 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4116 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1025_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1033:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:204$xor$1029_Y [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3696 [2] $flatten\dut.$kpe01_loader.sv:204$xor$1029_Y [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3696 [1] $flatten\dut.$kpe01_loader.sv:204$xor$1029_Y [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3696 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$4120 [3] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4123 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$4120 [2:0] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [7:5] $flatten\dut.$kpe01_loader.sv:205$ternary$1028_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1037:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3698 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3698 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3698 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4127 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1034_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1041:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3700 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3700 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3700 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4131 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1038_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1045:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3702 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3702 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3702 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4135 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1042_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1049:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3704 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3704 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3704 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4139 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1046_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1053:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3706 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3706 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3706 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4143 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1050_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1057:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3708 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3708 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3708 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4147 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1054_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1061:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3710 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3710 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3710 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4151 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1058_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1066:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:204$xor$1062_Y [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3712 [2] $flatten\dut.$kpe01_loader.sv:204$xor$1062_Y [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3712 [1] $flatten\dut.$kpe01_loader.sv:204$xor$1062_Y [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3712 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$4155 [3] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4158 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$4155 [2:0] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [7:5] $flatten\dut.$kpe01_loader.sv:205$ternary$1061_Y [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1070:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3714 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3714 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3714 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4162 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1067_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1074:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3716 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3716 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3716 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4166 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1071_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1078:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3718 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3718 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3718 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4170 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1075_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1082:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3720 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3720 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3720 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4174 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1079_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1086:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3722 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3722 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3722 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4178 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1083_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1090:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3724 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3724 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3724 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4182 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1087_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$1094:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3726 [2] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3726 [1] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3726 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4186 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$1094_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$1091_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$799:
+      Old ports: A={ $flatten\dut.$auto$rtlil.cc:3198:Not$3614 [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3616 [2] $flatten\dut.$auto$rtlil.cc:3198:Not$3614 [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3616 [1] $flatten\dut.$auto$rtlil.cc:3198:Not$3614 [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3616 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$800_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$3979 [3] 2'10 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4190 2'01 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$3979 [2:0] 7'1111111 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$803:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3618 [2] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3618 [1] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3618 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$804_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$3987 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$800_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$807:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3620 [2] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3620 [1] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3620 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$808_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$3991 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$804_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$811:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3622 [2] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3622 [1] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3622 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$812_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$3995 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$808_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$815:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3624 [2] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3624 [1] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3624 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$816_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$3999 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$812_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$819:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3626 [2] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3626 [1] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3626 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$820_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4003 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$823:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3628 [2] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3628 [1] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3628 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$824_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4007 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$820_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$827:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3630 [2] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3630 [1] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3630 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4011 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$827_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$824_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$893:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:204$xor$842_Y [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3632 [2] $flatten\dut.$kpe01_loader.sv:204$xor$842_Y [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3632 [1] $flatten\dut.$kpe01_loader.sv:204$xor$842_Y [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3632 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$847_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$4015 [3] \dut.crc_calc [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4018 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$4015 [2:0] \dut.crc_calc [7:5] \dut.crc_calc [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$897:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3634 [2] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3634 [1] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3634 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$851_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4022 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$847_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$901:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3636 [2] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3636 [1] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3636 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$855_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4026 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$851_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$905:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3638 [2] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3638 [1] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3638 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$859_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4030 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$855_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$909:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3640 [2] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3640 [1] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3640 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$863_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4034 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$859_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$913:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3642 [2] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3642 [1] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3642 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$867_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4038 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$863_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$917:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3644 [2] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3644 [1] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3644 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$871_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4042 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$867_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$921:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3646 [2] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3646 [1] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3646 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4046 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$874_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$871_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$967:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:204$xor$963_Y [11:0] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3664 [2] $flatten\dut.$kpe01_loader.sv:204$xor$963_Y [10:5] $flatten\dut.$auto$rtlil.cc:3198:Not$3664 [1] $flatten\dut.$kpe01_loader.sv:204$xor$963_Y [3:0] $flatten\dut.$auto$rtlil.cc:3198:Not$3664 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$968_Y [13:1]
+      New ports: A={ $auto$opt_expr.cc:232:group_cell_inputs$4050 [3] \dut.crc_calc [4] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4053 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [5:2] } = { $auto$opt_expr.cc:232:group_cell_inputs$4050 [2:0] \dut.crc_calc [7:5] \dut.crc_calc [3:0] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$971:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3666 [2] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3666 [1] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3666 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$972_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4057 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$968_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$975:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3668 [2] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3668 [1] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3668 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$976_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4061 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$972_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$979:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3670 [2] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3670 [1] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3670 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$980_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4065 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$976_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$983:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3672 [2] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3672 [1] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3672 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$984_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4069 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$980_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$987:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3674 [2] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3674 [1] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3674 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$988_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4073 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$984_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$991:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3676 [2] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3676 [1] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3676 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$shl$992_Y [13:1]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4077 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [1] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [12:7] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [5:2] } = { $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$988_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$995:
+      Old ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [12:1] 1'0 }, B={ $flatten\dut.$auto$rtlil.cc:3198:Not$3678 [2] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [11:6] $flatten\dut.$auto$rtlil.cc:3198:Not$3678 [1] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [4:1] $flatten\dut.$auto$rtlil.cc:3198:Not$3678 [0] }, Y=$flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [12:0]
+      New ports: A={ $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [12] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [5] 1'0 }, B={ $auto$opt_expr.cc:232:group_cell_inputs$4081 1'1 }, Y={ $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [12] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [5] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [0] }
+      New connections: { $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$ternary$995_Y [4:1] } = { $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [11:6] $flatten\dut.$kpe01_loader.sv:205$shl$992_Y [4:1] }
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:275$ternary$752:
+      Old ports: A=4'0101, B=4'1000, Y=$auto$wreduce.cc:514:run$3740 [3:0]
+      New ports: A=2'01, B=2'10, Y={ $auto$wreduce.cc:514:run$3740 [3] $auto$wreduce.cc:514:run$3740 [0] }
+      New connections: $auto$wreduce.cc:514:run$3740 [2:1] = { $auto$wreduce.cc:514:run$3740 [0] 1'0 }
+    Consolidated identical input bits for $pmux cell $flatten\dut.$procmux$2306:
+      Old ports: A=8'00000001, B={ 8'00000000 $flatten\dut.$kpe01_loader.sv:419$add$936_Y 8'00000101 }, Y=$flatten\dut.$procmux$2306_Y
+      New ports: A=7'0000001, B={ 7'0000000 $auto$opt_expr.cc:232:group_cell_inputs$4194 8'10000011 }, Y={ $flatten\dut.$procmux$2306_Y [7:2] $flatten\dut.$procmux$2306_Y [0] }
+      New connections: $flatten\dut.$procmux$2306_Y [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2629:
+      Old ports: A=\dut.data_left, B=$flatten\dut.$kpe01_loader.sv:344$sub$927_Y, Y=$flatten\dut.$procmux$2629_Y
+      New ports: A=\dut.data_left [9:2], B=$flatten\dut.$kpe01_loader.sv:344$sub$927_Y [9:2], Y=$flatten\dut.$procmux$2629_Y [9:2]
+      New connections: $flatten\dut.$procmux$2629_Y [1:0] = \dut.data_left [1:0]
+    Consolidated identical input bits for $pmux cell $flatten\dut.$procmux$2675:
+      Old ports: A=3'000, B=6'010100, Y=$flatten\dut.$procmux$2675_Y
+      New ports: A=2'00, B=4'0110, Y=$flatten\dut.$procmux$2675_Y [2:1]
+      New connections: $flatten\dut.$procmux$2675_Y [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2772:
+      Old ports: A=3'000, B=3'110, Y=$auto$wreduce.cc:514:run$3741 [2:0]
+      New ports: A=1'0, B=1'1, Y=$auto$wreduce.cc:514:run$3741 [1]
+      New connections: { $auto$wreduce.cc:514:run$3741 [2] $auto$wreduce.cc:514:run$3741 [0] } = { $auto$wreduce.cc:514:run$3741 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2775:
+      Old ports: A=8'00000001, B={ 5'00000 $auto$wreduce.cc:514:run$3741 [2:0] }, Y=$flatten\dut.$procmux$2775_Y
+      New ports: A=3'001, B=$auto$wreduce.cc:514:run$3741 [2:0], Y=$flatten\dut.$procmux$2775_Y [2:0]
+      New connections: $flatten\dut.$procmux$2775_Y [7:3] = 5'00000
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2883:
+      Old ports: A=3'110, B=3'000, Y=$flatten\dut.$procmux$2883_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\dut.$procmux$2883_Y [1]
+      New connections: { $flatten\dut.$procmux$2883_Y [2] $flatten\dut.$procmux$2883_Y [0] } = { $flatten\dut.$procmux$2883_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2907:
+      Old ports: A=3'000, B=3'101, Y=$flatten\dut.$procmux$2907_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\dut.$procmux$2907_Y [0]
+      New connections: $flatten\dut.$procmux$2907_Y [2:1] = { $flatten\dut.$procmux$2907_Y [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2934:
+      Old ports: A={ 2'01 $auto$wreduce.cc:514:run$3742 [0] }, B=3'011, Y=$flatten\dut.$procmux$2934_Y
+      New ports: A=$flatten\dut.$kpe01_loader.sv:319$gt$881_Y, B=1'1, Y=$flatten\dut.$procmux$2934_Y [0]
+      New connections: $flatten\dut.$procmux$2934_Y [2:1] = 2'01
+  Optimizing cells in module \kpe01_loader_formal.
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2311:
+      Old ports: A=$flatten\dut.$procmux$2306_Y, B=8'00000001, Y=$flatten\dut.$procmux$2311_Y
+      New ports: A={ $flatten\dut.$procmux$2306_Y [7:2] $flatten\dut.$procmux$2306_Y [0] }, B=7'0000001, Y={ $flatten\dut.$procmux$2311_Y [7:2] $flatten\dut.$procmux$2311_Y [0] }
+      New connections: $flatten\dut.$procmux$2311_Y [1] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2631:
+      Old ports: A=\dut.data_left, B=$flatten\dut.$procmux$2629_Y, Y=$flatten\dut.$procmux$2631_Y
+      New ports: A=\dut.data_left [9:2], B=$flatten\dut.$procmux$2629_Y [9:2], Y=$flatten\dut.$procmux$2631_Y [9:2]
+      New connections: $flatten\dut.$procmux$2631_Y [1:0] = \dut.data_left [1:0]
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2775:
+      Old ports: A=3'001, B=$auto$wreduce.cc:514:run$3741 [2:0], Y=$flatten\dut.$procmux$2775_Y [2:0]
+      New ports: A=2'01, B={ $auto$wreduce.cc:514:run$3741 [1] 1'0 }, Y=$flatten\dut.$procmux$2775_Y [1:0]
+      New connections: $flatten\dut.$procmux$2775_Y [2] = $flatten\dut.$procmux$2775_Y [1]
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2886:
+      Old ports: A=$flatten\dut.$procmux$2883_Y, B=3'000, Y=$flatten\dut.$procmux$2886_Y
+      New ports: A=$flatten\dut.$procmux$2883_Y [1], B=1'0, Y=$flatten\dut.$procmux$2886_Y [1]
+      New connections: { $flatten\dut.$procmux$2886_Y [2] $flatten\dut.$procmux$2886_Y [0] } = { $flatten\dut.$procmux$2886_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2910:
+      Old ports: A=$flatten\dut.$procmux$2907_Y, B=3'000, Y=$flatten\dut.$procmux$2910_Y
+      New ports: A=$flatten\dut.$procmux$2907_Y [0], B=1'0, Y=$flatten\dut.$procmux$2910_Y [0]
+      New connections: $flatten\dut.$procmux$2910_Y [2:1] = { $flatten\dut.$procmux$2910_Y [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\dut.$procmux$2936:
+      Old ports: A=3'011, B=$flatten\dut.$procmux$2934_Y, Y=$flatten\dut.$procmux$2936_Y
+      New ports: A=1'1, B=$flatten\dut.$procmux$2934_Y [0], Y=$flatten\dut.$procmux$2936_Y [0]
+      New connections: $flatten\dut.$procmux$2936_Y [2:1] = 2'01
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 63 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 554 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 553 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+6.6. Executing OPT_SHARE pass.
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 1 unused cells and 115 unused wires.
+<suppressed ~3 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+<suppressed ~28 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~480 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+    Consolidated identical input bits for $mux cell $flatten\dut.$kpe01_loader.sv:205$ternary$815:
+      Old ports: A=3'110, B=3'001, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [13] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [1] }
+      New ports: A=2'10, B=2'01, Y={ $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [6] $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [1] }
+      New connections: $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [13] = $flatten\dut.$kpe01_loader.sv:205$shl$816_Y [6]
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 1 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 548 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \kpe01_loader_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~480 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \kpe01_loader_formal.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 548 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+
+6.26. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: /tmp/dl/oss/oss-cad-suite/lib/../share/yosys/techmap.v
+Parsing Verilog input from `/tmp/dl/oss/oss-cad-suite/lib/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $ne.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=2:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=8:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=0:A_WIDTH=9:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=8:B_SIGNED=0:B_WIDTH=8:Y_WIDTH=9:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=12:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=12:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$a1bc51c02ce12ac21eb18988e83292af48ed7d72\_90_alu for cells of type $alu.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$403a3c2fa431a154c52a6a5429d7a6260b5d144f\_90_alu for cells of type $alu.
+Using template $paramod$4ccbe221165818e15f326ddee3d1183c7924e12f\_90_alu for cells of type $alu.
+Using template $paramod$cd54e322aa4265ca236096fe4bb634aaec4e39b4\_90_alu for cells of type $alu.
+Using template $paramod$8f780356cb6cdb52f6a744190131b65634639c4e\_90_alu for cells of type $alu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1839 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module kpe01_loader_formal.
+<suppressed ~1819 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\kpe01_loader_formal'.
+Computing hashes of 3375 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 3170 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 3119 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 3109 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 3106 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+Computing hashes of 3105 cells of `\kpe01_loader_formal'.
+Finding duplicate cells in `\kpe01_loader_formal'.
+<suppressed ~810 debug messages>
+Removed a total of 270 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 161 unused cells and 1114 unused wires.
+<suppressed ~162 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing AIGMAP pass (map logic to AIG).
+Module kpe01_loader_formal: replaced 2103 cells with 13332 new cells, skipped 841 cells.
+  replaced 3 cell types:
+    1507 $_MUX_
+     463 $_OR_
+     133 $_XOR_
+  not replaced 7 cell types:
+     401 $_AND_
+     190 $_FF_
+     214 $_NOT_
+      32 $anyseq
+       2 $assert
+       1 $assume
+       1 $scopeinfo
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \kpe01_loader_formal..
+Removed 0 unused cells and 836 unused wires.
+<suppressed ~1 debug messages>
+
+15. Printing statistics.
+
+=== kpe01_loader_formal ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    13680 wires
+    14498 wire bits
+       66 public wires
+      377 public wire bits
+        1 ports
+        1 port bits
+    14173 cells
+     5784   $_AND_
+      190   $_FF_
+     8163   $_NOT_
+       32   $anyseq
+        2   $assert
+        1   $assume
+        1   $scopeinfo
+
+16. Executing AIGER backend.
+Warning: Treating undriven bit kpe01_loader_formal.\clk like $anyseq.
+Warning: Treating a total of 1 undriven bits in kpe01_loader_formal like $anyseq.
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: a8a56e9d44, time: 0.21s, user: 0.19s, system: 0.01s, MEM: 38.09 MB peak
+Yosys 0.71+243 (git sha1 f67048a5f, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 28% 10x opt_clean (0 sec), 25% 15x opt_expr (0 sec), ...

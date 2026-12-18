@@ -1,0 +1,233 @@
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] Removing directory '/downloads/KPE-01_rev0.3/verification/formal/kpe01_loader_prove/config_smt'.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_pkg.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_loader_prove/config_smt/src/kpe01_pkg.sv'.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/src/kpe01_loader.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_loader_prove/config_smt/src/kpe01_loader.sv'.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] Copy '/downloads/KPE-01_rev0.3/verification/formal/kpe01_loader_formal.sv' to '/downloads/KPE-01_rev0.3/verification/formal/kpe01_loader_prove/config_smt/src/kpe01_loader_formal.sv'.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0: smtbmc yices
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: starting process "cd verification/formal/kpe01_loader_prove/config_smt/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Replacing memory \word_buf with list of registers. See kpe01_loader.sv:226
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Replacing memory \pay_buf with list of registers. See kpe01_loader.sv:225
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\sck is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\sdi is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [31] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [30] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [29] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [28] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [27] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [26] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [25] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [24] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [23] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [22] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [21] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [20] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [19] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [18] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [17] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [16] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [15] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [14] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [13] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [12] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [11] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [10] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [9] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [8] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [7] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [6] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [5] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [4] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [3] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [2] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [1] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\prog_rdata [0] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\core_halted is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\core_error is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.sdi is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.sck is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [15] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [14] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [13] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [12] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [11] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [10] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [9] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [8] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [7] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [6] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [5] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [4] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [3] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [2] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [1] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [0] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [31] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [30] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [29] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [28] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [27] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [26] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [25] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [24] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [23] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [22] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [21] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [20] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [19] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [18] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [17] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [16] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] base: finished (returncode=0)
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: starting process "cd verification/formal/kpe01_loader_prove/config_smt/model; yosys -ql design_prep.log design_prep.ys"
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\cfg_latched is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.sdi is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [15] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [14] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [13] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [12] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [11] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [10] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [9] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [8] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [7] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [6] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [5] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [4] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [3] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [2] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [1] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [0] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [31] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [30] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [29] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [28] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [27] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [26] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [25] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [24] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [23] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [22] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [21] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [20] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [19] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [18] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [17] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.prog_rdata [16] is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: Warning: Wire kpe01_loader_formal.\dut.sck is used but has no driver.
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] prep: finished (returncode=0)
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] smt2: starting process "cd verification/formal/kpe01_loader_prove/config_smt/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] smt2: finished (returncode=0)
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: starting process "cd verification/formal/kpe01_loader_prove/config_smt; yosys-smtbmc -s yices --presat --unroll --noprogress -t 30  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Solver: yices
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  2:07:24 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 11..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 11..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 12..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 12..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 13..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 13..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 14..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 14..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 15..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 15..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 16..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 16..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 17..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 17..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 18..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 18..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 19..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 19..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 20..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 20..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 21..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 21..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 22..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 22..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 23..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 23..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 24..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 24..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 25..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 25..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 26..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 26..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 27..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 27..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 28..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 28..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 29..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 29..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: finished (returncode=0)
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: starting process "cd verification/formal/kpe01_loader_prove/config_smt; yosys-smtbmc -s yices --presat --unroll -i --noprogress -t 30  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Solver: yices
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 30..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 29..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 28..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 27..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 26..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 25..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 24..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 23..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 22..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 21..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 16..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 15..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 14..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 13..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY  2:07:25 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 6..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Temporal induction failed!
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Assert failed in kpe01_loader_formal: dut.a_no_release_mid_reply
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: ##   0:00:00  Status: failed
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: finished (returncode=1)
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] engine_0.induction: Status returned by engine for induction: FAIL
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary: engine_0 (smtbmc yices) returned pass for basecase
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary: engine_0 (smtbmc yices) returned FAIL for induction
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary: counterexample trace [induction]: verification/formal/kpe01_loader_prove/config_smt/engine_0/trace_induct.vcd
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] summary:   failed assertion kpe01_loader_formal.dut.a_no_release_mid_reply at kpe01_loader.sv:513.5-515.77
+SBY  2:07:26 [verification/formal/kpe01_loader_prove/config_smt] DONE (UNKNOWN, rc=4)

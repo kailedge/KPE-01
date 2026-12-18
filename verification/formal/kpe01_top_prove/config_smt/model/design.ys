@@ -1,0 +1,7 @@
+# running in verification/formal/kpe01_top_prove/config_smt/src/
+read_verilog -sv -formal -DKPE_DEBUG_PORTS kpe01_pkg.sv kpe01_alu.sv kpe01_progmem_ff.sv kpe01_progmem_sram.sv kpe01_core.sv kpe01_loader.sv kpe01_top.sv kpe01_top_formal.sv
+prep -top kpe01_top_formal -flatten
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il
