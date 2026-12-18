@@ -1,11 +1,12 @@
 ## Frequency
 
 Rated operating frequency: 40 MHz.
-Typical-corner timing estimate: 64.68 MHz.
-Slow-corner timing estimate: 41.31 MHz.
-Fast-corner timing estimate: 98.50 MHz.
+Typical-corner timing estimate: 64.46 MHz.
+Slow-corner timing estimate: 40.10 MHz.
+Fast-corner timing estimate: 98.86 MHz.
 Frequency estimates are based on post-route static timing analysis across three
 process-voltage-temperature corners.
+Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 

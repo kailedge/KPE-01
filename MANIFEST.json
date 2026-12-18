@@ -2,7 +2,7 @@
   "project": "KPE-01",
   "revision": "0.4",
   "isa": "v3",
-  "status": "verified-in-simulation; loader loopback passes in two simulators; rated at 40 MHz from post-route static timing analysis across three corners; slow-corner estimate 41.31 MHz; 60 MHz is not timing-closed at the slow corner and is not a supported claim",
+  "status": "verified-in-simulation; loader loopback passes in two simulators; rated at 40 MHz from post-route static timing analysis across three corners: typical 64.46 MHz, slow 40.10 MHz, fast 98.86 MHz; slow-corner estimate 40.10 MHz (60 picoseconds of setup margin at the rated frequency); 60 MHz is not timing-closed at the slow corner and is not a supported claim",
   "target": {
     "process": "IHP SG13G2 (CMOS5L), 130 nm",
     "tiles": "8x4",
