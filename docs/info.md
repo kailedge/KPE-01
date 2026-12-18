@@ -11,8 +11,8 @@ Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
 supported operating-frequency claim.
 
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
-Antenna cleanup is complete: zero violating nets. Precheck on this commit is
-pending and is updated when that job runs.
+Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
+passes 10 of 10 checks on this tree (CI run 50352748413).
 
 ## How it works
 
