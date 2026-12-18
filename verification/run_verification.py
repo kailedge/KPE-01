@@ -49,7 +49,7 @@ PROTOCOL = [
     ("i2c_master", "programs/i2c_master.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5", "100000"]),
     ("i2c_fast", "programs/i2c_master_fast.kpe", 200000, "verification/protocol/i2c_master_check.py", "capture", ["0xA5", "400000"]),
     ("ps2_device", "programs/ps2_device.kpe", 200000, "verification/protocol/ps2_check.py", "csv", ["0x1C"]),
-    ("uart_19200", "programs/uart_tx_19200.kpe", 200000, "verification/protocol/uart_tx_check.py", "csv", ["0xA5", "3125"]),
+    ("uart_19200", "programs/uart_tx_19200.kpe", 200000, "verification/protocol/uart_tx_check.py", "csv", ["0xA5", "2083"]),
     ("uart_rx_err", "programs/uart_rx_err.kpe", 200000, "verification/protocol/uart_rx_err_check.py", "capture", ["0xA5"]),
     ("i2c_nack", "programs/i2c_nack.kpe", 200000, "verification/protocol/i2c_nack_check.py", "capture", ["0"]),
     ("i2c_stretch", "programs/i2c_stretch.kpe", 200000, "verification/protocol/i2c_stretch_check.py", "capture", ["0xA5"]),
