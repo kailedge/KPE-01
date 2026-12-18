@@ -23,7 +23,7 @@ import cocotb
 from cocotb.clock import Clock
 from cocotb.triggers import ClockCycles, RisingEdge, Timer
 
-CLK_PERIOD_NS = 16.67        # 60 MHz, the clock the timing figures assume
+CLK_PERIOD_NS = 25.0         # 40 MHz, the rated operating frequency
 
 # DRIVE 0,1 / WAIT 100 / DRIVE 0,0 / WAIT 100 / DRIVE 0,1 / HALT
 PROGRAM = [

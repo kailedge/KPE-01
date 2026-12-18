@@ -12,7 +12,16 @@ protocol in silicon, it runs a program that drives pins, samples pins, waits for
 edges with a timeout, and branches. A new protocol is a new program, loaded over
 a serial frame at power-up.
 
-The design target is IHP SG13G2, 8x4 Tiny Tapeout tiles, 60 MHz.
+The design target is IHP SG13G2, 8x4 Tiny Tapeout tiles.
+
+Rated operating frequency: 40 MHz.
+Typical-corner timing estimate: 64.68 MHz.
+Slow-corner timing estimate: 41.31 MHz.
+Fast-corner timing estimate: 98.50 MHz.
+Frequency estimates are based on post-route static timing analysis across three
+process-voltage-temperature corners.
+60 MHz operation is not currently timing-closed at the slow corner and is not a
+supported operating-frequency claim.
 
 The problem it addresses: a fixed-function protocol block is obsolete the moment
 the protocol revision changes. A sequencer with enough pin control to express the
@@ -128,7 +137,7 @@ Commit-length sweep (both simulators, every build)
   its HALT
 
 Protocol programs (real RTL, pins captured cycle by cycle and decoded)
-  uart_tx     9600 baud at 60 MHz: 6250 clocks per bit, every edge on a boundary
+  uart_tx     6250 clocks per bit, every edge on a boundary (9600 baud when clocked at 60 MHz, 6400 baud at the 40 MHz rating)
   uart_rx     receives and echoes 0xA5 0x3C 0x00 0xFF 0x81 0x55 correctly
   spi_master  mode 0, 8 clocks at exactly 60 clocks (1 MHz), 0xA5 out, 0x3C in
   i2c_master  100 kHz: START, 9 clocks at 600 clocks each, 0xA5, ACK read, STOP
@@ -140,7 +149,7 @@ fixed peripheral. It is a PS/2 device that generates the clock itself and sends
 an eleven-bit frame, and it needed no new instruction, no new port and no change
 to the core or the loader. Every instruction it uses was already in ISA v3 before
 the freeze. The test decodes the captured waveform: eleven falling edges, every
-bit period exactly 4800 clocks (12.5 kHz at 60 MHz), start bit 0, the byte 0x1C
+bit period exactly 4800 clocks (12.5 kHz at 60 MHz, 8.33 kHz at the 40 MHz rating), start bit 0, the byte 0x1C
 least significant bit first, odd parity and a stop bit of 1.
 
 That exercise also exposed two things worth recording, because they are the kind

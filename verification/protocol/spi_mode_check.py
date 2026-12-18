@@ -16,7 +16,8 @@ What this asserts, and each one fails on its own:
   1. the clock idles at the level CPOL says, before the first edge and after the
      last one;
   2. exactly eight clock pulses, and the period between consecutive leading
-     edges is the bit period the program claims (60 clocks for 1 MHz at 60 MHz);
+     edges is the bit period the program claims (60 clocks, 1 MHz at 60 MHz and
+     666 kHz at the 40 MHz rating);
   3. CS is asserted before the first leading edge and released after the last
      trailing edge;
   4. MOSI carries the expected byte, MSB first, sampled at the edges CPHA says

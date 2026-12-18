@@ -2,7 +2,7 @@
   "project": "KPE-01",
   "revision": "0.4",
   "isa": "v3",
-  "status": "verified-in-simulation; loader loopback passes in two simulators; precheck and GDS NOT run",
+  "status": "verified-in-simulation; loader loopback passes in two simulators; rated at 40 MHz from post-route static timing analysis across three corners; slow-corner estimate 41.31 MHz; 60 MHz is not timing-closed at the slow corner and is not a supported claim",
   "target": {
     "process": "IHP SG13G2 (CMOS5L), 130 nm",
     "tiles": "8x4",
@@ -12,12 +12,12 @@
       155
     ],
     "nominal_tile_area_um2": 1001920,
-    "clock_hz": 60000000,
+    "clock_hz": 40000000,
     "submission_top": "tt_um_kpe01",
     "pins": "8 dedicated inputs, 8 dedicated outputs, 8 bidirectional, plus clk and rst_n",
     "die_area_um2": 1225257.0,
     "placeable_core_um2": 1201676.0,
-    "clock_period_ns": 16.67
+    "clock_period_ns": 25.0
   },
   "verified_configuration": {
     "PROGRAM_DEPTH": 128,

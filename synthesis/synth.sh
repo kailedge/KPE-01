@@ -2,7 +2,9 @@
 # KPE-01 Rev 0.3 synthesis: Yosys against the IHP SG13G2 standard-cell library.
 #
 # No static timing analysis is performed: no STA tool is available in this
-# environment. The 60 MHz target is therefore NOT verified by this script.
+# environment. Timing is verified by the LibreLane flow, which reports
+# post-route static timing analysis at three corners; this script does not verify
+# it. See the rated frequency in README.md.
 set -e
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 LIB=${LIB:-/downloads/KPE-01_rev0.3/pdk/sg13g2_stdcell_typ_1p20V_25C.lib}

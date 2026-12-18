@@ -11,7 +11,7 @@ Pass 1, nothing driving the inputs, checks what the master puts on the bus:
   - both lines released before the transfer starts;
   - a START condition: SDA pulled low while SCL is released;
   - exactly nine clock pulses, every phase 300 clocks, which is 100 kHz at
-    60 MHz;
+    60 MHz, and 266 kHz at the 40 MHz rating;
   - the eight data bits MSB first, stable at each rising edge;
   - SDA released during the ninth clock, which is what lets a slave acknowledge;
   - a STOP condition: SDA released while SCL is released.
@@ -37,7 +37,8 @@ TOLERANCE = 2
 # A period check alone cannot see these: 150 clocks at 400 kHz is the right
 # period whether it is split 75/75 or 80/70, and only the split decides whether
 # the bus is in specification. Fast mode needs tLOW >= 1300 ns, which is 78
-# clocks at 60 MHz, so an even split of a 400 kHz period is 50 ns too short.
+# clocks at 60 MHz and 100 clocks at 40 MHz, so an even split of a 400 kHz period
+# is 50 ns too short at 60 MHz.
 TIMING_MIN_NS = {
     "standard": (4700, 4000),      # 100 kHz
     "fast": (1300, 600),           # 400 kHz

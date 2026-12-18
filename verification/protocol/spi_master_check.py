@@ -9,7 +9,8 @@ assert the clock and the data it sends:
   - CS is idle high, then asserted before the first clock and released after the
     last one;
   - there are exactly eight clock pulses;
-  - the clock period is exactly 60 clocks, which is 1 MHz at 60 MHz;
+  - the clock period is exactly 60 clocks, which is 1 MHz at 60 MHz and
+    666 kHz at the 40 MHz rating;
   - MOSI is stable at every rising edge and carries the byte MSB first;
   - MOSI changes while the clock is low, which is what mode 0 means.
 

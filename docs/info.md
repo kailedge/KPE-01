@@ -1,3 +1,14 @@
+## Frequency
+
+Rated operating frequency: 40 MHz.
+Typical-corner timing estimate: 64.68 MHz.
+Slow-corner timing estimate: 41.31 MHz.
+Fast-corner timing estimate: 98.50 MHz.
+Frequency estimates are based on post-route static timing analysis across three
+process-voltage-temperature corners.
+60 MHz operation is not currently timing-closed at the slow corner and is not a
+supported operating-frequency claim.
+
 ## How it works
 
 KPE-01 is a reprogrammable protocol emulation engine. It is not a fixed
@@ -53,7 +64,8 @@ The simplest program to prove the part is alive drives a dedicated output:
 
 `uo_out[0]` then goes high, low, high and stays there. A receiver test is
 stronger: load `programs/uart_rx.kpe`, send a byte into `ui_in[0]` as a 9600 baud
-frame at a 60 MHz clock (6250 clocks per bit, 8N1, LSB first) and the part
+frame at 6250 clocks per bit (8N1, LSB first), which is 9600 baud at 60 MHz
+and 6400 baud at the 40 MHz rating, and the part
 echoes it back on `uo_out[0]`.
 
 ## External hardware
