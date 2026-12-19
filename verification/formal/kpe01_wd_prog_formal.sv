@@ -72,7 +72,7 @@ module kpe01_wd_prog_formal (
     prog_we <= 1'b0;
     if (rst_n && load_cnt < 3'd4) begin
       prog_we    <= 1'b1;
-      prog_addr  <= load_cnt[6:0];
+      prog_addr  <= {4'b0000, load_cnt};
       prog_wdata <= image_word(load_cnt);
       load_cnt   <= load_cnt + 3'd1;
     end

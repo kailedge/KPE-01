@@ -1,14 +1,32 @@
 [options]
 mode prove
-# Depth 20: the properties are one-step (halt sticky, open drain, pc range), so
-# two cycles would reach the assertion, but a start pulse and the first fetch
-# take a few cycles, and 20 covers several instructions after that. Deeper
-# depths explore longer programs without changing what the properties say.
-depth 40
 multiclock off
 
+# Engine: abc pdr, not smtbmc induction.
+#
+# Temporal induction failed here, and the failure was a modelling error rather
+# than a design defect. Induction proves a property for every state that
+# satisfies it, reachable or not. The watchdog limit is a register loaded by the
+# program, and it is not visible to the harness: the debug ports expose the
+# counter and the sequencer state, not the limit, and yosys does not resolve
+# hierarchical references into the DUT (a `dut.wd_limit` reference becomes an
+# undriven implicit wire, so the property would silently check nothing). An
+# arbitrary induction state can therefore hold any limit, and "the counter stops
+# at 2" is false there for a reason that has nothing to do with the design.
+#
+# The obligation that matches the claim is the one from reset: the harness
+# models reset, loads a fixed image and pulses start, so the reachable states
+# are exactly the run the claim is about. abc pdr is an IC3 engine: it proves
+# the property in all states reachable from the initial state, with no depth
+# bound. That is stronger than the bounded run in config_wd_prog_bmc.sby, and
+# narrower than a claim about every program.
+#
+# Non-vacuity is established separately: config_wd_prog_cover.sby reaches
+# c_wd_prog_trip at step 15. A mutation check was run as well: tightening
+# a_wd_counter_steps to `<= 16'd1` makes this configuration FAIL and name that
+# assertion, so the proof is sensitive to the property it claims to prove.
 [engines]
-smtbmc yices
+abc pdr
 
 [files]
 src/kpe01_pkg.sv
