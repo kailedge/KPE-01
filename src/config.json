@@ -1,8 +1,8 @@
 {
-  "//": "Antenna: the 25 ns build left two cumulative-area violations (net905 into _18184_/A, net775 into _18945_/A on Metal3) after 250 diodes. These three keys widen the diode repair rather than touching logic: the heuristic pass inserts diodes on multi-input nets, the padding factor raises the coverage per net, and the global-router margin makes the repair target stricter than the sign-off limit. Padding 4 was cut to 2: the diodes are what cost the slow-corner margin (1.1 ns of setup slack before they went in, 60 ps after), and 23,206 cells for two violations is over-provisioned coverage per net.",
+  "//": "Antenna: the 25 ns build left two cumulative-area violations (net905 into _18184_/A, net775 into _18945_/A on Metal3) after 250 diodes. These three keys widen the diode repair rather than touching logic: the heuristic pass inserts diodes on multi-input nets, the padding factor raises the coverage per net, and the global-router margin makes the repair target stricter than the sign-off limit. The repair margin is 20 rather than 50: the diodes are what cost the slow-corner margin (1.1 ns of setup slack before they went in, 60 ps after), and a stricter-than-sign-off target inserts diodes on nets that already pass. The sign-off check is the guardrail, so the margin can come down until it does not.",
   "RUN_HEURISTIC_DIODE_INSERTION": true,
-  "DIODE_PADDING": 2,
-  "GRT_ANTENNA_REPAIR_MARGIN": 50,
+  "DIODE_PADDING": 4,
+  "GRT_ANTENNA_REPAIR_MARGIN": 20,
   "FP_SIZING": "absolute",
   "GRT_ADJUSTMENT": 0.15,
   "CLOCK_PERIOD": 25.0,
