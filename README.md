@@ -32,6 +32,10 @@ Evidence in the repository, so it does not depend on the Actions tab:
   the build that carries the antenna diodes.
 - `reports/release-status.md` - the freeze checklist, what is met, and what is
   still pending.
+- `reports/kpe01-paper.pdf` - the project paper, 6 pages: the design, the
+  verification method and results, formal and gate-level verification, the
+  physical implementation and timing, the project history, and a section on what
+  the results do not establish.
 60 MHz operation is not currently timing-closed at the slow corner and is not a
 supported operating-frequency claim.
 
