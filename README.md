@@ -17,11 +17,15 @@ process-voltage-temperature corners.
 Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
-passes 10 of 10 checks on this tree (CI run 50352748413).
+passes 10 of 10 checks on the exact published commit `6660c6e`, CI run
+50450294399: the gds, precheck, gate-level and docs jobs all ran to completion
+and passed. The one failing job is the pages viewer, which fails at its checkout
+step because the repository is private to that viewer, and is outside the
+engineering assessment.
 
-The CI checks on the published commit have not run because no runner was
-available. They are pending, not a result: the jobs failed before executing a
-single step, which you can see in the Actions tab as zero-step failures.
+The part has not been fabricated. The shuttle is March 2027, so nothing here is a
+measurement of silicon: the timing numbers are post-route static analysis and the
+gate-level result is simulation against the open PDK cell models.
 
 Evidence in the repository, so it does not depend on the Actions tab:
 
@@ -48,11 +52,10 @@ loader and the Tiny Tapeout top level.
 |---|---|
 | Core, ISA v3, assembler, reference model | done, verified in two simulators |
 | Serial program loader, full loopback | done, verified in two simulators |
-| Synthesis against SG13G2 | measured, no timing analysis available |
-| Tiny Tapeout precheck, GDS | **not run** |
-| Timing closure | **not claimed**; no STA tool exists in this toolchain |
-
-This is not tapeout-ready. See "What is not done" at the end.
+| Synthesis against SG13G2 | measured; synthesis area, not placed and routed |
+| Tiny Tapeout precheck, GDS | done: GDS built, precheck 10 of 10, run 50450294399 |
+| Post-route timing, three corners | done: closed at 40 MHz, 60 ps slow-corner setup margin |
+| Fabricated silicon | not done; the shuttle is March 2027 |
 
 ## What is verified
 
@@ -74,6 +77,13 @@ Loader loopback, run independently in both simulators
   COMMIT accepted the program and left configuration mode
   the loaded program drove a dedicated uo_out pin
   the loaded program drove a bidirectional uio pad
+```
+
+```
+Formal properties, SymbiYosys
+  26 configurations, 26 pass
+  the watchdog trip is proved from reset with no depth bound (abc pdr)
+  the bounded run at depth 40 stays in the suite as its counterpart
 ```
 
 The reference model is an independent Common Lisp implementation of the ISA. It
@@ -113,9 +123,10 @@ Tiny Tapeout precheck compares the top's port list against `info.yaml`.
 
 ## The design
 
-- **ISA v3**: 16-bit instructions, an 8-bit ALU with register-register and
-  register-immediate forms, pin drive and sample, edge waits with timeouts, a
-  branch, and a runtime watchdog. See `docs/isa.md`.
+- **ISA v3**: one 32-bit instruction word per instruction (6-bit opcode, 5-bit A,
+  5-bit B, 16-bit immediate) in a 128-word store, an 8-bit ALU with
+  register-register and register-immediate forms, pin drive and sample, edge
+  waits with timeouts, a branch, and a runtime watchdog. See `docs/isa.md`.
 - **Core**: a 128-word program store, a 7-bit PC, pin input synchronisers, edge
   detection and a watchdog. See `docs/architecture.md`.
 - **Loader**: a full-duplex serial frame protocol over `uio[3:0]` in
@@ -148,7 +159,12 @@ liberty. These are synthesis numbers, not placed-and-routed numbers.
 | **Total, submission top** | **380,607.3** |
 
 Debug logic is compiled out of the submission build, so the figure above is
-lower than a debug build's. The flip-flop program store is 85% of the design. The alternative measured in
+lower than a debug build's. These are synthesis areas and count logic only; after
+place and route the same design measures 1,165,280 um2 of instance area on a
+172.16 x 710.64 um die, of which 677,219 um2 is standard cells, 488,061 um2 fill
+and 126,315 um2 antenna diodes (run 50347760832 at commit 7ca15e4).
+
+The flip-flop program store is 85% of the design. The alternative measured in
 `docs/memory-decision.md` is the `RM_IHPSG13_1P_256x32` SRAM macro at
 49,488.5 um2, which would bring the same total to roughly 110,800 um2. The
 flip-flop store is the current default; the SRAM variant builds behind a
@@ -156,10 +172,12 @@ parameter but the macro is not integrated. That decision is open.
 
 ## What is not done
 
-- **No GDS and no precheck run.** `docs/precheck-plan.md` states exactly what
-  the first run will execute and what would make it fail.
-- **No timing analysis.** The open toolchain here contains no static timing
-  analyser. No timing closure is claimed at any clock rate.
+- **No fabricated silicon.** The shuttle is March 2027. Every timing number here
+  is post-route static analysis and every functional number is simulation.
+- **60 MHz is not closed at the slow corner.** The slow-corner estimate is
+  40.10 MHz, so 40 MHz is the rated frequency and 60 MHz is not a supported claim.
+- **The 60 ps slow-corner setup margin is not generous headroom.** It is the
+  principal qualification on the 40 MHz claim.
 - **The SRAM macro is not integrated**, only measured.
 - **No physical program loader** (the bit-banged host driver), no board bring-up.
 - **Licence.** Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026

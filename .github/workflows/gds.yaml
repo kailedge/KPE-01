@@ -5,8 +5,12 @@
 # Street names explicitly) and pdk is ihp-sg13cmos5l. The sky130 template's
 # ttsky27a / sky130A pair would harden this design with the wrong PDK.
 #
-# NOT YET RUN. See docs/precheck-plan.md for what each job will do and what is
-# expected to fail on the first attempt.
+# Runs on every push. The gds job builds the GDS in the Tiny Tapeout container,
+# precheck runs the shuttle checks on it, gl_test runs gate-level simulation of
+# the hardened netlist and docs builds the datasheet. The viewer job fails at its
+# checkout step on this repository, which is a private-repo pages limitation and
+# outside the engineering assessment. See docs/precheck-plan.md for what each job
+# does.
 name: gds
 
 on:
