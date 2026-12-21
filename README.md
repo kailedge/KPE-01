@@ -202,8 +202,7 @@ licence and the holder line are confirmed by the author.
 ## Provenance of the AI assistance
 
 This design was produced with substantial AI assistance. `docs/writeup.md`
-contains an AI-use disclosure section. That section is a draft awaiting the
-author's word-for-word approval, because it is a public claim about his work.
+contains the AI-use disclosure, in the author's approved words.
 
 ## Where the PDK comes from
 

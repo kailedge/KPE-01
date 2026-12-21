@@ -1,7 +1,7 @@
 # KPE-01: submission write-up
 
-**Draft.** The AI-use disclosure in section 8 is a placeholder for the author's
-own words and must be approved word for word before this is published.
+The AI-use disclosure in section 8 is the text the author approved word for word
+on 14 December 2026, and it is reproduced here without changes.
 
 ---
 
