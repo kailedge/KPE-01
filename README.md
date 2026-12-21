@@ -15,6 +15,11 @@ Fast-corner timing estimate: 98.86 MHz.
 Frequency estimates are based on post-route static timing analysis across three
 process-voltage-temperature corners.
 Slow-corner setup margin at the rated 40 MHz: 60 picoseconds.
+
+The demo board must be clocked at 40 MHz. The RP2350 on the board generates the
+clock by dividing its 120 MHz core clock by a whole number, and 120/3 = 40 MHz
+exactly. The board's default 60 MHz is above the frequency this part closes at,
+and 60 MHz is not a supported operating frequency.
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
 passes 10 of 10 checks on the exact published commit `6660c6e`, CI run

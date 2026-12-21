@@ -273,8 +273,10 @@ No, and we should not add one. Three reasons:
 
 What we should say, and not say:
 
-- **Say:** the design is hardened and timed for a 60 MHz clock, which is the
-  frequency Tiny Tapeout measured on the demo board.
+- **Say:** the design is hardened and timed for a 40 MHz clock, and the board
+  must be clocked at 40 MHz: the RP2350 divides its 120 MHz core clock by a whole
+  number, and 120/3 = 40 MHz exactly. Tiny Tapeout's 60 MHz default is above the
+  frequency this part closes at and is not a supported operating frequency.
 - **Do not say:** that the chip guarantees 60 MHz at its pins, or that protocol
   timing is accurate to any particular tolerance. The board crystal was +92 ppm
   on the one board measured and varies; the mux and pad path adds jitter. Any

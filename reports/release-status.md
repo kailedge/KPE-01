@@ -80,3 +80,12 @@ program, and the commits after 7ca15e4 change no source at all.
 The slow-corner setup margin at the rated frequency is 60 picoseconds. That is the
 principal technical qualification on the 40 MHz claim and it must not be represented
 as generous headroom.
+
+## The board clock
+
+The part closes at 40 MHz with 60 ps of slow-corner setup margin, so the demo
+board must be clocked at 40 MHz. The RP2350 on the board generates the clock by
+dividing its 120 MHz core clock by a whole number, and 120/3 = 40 MHz exactly.
+The board's default 60 MHz is above the closed rating and is not a supported
+operating frequency; nothing in the hardware prevents it, so this is a
+documentation requirement that the bring-up has to honour.
