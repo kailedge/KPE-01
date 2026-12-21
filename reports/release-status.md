@@ -9,9 +9,10 @@ condition that was outstanding, a precheck on the exact commit, is now met at
 1. **Precheck on the exact commit: MET at 5b859e2.**
    Run 50352748413 at commit 5b859e2 ran every job with a real runner: gds
    success (7 steps), gl_test success (6 steps), precheck success (4 steps) with
-   all 10 checks green, docs success; the viewer failed at its checkout step,
-   which is the private-repo pages limitation and outside the engineering
-   assessment. The earlier runs that failed with zero steps and no runner were an
+   all 10 checks green, docs success. The viewer job failed at its deploy step
+   because GitHub Pages is not enabled for the repository ("Failed to create
+   deployment (status: 404)"); it is now disabled in the workflow rather than
+   left red, and nothing about the design depends on it. The earlier runs that failed with zero steps and no runner were an
    outage and were never counted as passes. The status line in the repository now
    states the precheck result.
 
@@ -40,7 +41,10 @@ condition that was outstanding, a precheck on the exact commit, is now met at
 
 5. **Datasheet and artifacts frozen against that commit: MET, published at 8618bda.**
    The repository is public at https://github.com/kailedge/KPE-01, default branch
-   timing-40mhz, head 8618bda. That commit is eb2c68d plus three commits that change
+   timing-40mhz. 8618bda was the head when this item was written; later commits
+   add the formal watchdog fix, the revised paper and documentation corrections,
+   none of which change a source file, a constraint or a program, and the table
+   below names the commit behind every artifact. That commit is eb2c68d plus three commits that change
    no design source, no constraint and no program: the vendored PDK removal (438 files
    now, was 440), the status line, and a toolchain default. History is intact, so
    commit_id.json inside the GDS still names ed8cd33 and the provenance chain holds.
@@ -51,6 +55,25 @@ condition that was outstanding, a precheck on the exact commit, is now met at
    eb2c68d. Those two commits touch no source, no constraint and no program, so the
    built GDS is unchanged by them; the rebuild in run 50336367566 exists to prove that
    rather than to assume it.
+
+## Every artifact, and the commit and run it came from
+
+One table, so no number in this repository has to be traced through prose. A
+commit that is not the current head is not a problem as long as the artifact it
+produced is named with it; commits after ed8cd33 change no source, constraint or
+program, and the commits after 7ca15e4 change no source at all.
+
+| Artifact | Commit | Run or method |
+|---|---|---|
+| GDS `tt_um_kpe01.gds`, sha256 786d30e0bd07dca4f5989d331846f21d28f0c29ebdf69563fe231eaa9ebf30e4 | ed8cd33 | 50280719374, gds job |
+| Post-route static timing, three corners (`reports/timing-3corner/`) | ed8cd33 | 50280719374, step 56-openroad-stapostpnr |
+| Gate-level simulation of the hardened netlist (`reports/gatelevel-simulation.log`), 118,225 ns, 0 failures | ed8cd33 | 50280719374, gl_test job |
+| Post-route area: 1,165,280 um2 instance area, 677,219 um2 standard cells, 488,061 um2 fill, 126,315 um2 antenna, on a 1724.16 x 710.64 um die | 7ca15e4 | 50347760832 |
+| Tiny Tapeout precheck, 10 of 10 | 6660c6e | 50450294399, precheck job |
+| Paper `reports/kpe01-paper.pdf`, 6 pages | 6660c6e | built locally from the tree, committed |
+| Formal: 26 SymbiYosys configurations, 26 pass, watchdog trip proved from reset with no depth bound | 5414711 | run locally with sby, no CI job |
+| Simulation suite, ALL PASS (directed 38, model 38, random 300 cases / 61,680 cycles, Verilator vs CXXRTL 338, assembler 6, protocol 14, length sweep 32) | 5414711 | run locally on a clean build, no CI job |
+| Synthesis areas in the README | ed8cd33 tree | `synthesis/synth.sh`, local, Yosys |
 
 ## The qualification that travels with the 40 MHz claim
 

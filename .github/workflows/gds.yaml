@@ -7,10 +7,11 @@
 #
 # Runs on every push. The gds job builds the GDS in the Tiny Tapeout container,
 # precheck runs the shuttle checks on it, gl_test runs gate-level simulation of
-# the hardened netlist and docs builds the datasheet. The viewer job fails at its
-# checkout step on this repository, which is a private-repo pages limitation and
-# outside the engineering assessment. See docs/precheck-plan.md for what each job
-# does.
+# the hardened netlist and docs builds the datasheet. The viewer job is disabled:
+# it deploys the GDS to GitHub Pages, Pages is not enabled for this repository,
+# and the deploy step fails with "Failed to create deployment (status: 404) ...
+# Ensure GitHub Pages has been enabled". Enable Pages and restore the job if the
+# 3D viewer is wanted. See docs/precheck-plan.md for what each job does.
 name: gds
 
 on:
@@ -55,19 +56,23 @@ jobs:
       - name: GL test
         uses: TinyTapeout/tt-gds-action/gl_test@ttihp27a
 
-  viewer:
-    needs: gds
-    runs-on: ubuntu-26.04
-    permissions:
-      pages: write
-      id-token: write
-    steps:
-      - name: checkout repo
-        uses: actions/checkout@v7
-        with:
-          submodules: recursive
-      - name: Viewer
-        uses: TinyTapeout/tt-gds-action/viewer@ttihp27a
+  # viewer: disabled. GitHub Pages is not enabled for this repository, so the
+  # deploy step fails with a 404. The job is kept here, commented out, so it can
+  # be restored unchanged once Pages is enabled with source "GitHub Actions".
+  #
+  # viewer:
+  #   needs: gds
+  #   runs-on: ubuntu-26.04
+  #   permissions:
+  #     pages: write
+  #     id-token: write
+  #   steps:
+  #     - name: checkout repo
+  #       uses: actions/checkout@v7
+  #       with:
+  #         submodules: recursive
+  #     - name: Viewer
+  #       uses: TinyTapeout/tt-gds-action/viewer@ttihp27a
 
   docs:
     runs-on: ubuntu-26.04

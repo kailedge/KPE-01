@@ -19,9 +19,10 @@ Status: physically implemented, functionally verified and timing-closed at 40 MH
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
 passes 10 of 10 checks on the exact published commit `6660c6e`, CI run
 50450294399: the gds, precheck, gate-level and docs jobs all ran to completion
-and passed. The one failing job is the pages viewer, which fails at its checkout
-step because the repository is private to that viewer, and is outside the
-engineering assessment.
+and passed. Every job in the workflow now passes; the pages viewer job was
+disabled because it deploys to GitHub Pages, which is not enabled for this
+repository, and it failed with a 404 at the deploy step rather than in anything
+to do with the design.
 
 The part has not been fabricated. The shuttle is March 2027, so nothing here is a
 measurement of silicon: the timing numbers are post-route static analysis and the
@@ -52,7 +53,7 @@ loader and the Tiny Tapeout top level.
 |---|---|
 | Core, ISA v3, assembler, reference model | done, verified in two simulators |
 | Serial program loader, full loopback | done, verified in two simulators |
-| Synthesis against SG13G2 | measured; synthesis area, not placed and routed |
+| Synthesis and placed-and-routed area | measured: synthesis areas in Measured area, P&R instance area below them |
 | Tiny Tapeout precheck, GDS | done: GDS built, precheck 10 of 10, run 50450294399 |
 | Post-route timing, three corners | done: closed at 40 MHz, 60 ps slow-corner setup margin |
 | Fabricated silicon | not done; the shuttle is March 2027 |
@@ -147,7 +148,14 @@ bidirectional pads.
 ## Measured area
 
 SG13G2 typical, 1.20 V, 25 C, mapped with `abc` against the IHP standard-cell
-liberty. These are synthesis numbers, not placed-and-routed numbers.
+liberty. Each row is a separate synthesis of that block as its own top, so the
+rows overlap and do not sum to the total: `kpe01_core` is measured without the
+instruction store, which has its own row, and `kpe01_alu` is measured on its own
+and also sits inside `kpe01_core`. The total is a flattened synthesis of the
+submission top `tt_um_kpe01`, not the sum of the rows. These are synthesis
+numbers, not placed-and-routed numbers; re-running the same sources with Yosys
+0.71 gives 383,635 um2 for that top, about 0.8% higher, so read them as within a
+percent rather than exact.
 
 | Block | Area (um2) |
 |---|---:|
@@ -161,7 +169,7 @@ liberty. These are synthesis numbers, not placed-and-routed numbers.
 Debug logic is compiled out of the submission build, so the figure above is
 lower than a debug build's. These are synthesis areas and count logic only; after
 place and route the same design measures 1,165,280 um2 of instance area on a
-172.16 x 710.64 um die, of which 677,219 um2 is standard cells, 488,061 um2 fill
+1724.16 x 710.64 um die (1,225,257 um2), of which 677,219 um2 is standard cells, 488,061 um2 fill
 and 126,315 um2 antenna diodes (run 50347760832 at commit 7ca15e4).
 
 The flip-flop program store is 85% of the design. The alternative measured in
@@ -180,8 +188,6 @@ parameter but the macro is not integrated. That decision is open.
   principal qualification on the 40 MHz claim.
 - **The SRAM macro is not integrated**, only measured.
 - **No physical program loader** (the bit-banged host driver), no board bring-up.
-- **Licence.** Apache-2.0, in `LICENSE`, with the holder line "Copyright 2026
-  Prasad Gopal", confirmed by the author.
 
 ## Licence
 
