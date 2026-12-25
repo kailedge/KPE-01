@@ -23,6 +23,14 @@ package kpe01_pkg;
   localparam logic [5:0] OP_ALU_RI     = 6'd13;
   localparam logic [5:0] OP_WDOG       = 6'd14;
 
+  // ---- Opcodes 15..20: Rev 0.5 optional subsystems (docs/rev0.5-design-note.md).
+  localparam logic [5:0] OP_EVENT      = 6'd15;
+  localparam logic [5:0] OP_EVSTAT     = 6'd16;
+  localparam logic [5:0] OP_ETIME      = 6'd17;
+  localparam logic [5:0] OP_TMR        = 6'd18;
+  localparam logic [5:0] OP_TCMP       = 6'd19;
+  localparam logic [5:0] OP_TSTAT      = 6'd20;
+
   // ---- ALU operation select, field [15:11].
   localparam logic [4:0] ALU_ADD       = 5'd0;
   localparam logic [4:0] ALU_SUB       = 5'd1;

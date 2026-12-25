@@ -91,6 +91,15 @@ let parse_instruction w =
       | "wait_edge" -> Wait_edge (int_arg (get 1), edge_arg (get 2), int_arg (get 3))
       | "pin_mode" -> Pin_mode (int_arg (get 1), mode_arg (get 2))
       | "wdog" -> Wdog (int_arg (get 1))
+      | "event" -> Event (reg_arg (get 1))
+      | "evstat" ->
+          let rd = reg_arg (get 1) in
+          let clr = if List.length w >= 3 then int_arg (get 2) else 0 in
+          Evstat (rd, clr)
+      | "etime" -> Etime (reg_arg (get 1))
+      | "tmr" -> Tmr (reg_arg (get 1), int_arg (get 2))
+      | "tcmp" -> Tcmp (reg_arg (get 1), int_arg (get 2))
+      | "tstat" -> Tstat (reg_arg (get 1))
       | op -> failwith ("unknown instruction: " ^ op)
 
 let parse_line raw =
