@@ -120,3 +120,5 @@ jobs:
         run: python3 -m unittest host/test_host_loader.py -v
       - name: Run cocotb RTL suite (Icarus Verilog)
         run: make -C test -B SIM=icarus
+      - name: Run Rev 0.5 verification suite (SRAM prefetch, Timer, Event Capture)
+        run: python3 verification/verify_rev05.py

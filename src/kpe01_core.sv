@@ -15,10 +15,13 @@
 module kpe01_core #(
   parameter int unsigned PROGRAM_DEPTH  = 128,
   // 0: flip-flop store with an asynchronous read, one fetch state.
-  // 1: IHP SRAM macro, which has a two-cycle synchronous read, so the core
-  //    spends one extra state (S_FETCH2) before executing. This is a real
-  //    switch, not a cost probe: the directed suite runs against both.
+  // 1: IHP SRAM macro with cycle-exact prefetch (issues next PC on the clock
+  //    entering S_FETCH so S_FETCH2 is avoided and timing matches USE_SRAM=0).
   parameter bit          USE_SRAM       = 1'b0,
+  // Rev 0.5 optional subsystems (docs/rev0.5-design-note.md). Default 0 keeps
+  // Rev 0.4 behaviour and area unchanged.
+  parameter bit          ENABLE_TIMER   = 1'b0,
+  parameter bit          ENABLE_EVENT   = 1'b0,
   parameter logic [15:0] WATCHDOG_INIT  = kpe01_pkg::WDOG_DEFAULT,
   parameter int unsigned PC_WIDTH       = $clog2(PROGRAM_DEPTH)
 ) (
@@ -138,13 +141,20 @@ module kpe01_core #(
 `endif
 
   // ---- Program store. Writes land only while execution is stopped.
-  assign mem_we = prog_we && (state == S_STOP || state == S_HALT);
+  logic core_stopped;
+  assign core_stopped = (state == S_STOP || state == S_HALT);
+  assign mem_we       = prog_we && core_stopped;
 
   logic [PC_WIDTH-1:0] mem_raddr;
-  assign mem_raddr = prog_rsel ? prog_raddr : pc;
 
   generate
     if (!USE_SRAM) begin : g_ff_store
+      // Keep the async read-address mux one level deep (kpe01_loader only
+      // asserts prog_rsel while stopped in cfg_mode). Gating prog_rsel with
+      // core_stopped put the FSM in series with the 128x32 read mux, causing
+      // ABC to shatter 183 mux4_1 cells (+1,597 gates, +2.55 ns delay,
+      // 9.4x initial overflow, GRT-0116) in CI run 51830123847.
+      assign mem_raddr = prog_rsel ? prog_raddr : pc;
       kpe01_progmem_ff #(.DEPTH(PROGRAM_DEPTH), .WIDTH(32)) u_progmem (
         .clk   (clk),
         .we    (mem_we),
@@ -154,11 +164,28 @@ module kpe01_core #(
         .rdata (mem_rdata)
       );
     end else begin : g_sram_store
-      logic mem_re;
-      assign mem_re = (state == S_FETCH) || (state == S_FETCH2) || prog_rsel;
-      // The macro is 256 words deep, so the address is zero-extended. Its read
-      // data arrives one cycle after the address, which is what S_FETCH2 waits
-      // for.
+      // Cycle-exact prefetch: present the next PC on the clock edge entering
+      // S_FETCH so the synchronous read data is already valid in S_FETCH and
+      // held through S_EXEC with zero S_FETCH2 wait cycle.
+      logic [PC_WIDTH-1:0] sram_raddr;
+      logic                mem_re;
+      always_comb begin
+        mem_re     = 1'b1;
+        sram_raddr = pc;
+        if (core_stopped) begin
+          sram_raddr = prog_start ? '0 : prog_raddr;
+          mem_re     = prog_start || prog_rsel;
+        end else if (state == S_EXEC) begin
+          case (opcode)
+            kpe01_pkg::OP_BRANCH: sram_raddr = imm[PC_WIDTH-1:0];
+            kpe01_pkg::OP_BRANCH_Z,
+            kpe01_pkg::OP_BRANCH_NZ: sram_raddr = br_take ? imm[PC_WIDTH-1:0] : (pc + 1'b1);
+            kpe01_pkg::OP_HALT: sram_raddr = pc;
+            default: sram_raddr = pc + 1'b1;
+          endcase
+        end
+      end
+      assign mem_raddr = sram_raddr;
       kpe01_progmem_sram u_progmem (
         .clk   (clk),
         .we    (mem_we),
@@ -234,6 +261,164 @@ module kpe01_core #(
   assign in_progress = (state == S_FETCH) || (state == S_FETCH2) || (state == S_EXEC);
   assign wd_trip     = in_progress && (wd_limit != 16'd0) && (wd_count >= (wd_limit - 16'd1));
 
+  // ---- Rev 0.5 optional Hardware Timer (ENABLE_TIMER=1) -----------------
+  // Independent 16-bit free-running counter + compare + sticky match bit.
+  // Ticks on every clock regardless of sequencer state (WAIT/EDGE/HALT).
+  logic        tmr_we, tmr_whi, tmr_stat_rd;
+  logic [7:0]  tmr_wdata;
+  logic [15:0] tmr_count;
+  logic        tmr_match;
+
+  assign tmr_we      = ENABLE_TIMER && !wd_trip && (state == S_EXEC) &&
+                       (opcode == kpe01_pkg::OP_TCMP) &&
+                       (field_a < 5'd8) && (field_b == 5'd0) && (imm[15:1] == 15'd0);
+  assign tmr_whi     = imm[0];
+  assign tmr_wdata   = (field_a < 5'd8) ? regs[field_a[2:0]] : 8'h00;
+  assign tmr_stat_rd = ENABLE_TIMER && !wd_trip && (state == S_EXEC) &&
+                       (opcode == kpe01_pkg::OP_TSTAT) &&
+                       (field_a == 5'd0) && (field_b < 5'd8) && (imm == 16'd0);
+
+  generate
+    if (ENABLE_TIMER) begin : g_timer
+      logic [15:0] tmr_cmp;
+      logic        tmr_armed;
+      always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+          tmr_count <= 16'd0;
+          tmr_cmp   <= 16'd0;
+          tmr_armed <= 1'b0;
+          tmr_match <= 1'b0;
+        end else begin
+          tmr_count <= tmr_count + 16'd1;
+          if (tmr_we) begin
+            if (tmr_whi) begin
+              tmr_cmp   <= {tmr_wdata, tmr_cmp[7:0]};
+              tmr_armed <= 1'b1;
+              tmr_match <= 1'b0;
+            end else begin
+              tmr_cmp   <= {tmr_cmp[15:8], tmr_wdata};
+            end
+          end else begin
+            if (tmr_stat_rd)
+              tmr_match <= 1'b0;
+            if (tmr_armed && ((tmr_count + 16'd1) == tmr_cmp)) begin
+              tmr_match <= 1'b1;
+              tmr_armed <= 1'b0;
+            end
+          end
+        end
+      end
+    end else begin : g_no_timer
+      assign tmr_count = 16'd0;
+      assign tmr_match = 1'b0;
+      wire _unused_tmr = &{1'b0, tmr_we, tmr_whi, tmr_wdata, tmr_stat_rd};
+    end
+  endgenerate
+
+  // ---- Rev 0.5 optional Event Capture FIFO (ENABLE_EVENT=1) -------------
+  // Watches synchronised pin levels (pins_sync2/prev, bidir_sync2/prev)
+  // without altering the synchronisers or WAIT_EDGE logic. Logs transitions
+  // in ascending channel order 0..15 into an 8-entry x 32-bit FIFO with a
+  // free-running 24-bit timestamp. Overflow drops newest and latches ev_ovf.
+  logic        ev_pop, ev_ovf_clr;
+  logic [3:0]  ev_count;
+  logic        ev_ovf;
+  logic [31:0] ev_head;
+  logic [23:0] ev_ts_shadow;
+  logic [1:0]  ev_ts_idx;
+  logic        ev_time_rd;
+
+  assign ev_pop     = ENABLE_EVENT && !wd_trip && (state == S_EXEC) &&
+                      (opcode == kpe01_pkg::OP_EVENT) &&
+                      (field_a == 5'd0) && (field_b < 5'd8) && (imm == 16'd0);
+  assign ev_ovf_clr = ENABLE_EVENT && !wd_trip && (state == S_EXEC) &&
+                      (opcode == kpe01_pkg::OP_EVSTAT) &&
+                      (field_a == 5'd0) && (field_b < 5'd8) && (imm[15:1] == 15'd0) && imm[0];
+  assign ev_time_rd = ENABLE_EVENT && !wd_trip && (state == S_EXEC) &&
+                      (opcode == kpe01_pkg::OP_ETIME) &&
+                      (field_a == 5'd0) && (field_b < 5'd8) && (imm == 16'd0);
+
+  generate
+    if (ENABLE_EVENT) begin : g_event
+      logic [23:0] ev_ts;
+      logic [31:0] ev_fifo [0:7];
+      logic [2:0]  ev_rptr, ev_wptr;
+      logic [15:0] ev_now, ev_prev, ev_chg;
+      logic [31:0] ev_next_fifo [0:7];
+      logic [2:0]  ev_next_rptr, ev_next_wptr;
+      logic [3:0]  ev_next_count;
+      logic        ev_next_ovf;
+      integer      ci, cfi;
+
+      assign ev_now  = {bidir_sync2, pins_sync2};
+      assign ev_prev = {bidir_prev,  pins_prev};
+      assign ev_chg  = ev_now ^ ev_prev;
+      assign ev_head = ev_fifo[ev_rptr];
+      wire _unused_ev_rsv = &{1'b0, ev_head[7:5]};
+
+      always_comb begin
+        for (ci = 0; ci < 8; ci = ci + 1)
+          ev_next_fifo[ci] = ev_fifo[ci];
+        ev_next_rptr  = ev_rptr;
+        ev_next_wptr  = ev_wptr;
+        ev_next_count = ev_count;
+        ev_next_ovf   = ev_ovf_clr ? 1'b0 : ev_ovf;
+
+        if (ev_pop && ev_next_count != 4'd0) begin
+          ev_next_rptr  = ev_next_rptr + 3'd1;
+          ev_next_count = ev_next_count - 4'd1;
+        end
+
+        for (ci = 0; ci < 16; ci = ci + 1) begin
+          if (ev_chg[ci]) begin
+            if (ev_next_count < 4'd8) begin
+              ev_next_fifo[ev_next_wptr] = {ev_ts, 3'b000, ev_now[ci], ci[3:0]};
+              ev_next_wptr               = ev_next_wptr + 3'd1;
+              ev_next_count              = ev_next_count + 4'd1;
+            end else begin
+              ev_next_ovf = 1'b1;
+            end
+          end
+        end
+      end
+
+      always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+          ev_ts        <= 24'd0;
+          ev_rptr      <= 3'd0;
+          ev_wptr      <= 3'd0;
+          ev_count     <= 4'd0;
+          ev_ovf       <= 1'b0;
+          ev_ts_shadow <= 24'd0;
+          ev_ts_idx    <= 2'd0;
+          for (cfi = 0; cfi < 8; cfi = cfi + 1)
+            ev_fifo[cfi] <= 32'd0;
+        end else begin
+          ev_ts    <= ev_ts + 24'd1;
+          ev_rptr  <= ev_next_rptr;
+          ev_wptr  <= ev_next_wptr;
+          ev_count <= ev_next_count;
+          ev_ovf   <= ev_next_ovf;
+          for (cfi = 0; cfi < 8; cfi = cfi + 1)
+            ev_fifo[cfi] <= ev_next_fifo[cfi];
+          if (ev_pop && ev_count != 4'd0) begin
+            ev_ts_shadow <= ev_head[31:8];
+            ev_ts_idx    <= 2'd0;
+          end else if (ev_time_rd) begin
+            ev_ts_idx <= (ev_ts_idx == 2'd2) ? 2'd0 : (ev_ts_idx + 2'd1);
+          end
+        end
+      end
+    end else begin : g_no_event
+      assign ev_count     = 4'd0;
+      assign ev_ovf       = 1'b0;
+      assign ev_head      = 32'd0;
+      assign ev_ts_shadow = 24'd0;
+      assign ev_ts_idx    = 2'd0;
+      wire _unused_ev = &{1'b0, ev_pop, ev_ovf_clr, ev_time_rd, ev_head[31:5]};
+    end
+  endgenerate
+
   // ---- Sequencer.
   integer k;
   always_ff @(posedge clk or negedge rst_n) begin
@@ -287,9 +472,9 @@ module kpe01_core #(
         S_FETCH: begin
           if ({1'b0, pc} >= valid_words_q) begin
             error <= 1'b1; halted <= 1'b1; state <= S_HALT;
-          end else if (USE_SRAM) begin
-            state <= S_FETCH2;      // wait for the macro's synchronous read
           end else begin
+            // Prefetch issues the next PC before S_FETCH so USE_SRAM=1 and
+            // USE_SRAM=0 both advance to S_EXEC in one cycle.
             state <= S_EXEC;
           end
         end
@@ -434,6 +619,70 @@ module kpe01_core #(
               if (field_a == 5'd0 && field_b == 5'd0) begin
                 wd_limit <= imm;
                 wd_count <= 16'd0;
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            // Rev 0.5 Event Capture (ENABLE_EVENT=1).
+            kpe01_pkg::OP_EVENT: begin
+              if (ENABLE_EVENT && field_a == 5'd0 && field_b < 5'd8 && imm == 16'd0) begin
+                if (ev_count != 4'd0) begin
+                  regs[field_b[2:0]] <= {3'b000, ev_head[4:0]};
+                  z_flag             <= 1'b0;
+                end else begin
+                  z_flag             <= 1'b1;
+                end
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            kpe01_pkg::OP_EVSTAT: begin
+              if (ENABLE_EVENT && field_a == 5'd0 && field_b < 5'd8 && imm[15:1] == 15'd0) begin
+                regs[field_b[2:0]] <= {3'b000, ev_count, ev_ovf};
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            kpe01_pkg::OP_ETIME: begin
+              if (ENABLE_EVENT && field_a == 5'd0 && field_b < 5'd8 && imm == 16'd0) begin
+                case (ev_ts_idx)
+                  2'd0: regs[field_b[2:0]] <= ev_ts_shadow[7:0];
+                  2'd1: regs[field_b[2:0]] <= ev_ts_shadow[15:8];
+                  default: regs[field_b[2:0]] <= ev_ts_shadow[23:16];
+                endcase
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            // Rev 0.5 Hardware Timer (ENABLE_TIMER=1). Never modifies z_flag.
+            kpe01_pkg::OP_TMR: begin
+              if (ENABLE_TIMER && field_a == 5'd0 && field_b < 5'd8 && imm[15:1] == 15'd0) begin
+                regs[field_b[2:0]] <= imm[0] ? tmr_count[15:8] : tmr_count[7:0];
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            kpe01_pkg::OP_TCMP: begin
+              if (ENABLE_TIMER && field_a < 5'd8 && field_b == 5'd0 && imm[15:1] == 15'd0) begin
+                pc <= pc + 1'b1; state <= S_FETCH;
+              end else begin
+                error <= 1'b1; halted <= 1'b1; state <= S_HALT;
+              end
+            end
+
+            kpe01_pkg::OP_TSTAT: begin
+              if (ENABLE_TIMER && field_a == 5'd0 && field_b < 5'd8 && imm == 16'd0) begin
+                regs[field_b[2:0]] <= {6'b000000, 1'b1, tmr_match};
                 pc <= pc + 1'b1; state <= S_FETCH;
               end else begin
                 error <= 1'b1; halted <= 1'b1; state <= S_HALT;

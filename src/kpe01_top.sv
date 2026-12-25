@@ -56,27 +56,41 @@ module kpe01_top (
 );
   localparam int unsigned DEPTH = 128;
   localparam int unsigned PCW   = 7;
+  // Build switches so the Rev 0.4 bitstream can be reproduced from this tree:
+  // all three default to 0.
+  parameter bit USE_SRAM     = 1'b0;
+  parameter bit ENABLE_TIMER = 1'b0;
+  parameter bit ENABLE_EVENT = 1'b0;
 
   // ena is the Tiny Tapeout select. A deselected part must not drive its pads,
-  // so the output enables are gated with it. Gating the clock instead would
-  // create a derived clock, which needs a real clock-gating cell in silicon and
-  // which the CXXRTL model cannot settle without extra delta cycles.
+  // so uio_oe is gated with it. Gating the clock instead would create a derived
+  // clock, which needs a real clock-gating cell in silicon and which CXXRTL
+  // cannot settle without extra delta cycles.
 
-  // cfg_n is sampled while reset is low, so a host that holds it low through
-  // reset lands in configuration mode. The part leaves configuration when
-  // COMMIT starts a program; a fresh configuration needs a reset.
-  // One reset domain: the register resets to a constant and cfg_n enters as
-  // data on the first clock after reset. Using ~uio_in[0] as an asynchronous
-  // reset value gave the flop a non-constant async reset, which synthesises
-  // but is a trap at silicon time.
+  // cfg_n (uio_in[0]) passes through a 2-FF synchroniser before sampling so a
+  // slow or asynchronous release near rst_n deassertion cannot go metastable.
+  // One reset domain: all flops reset to constants.
+  logic cfg_sync1, cfg_sync2;
+  logic [1:0] cfg_sample_cnt;
   logic cfg_latched, cfg_sampled;
   always_ff @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
-      cfg_latched <= 1'b0;
-      cfg_sampled <= 1'b0;
-    end else if (!cfg_sampled) begin
-      cfg_latched <= ~uio_in[0];
-      cfg_sampled <= 1'b1;
+      cfg_sync1      <= 1'b1;
+      cfg_sync2      <= 1'b1;
+      cfg_sample_cnt <= 2'd0;
+      cfg_latched    <= 1'b0;
+      cfg_sampled    <= 1'b0;
+    end else begin
+      cfg_sync1 <= uio_in[0];
+      cfg_sync2 <= cfg_sync1;
+      if (!cfg_sampled) begin
+        if (cfg_sample_cnt == 2'd2) begin
+          cfg_latched <= ~cfg_sync2;
+          cfg_sampled <= 1'b1;
+        end else begin
+          cfg_sample_cnt <= cfg_sample_cnt + 2'd1;
+        end
+      end
     end
   end
 
@@ -155,7 +169,13 @@ module kpe01_top (
 `endif
   );
 
-  kpe01_core #(.PROGRAM_DEPTH(DEPTH), .PC_WIDTH(PCW)) u_core (
+  kpe01_core #(
+    .PROGRAM_DEPTH(DEPTH),
+    .PC_WIDTH(PCW),
+    .USE_SRAM(USE_SRAM),
+    .ENABLE_TIMER(ENABLE_TIMER),
+    .ENABLE_EVENT(ENABLE_EVENT)
+  ) u_core (
     .clk(clk), .rst_n(rst_n),
     .prog_we(ld_we), .prog_addr(ld_waddr), .prog_wdata(ld_wdata),
     .prog_valid_words(ld_valid), .prog_start(ld_start),
@@ -218,8 +238,8 @@ module kpe01_top (
     end
   end
 
-  // ena is accepted and ignored: the core has no power-down state, and gating
-  // the clock on ena would break the synchroniser contract.
+  // ena gates uio_oe above (see pad mux). uo_out stays driven by the core and
+  // the clock is intentionally not gated on ena to preserve synchroniser timing.
 endmodule
 
 `default_nettype wire

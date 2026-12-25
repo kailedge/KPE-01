@@ -55,11 +55,20 @@ The `50483333043` log explains why both diode-tuning knobs were inert:
    `hold5934`/`hold5935` from the setup path.
 
 ### RTL-level (implemented on branch `rev0.5`)
-1. **Decouple `ld_rsel` from the active fetch/decode path** — `ld_rsel` only
-   matters while the core is stopped (`S_STOP`/`S_HALT`), yet in Rev 0.4 it sits
-   directly ahead of the 128×32 read mux and `S_EXEC` decode.
+1. **Keep `mem_raddr` one mux level deep (`prog_rsel ? prog_raddr : pc`)** —
+   gating `prog_rsel` with `core_stopped` (`state == S_STOP || state == S_HALT`)
+   was tried in CI run `51830123847`, putting the FSM in series with the 128×32
+   read mux. That shattered 183 `sg13cmos5l_mux4_1` cells into discrete gates
+   (`+1,597` ABC gates, `+2.55 ns` ABC delay, `21.86 → 205.00` initial routing
+   overflow, `Metal3` `82.63%` with `25,062` overflowed edges, `[GRT-0116]`).
+   Reverted on `rev0.5`; `kpe01_loader` already guarantees `prog_rsel == 0`
+   during execution.
 2. **2-FF synchronizer on `cfg_n`** in `kpe01_top.sv` to guard reset-release
    metastability.
 3. **Cycle-exact SRAM prefetch (`USE_SRAM=1`)** — replaces the 324k µm²
    flip-flop store + 128:1 mux with `RM_IHPSG13_1P_256x32` (49.5k µm²),
    eliminating both the routing congestion and the primary timing path.
+4. **Targeted antenna repair on `rev0.5` (`RUN_HEURISTIC_DIODE_INSERTION: false`)**
+   — removes the blanket heuristic pass (`18,335`–`23,206` cells / `126k µm²`
+   in Rev 0.4 run `50865725774`) in favor of `OpenROAD.RepairAntennas` with
+   `DIODE_PADDING: 4` and `GRT_ANTENNA_REPAIR_MARGIN: 50`.

@@ -20,6 +20,12 @@ type instruction =
   | Alu_rr of alu * int * int * int      (* op, rd, rs1, rs2 *)
   | Alu_ri of alu * int * int * int      (* op, rd, rs1, imm8 *)
   | Wdog of int
+  | Event of int
+  | Evstat of int * int                  (* rd, clr_ovf (0 or 1) *)
+  | Etime of int
+  | Tmr of int * int                     (* rd, high_byte (0 or 1) *)
+  | Tcmp of int * int                    (* rs, high_byte (0 or 1) *)
+  | Tstat of int
 
 let alu_name = function
   | Add -> "ADD" | Sub -> "SUB" | And -> "AND" | Or -> "OR"
@@ -37,6 +43,8 @@ let opcode = function
   | Branch _ -> 4 | Cmp _ -> 5 | Halt -> 6 | Set _ -> 7
   | Branch_z _ -> 8 | Branch_nz _ -> 9 | Wait_edge _ -> 10 | Pin_mode _ -> 11
   | Alu_rr _ -> 12 | Alu_ri _ -> 13 | Wdog _ -> 14
+  | Event _ -> 15 | Evstat _ -> 16 | Etime _ -> 17
+  | Tmr _ -> 18 | Tcmp _ -> 19 | Tstat _ -> 20
 
 let field shift n = Int32.shift_left (Int32.of_int n) shift
 let base op = field 26 op
@@ -111,3 +119,30 @@ let encode ~labels ~program_len = function
   | Wdog n ->
       check "watchdog limit" 0 65535 n;
       Int32.logor (base 14) (Int32.of_int n)
+
+  | Event rd ->
+      check "register" 0 7 rd;
+      Int32.logor (base 15) (field 16 rd)
+
+  | Evstat (rd, clr) ->
+      check "register" 0 7 rd;
+      check "overflow clear flag" 0 1 clr;
+      Int32.logor (base 16) (Int32.logor (field 16 rd) (Int32.of_int clr))
+
+  | Etime rd ->
+      check "register" 0 7 rd;
+      Int32.logor (base 17) (field 16 rd)
+
+  | Tmr (rd, hi) ->
+      check "register" 0 7 rd;
+      check "byte select" 0 1 hi;
+      Int32.logor (base 18) (Int32.logor (field 16 rd) (Int32.of_int hi))
+
+  | Tcmp (rs, hi) ->
+      check "register" 0 7 rs;
+      check "byte select" 0 1 hi;
+      Int32.logor (base 19) (Int32.logor (field 21 rs) (Int32.of_int hi))
+
+  | Tstat rd ->
+      check "register" 0 7 rd;
+      Int32.logor (base 20) (field 16 rd)
