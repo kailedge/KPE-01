@@ -32,6 +32,9 @@ KPEASM = ROOT / "ocaml" / "kpeasm"
 MODEL = ROOT / "reference" / "kpe01_reference.lisp"
 BUILD = ROOT / "build" / "rev05_verify"
 SRC_CORE = [
+    str(ROOT / "src" / "sram_bb.v"),
+    str(ROOT / "test" / "sram_model" / "RM_IHPSG13_1P_256x32_c2_bm_bist.v"),
+    str(ROOT / "test" / "sram_model" / "RM_IHPSG13_1P_core_behavioral_bm_bist.v"),
     str(ROOT / "src" / "kpe01_pkg.sv"),
     str(ROOT / "src" / "kpe01_alu.sv"),
     str(ROOT / "src" / "kpe01_progmem_ff.sv"),
@@ -45,8 +48,8 @@ def build_verilator_core(name: str, use_sram: int, en_timer: int, en_event: int)
     mdir = BUILD / f"vobj_{name}"
     exe = mdir / "kpe01_tb_verilator"
     cmd = [
-        "verilator", "--cc", "--exe", "--build", "-j", "4", "-Wno-fatal", "-O2",
-        "-DKPE_DEBUG_PORTS",
+        "verilator", "--cc", "--exe", "--build", "-j", "4", "-Wno-fatal", "-O2", "--no-timing",
+        "-DFUNCTIONAL", "-DSIM", "-DKPE_DEBUG_PORTS",
         f"-GUSE_SRAM=1'b{use_sram}",
         f"-GENABLE_TIMER=1'b{en_timer}",
         f"-GENABLE_EVENT=1'b{en_event}",

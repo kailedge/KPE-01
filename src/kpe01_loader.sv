@@ -9,9 +9,10 @@
 // part is in configuration mode, so a LOAD cannot disturb a running program.
 // COMMIT walks the store, checks its CRC and length, and starts the program.
 module kpe01_loader #(
-  parameter int unsigned DEPTH = 128,
-  parameter int unsigned PCW   = 7,
-  parameter int unsigned GAP   = 4096
+  parameter int unsigned DEPTH    = 128,
+  parameter int unsigned PCW      = 7,
+  parameter int unsigned GAP      = 4096,
+  parameter bit          USE_SRAM = 1'b0
 ) (
   input  logic           clk,
   input  logic           rst_n,
@@ -99,6 +100,7 @@ module kpe01_loader #(
   logic [15:0] commit_want;
   logic [PCW-1:0] rb_addr;
   logic [7:0]  rb_word, rb_bidx;
+  logic        walk_prime;
   logic [7:0]  status_idx;
   logic [1:0]  reply_kind;         // 0 none, 1 ack, 2 readback, 3 status record
   logic [7:0]  reply_left;
@@ -216,6 +218,7 @@ module kpe01_loader #(
       crc_calc <= 16'hFFFF; crc_lo <= 8'h00; crc_phase <= 1'b0;
       commit_len <= '0; commit_want <= 16'h0000;
       rb_addr <= '0; rb_word <= 8'd0; rb_bidx <= 8'd0;
+      walk_prime <= 1'b0;
       status_idx <= 8'd0; reply_kind <= 2'd0; reply_left <= 8'd0;
       prog_we <= 1'b0; prog_addr <= '0; prog_wdata <= 32'h0;
       prog_valid_words <= '0; prog_start <= 1'b0;
@@ -409,6 +412,7 @@ module kpe01_loader #(
                   prog_raddr <= '0;
                   crc_calc <= 16'hFFFF;
                   rb_word <= 8'd0;
+                  walk_prime <= USE_SRAM;
                   st <= S_WALK;
                 end
                 CMD_START: begin
@@ -462,8 +466,18 @@ module kpe01_loader #(
           end
 
           S_WALK: begin
-            if (rb_word < commit_len) begin
-              prog_raddr <= rb_word[PCW-1:0] + 1'b1;
+            if (walk_prime) begin
+              // Registered SRAM read latency: addr 0 is sampled on this edge
+              // and appears on prog_rdata next cycle; advance to addr 1 now.
+              walk_prime <= 1'b0;
+              prog_raddr <= (commit_len > 8'd1) ? {{(PCW-1){1'b0}}, 1'b1} : '0;
+            end else if (rb_word < commit_len) begin
+              if (USE_SRAM) begin
+                prog_raddr <= ((rb_word + 8'd2) < commit_len)
+                                ? (rb_word[PCW-1:0] + {{(PCW-2){1'b0}}, 2'd2}) : '0;
+              end else begin
+                prog_raddr <= rb_word[PCW-1:0] + 1'b1;
+              end
               crc_calc <= crc_step(crc_step(crc_step(crc_step(crc_calc,
                             prog_rdata[7:0]), prog_rdata[15:8]),
                             prog_rdata[23:16]), prog_rdata[31:24]);

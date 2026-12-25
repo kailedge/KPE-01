@@ -104,11 +104,11 @@ jobs:
       - name: Lint RTL (submission top and debug build)
         run: |
           verilator --lint-only -Wall --top-module tt_um_kpe01 \
-            src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
+            src/sram_bb.v src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
             src/kpe01_progmem_sram.sv src/kpe01_core.sv src/kpe01_loader.sv \
             src/kpe01_top.sv src/tt_um_kpe01.sv
           verilator --lint-only -Wall -DKPE_DEBUG_PORTS --top-module kpe01_top \
-            src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
+            src/sram_bb.v src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
             src/kpe01_progmem_sram.sv src/kpe01_core.sv src/kpe01_loader.sv \
             src/kpe01_top.sv
       - name: Build OCaml assembler and check sample programs

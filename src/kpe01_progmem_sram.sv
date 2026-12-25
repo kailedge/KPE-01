@@ -1,11 +1,16 @@
 `default_nettype none
-// KPE-01 program store mapped onto the IHP SG13G2 SRAM macro
-// RM_IHPSG13_1P_256x32_c2_bm_bist.
+// KPE-01 program store mapped onto the IHP SG13CMOS5L SRAM macro
+// RM_IHPSG13_1P_256x32_c2_bm_bist (416.64 x 118.78 um = 49,488.5 um^2).
 //
-// The macro has a two-cycle synchronous read (c2 pipeline) and a synchronous
-// write, so a core using it needs an extra fetch state. It is NOT instantiated
-// by the Rev 0.3 core: it exists so the memory cost can be measured against
-// the flip-flop variants. See docs/memory-decision.md.
+// Single-port (1RW) macro with a 1-cycle registered read output (A_DOUT).
+// kpe01_core's g_sram_store prefetches the next PC on the edge entering
+// S_FETCH so timing is cycle-exact with USE_SRAM=0.
+//
+// Writes (we) occur only during CMD_WRITE when stopped; reads (re) occur
+// during CMD_COMMIT walk, CMD_READBK, prog_start, and active execution.
+// Thus we and re are mutually exclusive.
+//
+// A_DLY MUST be tied high (1'b1) per the IHP macro datasheet.
 module kpe01_progmem_sram (
   input  logic        clk,
   input  logic        we,
@@ -15,20 +20,33 @@ module kpe01_progmem_sram (
   input  logic [7:0]  raddr,
   output logic [31:0] rdata
 );
-  // Behavioural stand-in for simulation. The synthesis build replaces this
-  // module with the macro's liberty/blackbox view; the pin list matches the
-  // macro's logical port set.
-  logic [31:0] mem [0:255];
-  logic        rden_d;
-  logic [7:0]  raddr_d;
+  logic       men;
+  logic       ren;
+  logic [7:0] addr;
 
-  always_ff @(posedge clk) begin
-    if (we) mem[waddr] <= wdata;
-    rden_d  <= re;
-    raddr_d <= raddr;
-  end
+  assign men  = we || re;
+  assign ren  = re && !we;
+  assign addr = we ? waddr : raddr;
 
-  assign rdata = rden_d ? mem[raddr_d] : 32'h0;
+  RM_IHPSG13_1P_256x32_c2_bm_bist sram (
+    .A_CLK       (clk),
+    .A_MEN       (men),
+    .A_WEN       (we),
+    .A_REN       (ren),
+    .A_ADDR      (addr),
+    .A_DIN       (wdata),
+    .A_DLY       (1'b1),
+    .A_DOUT      (rdata),
+    .A_BM        (32'hFFFF_FFFF),
+    .A_BIST_CLK  (1'b0),
+    .A_BIST_EN   (1'b0),
+    .A_BIST_MEN  (1'b0),
+    .A_BIST_WEN  (1'b0),
+    .A_BIST_REN  (1'b0),
+    .A_BIST_ADDR (8'd0),
+    .A_BIST_DIN  (32'd0),
+    .A_BIST_BM   (32'd0)
+  );
 endmodule
 
 `default_nettype wire

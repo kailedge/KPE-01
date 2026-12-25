@@ -18,6 +18,7 @@ project:
   top_module: "tt_um_kpe01"
 
   source_files:
+    - "sram_bb.v"
     - "kpe01_pkg.sv"
     - "kpe01_alu.sv"
     - "kpe01_progmem_ff.sv"

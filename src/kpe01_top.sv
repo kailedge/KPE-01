@@ -151,7 +151,7 @@ module kpe01_top (
 `endif
 
 
-  kpe01_loader #(.DEPTH(DEPTH), .PCW(PCW)) u_loader (
+  kpe01_loader #(.DEPTH(DEPTH), .PCW(PCW), .USE_SRAM(USE_SRAM)) u_loader (
     .clk(clk), .rst_n(rst_n), .cfg_mode(cfg_mode),
     .sck(uio_in[1]), .sdi(uio_in[2]), .sdo(ld_sdo),
     .prog_we(ld_we), .prog_addr(ld_waddr), .prog_wdata(ld_wdata),

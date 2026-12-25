@@ -15,6 +15,7 @@ SRC_DIR = $(PWD)/../src
 # Bare filenames: the flow joins these with src_dir, so a "src/" prefix here
 # would resolve to src/src/ and the tool reports the file as missing.
 PROJECT_SOURCES = \
+	sram_bb.v \
 	kpe01_pkg.sv \
 	kpe01_alu.sv \
 	kpe01_progmem_ff.sv \
@@ -23,6 +24,14 @@ PROJECT_SOURCES = \
 	kpe01_loader.sv \
 	kpe01_top.sv \
 	tt_um_kpe01.sv
+
+# Real IHP 256x32 SRAM behavioural model (used in both RTL and GL sim).
+# -DSIM skips the blackbox declaration in src/sram_bb.v.
+SRAM_MODEL = \
+	$(PWD)/sram_model/RM_IHPSG13_1P_256x32_c2_bm_bist.v \
+	$(PWD)/sram_model/RM_IHPSG13_1P_core_behavioral_bm_bist.v
+VERILOG_SOURCES += $(SRAM_MODEL)
+COMPILE_ARGS += -DFUNCTIONAL -DSIM
 
 ifneq ($(GATES),yes)
 

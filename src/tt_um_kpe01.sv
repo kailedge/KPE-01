@@ -25,7 +25,15 @@ module tt_um_kpe01 (
   input  logic       clk,
   input  logic       rst_n
 );
-  kpe01_top u_top (
+  // Rev 0.5 submission build: real IHP 256x32 SRAM macro with cycle-exact
+  // prefetch plus Hardware Timer and 16-ch Event Capture FIFO.
+  // kpe01_top and kpe01_core keep their parameter defaults at 0 so the
+  // Rev 0.4 flip-flop configuration remains reproducible from this tree.
+  kpe01_top #(
+    .USE_SRAM     (1'b1),
+    .ENABLE_TIMER (1'b1),
+    .ENABLE_EVENT (1'b1)
+  ) u_top (
     .clk(clk),
     .rst_n(rst_n),
     .ena(ena),
