@@ -28,12 +28,14 @@ and `WAIT_EDGE` disagree about the same edge.
 ### Timestamp resolution and wrap
 
 One free-running 24-bit counter, incremented every clock. Resolution is one
-clock, 16.67 ns at 60 MHz. It wraps every 16,777,216 clocks, which is 279.6 ms.
+clock: 25.0 ns at the rated 40 MHz (16.67 ns at the earlier 60 MHz target). It
+wraps every 16,777,216 clocks, which is 419.4 ms at 40 MHz (279.6 ms at 60 MHz).
 
-24 bits rather than 16 is deliberate: 16 bits wraps every 1.09 ms, which is
-barely longer than a single 9600 baud byte (10 bits, 1.04 ms), so a program
-reading a timestamp after a frame could not tell a wrap from a short interval.
-279 ms covers every protocol in this tree with room to spare.
+24 bits rather than 16 is deliberate: 16 bits wraps every 1.64 ms at 40 MHz
+(1.09 ms at 60 MHz), barely longer than a single 9600 baud byte (10 bits,
+1.04 ms), so a program reading a timestamp after a frame could not tell a wrap
+from a short interval. 419 ms covers every protocol in this tree with room to
+spare.
 
 A wrap is not detectable from the timestamp alone. Software that needs to know
 compares two timestamps and treats a smaller second one as a wrap, which is
@@ -83,8 +85,9 @@ instruction. Two options, and the note should not pretend one is free:
 
 Neither is free. The first costs an opcode and a register; the second costs the
 resolution that makes the feature worth having. My preference is the first, and
-the extra instruction is `ETIME rd` (opcode 17), which returns timestamp bits
-[7:0] of the most recent `EVENT`, with a second read returning bits [23:8].
+the extra instruction is `ETIME rd` (opcode 17), which cycles through the
+24-bit timestamp of the most recent `EVENT` one byte per read: `[7:0]`,
+`[15:8]`, then `[23:16]` (resetting on each `EVENT` pop).
 
 ### Area estimate
 
@@ -214,18 +217,18 @@ that have nothing to do with the timer, and it would break them silently.
 
 ## Headroom, stated plainly
 
-The die is 1,225,257 µm² and the design occupies 383,668.9 µm² of it, 31.3%.
-The core area the flow plans against is 1,165,280 µm² and the placement
-utilization is 37.5%. Those two numbers look like a great deal of room, and they
-are not, because the design does not currently route: the run on bb37510 failed
-global routing with congestion at exactly that utilization.
+The die is 1,225,257 µm² and synthesis occupies 383,668.9 µm² (31.3%). Post-route
+Rev 0.4 measures 1,165,280 µm² of instance area (677,219 µm² standard cells,
+488,061 µm² fill, 126,315 µm² antenna diodes) and **does** route cleanly with
+zero antenna violations and 10/10 precheck passing — but slow-corner setup
+margin at 40 MHz is only **60 ps**.
 
-So the honest statement of headroom is this. Nineteen thousand micrometres of
-extra logic is about 5% more area, which the die can hold and the router
-currently cannot route. Rev 0.5 is therefore blocked on Rev 0.4 routing
-successfully, not on area. If Rev 0.4 ends up needing a density reduction or a
-different top metal layer to close, that change helps Rev 0.5 too, and both
-should be measured in the same run rather than separately.
+So the honest constraint on Rev 0.5 is no longer "does not route", it is
+**slow-corner timing margin and diode/slew congestion** (1,500 max-slew
+violations in `reports/timing-3corner/nom_slow_1p08V_125C/checks.rpt`).
+Adding the timer (~2,700 µm²) is small; adding event capture (~19,800 µm²)
+should be paired with decoupling `ld_rsel` from the core fetch path or moving
+to the `RM_IHPSG13_1P_256x32` SRAM macro (~3.5× smaller than flip-flops).
 
 ## The rule this work runs under
 

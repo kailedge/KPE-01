@@ -36,8 +36,9 @@ Bit transfer: SPI mode 0. The host changes `sdi` while `sck` is low; the chip
 samples `sdi` on the rising edge of `sck` and changes `sdo` on the falling edge.
 `sck` is asynchronous to `clk`, so it goes through the same two-stage
 synchroniser the emulation inputs use and is edge-detected from there. The host
-must not exceed `clk/8` on `sck`; at 60 MHz that is 7.5 MHz, which any demo
-board can meet. A byte is transferred least significant bit first.
+must not exceed `clk/8` on `sck`; at the rated 40 MHz that is 5.0 MHz (7.5 MHz at
+the earlier 60 MHz target), which any demo board can meet. A byte is
+transferred least significant bit first.
 
 ## 3. Frame layer
 
@@ -170,12 +171,9 @@ that wants STATUS must ask for it before COMMIT. There is deliberately no way ba
 into configuration mode without a reset, because re-entering it would mean taking
 the pads away from a running program.
 
-## 11. Known defect in the Rev 0.4 implementation
+## 11. Resolved defect in earlier Rev 0.4 builds
 
-The LOAD path works: a program assembles, loads, is written to the store and
-reads back correctly through the debug read port. READBACK and STATUS do not
-yet return their payload, because the reply-arming and the byte-discard
-accounting interact badly: the loader has to discard the bytes the host clocks
-while reading a reply, and the counter that tracks them is a separate heuristic
-rather than being driven by the transmission counter itself. The fix is to
-drive the discard count from the same counter that drives transmission.
+An earlier Rev 0.4 draft failed to return `READBACK` and `STATUS` payloads due
+to reply-arming and discard-counter skew. Under the reply timing contract in
+section 9, `READBACK` and `STATUS` payloads are verified in both CXXRTL and
+Verilator loopback harnesses and in the expanded cocotb suite (`test/test.py`).

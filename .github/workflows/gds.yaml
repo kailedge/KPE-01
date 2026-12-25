@@ -88,3 +88,35 @@ jobs:
           # design's info.yaml against the wrong PDK, so the datasheet job would
           # be testing a rule set that does not apply to this shuttle.
           pdk: ihp-sg13cmos5l
+
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+      - name: Install verification tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq verilator iverilog ocaml sbcl
+          python3 -m pip install -q cocotb
+      - name: Check hardening clock config
+        run: python3 verification/check_flow_config.py src/config.json
+      - name: Lint RTL (submission top and debug build)
+        run: |
+          verilator --lint-only -Wall --top-module tt_um_kpe01 \
+            src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
+            src/kpe01_progmem_sram.sv src/kpe01_core.sv src/kpe01_loader.sv \
+            src/kpe01_top.sv src/tt_um_kpe01.sv
+          verilator --lint-only -Wall -DKPE_DEBUG_PORTS --top-module kpe01_top \
+            src/kpe01_pkg.sv src/kpe01_alu.sv src/kpe01_progmem_ff.sv \
+            src/kpe01_progmem_sram.sv src/kpe01_core.sv src/kpe01_loader.sv \
+            src/kpe01_top.sv
+      - name: Build OCaml assembler and check sample programs
+        run: |
+          make -C ocaml
+          mkdir -p build
+          ./ocaml/kpeasm programs/handover.kpe build/handover.hex
+      - name: Run host loader unit tests
+        run: python3 -m unittest host/test_host_loader.py -v
+      - name: Run cocotb RTL suite (Icarus Verilog)
+        run: make -C test -B SIM=icarus
