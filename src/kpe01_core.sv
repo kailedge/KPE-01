@@ -149,9 +149,12 @@ module kpe01_core #(
 
   generate
     if (!USE_SRAM) begin : g_ff_store
-      // Gate prog_rsel behind core_stopped so loader readback cannot sit on
-      // the active fetch/decode path during emulation.
-      assign mem_raddr = core_stopped ? (prog_rsel ? prog_raddr : pc) : pc;
+      // Keep the async read-address mux one level deep (kpe01_loader only
+      // asserts prog_rsel while stopped in cfg_mode). Gating prog_rsel with
+      // core_stopped put the FSM in series with the 128x32 read mux, causing
+      // ABC to shatter 183 mux4_1 cells (+1,597 gates, +2.55 ns delay,
+      // 9.4x initial overflow, GRT-0116) in CI run 51830123847.
+      assign mem_raddr = prog_rsel ? prog_raddr : pc;
       kpe01_progmem_ff #(.DEPTH(PROGRAM_DEPTH), .WIDTH(32)) u_progmem (
         .clk   (clk),
         .we    (mem_we),

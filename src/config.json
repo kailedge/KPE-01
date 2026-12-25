@@ -1,6 +1,6 @@
 {
-  "//": "Antenna: the 25 ns build left two cumulative-area violations (net905 into _18184_/A, net775 into _18945_/A on Metal3) after 250 diodes. These three keys widen the diode repair rather than touching logic: the heuristic pass inserts diodes on multi-input nets, the padding factor raises the coverage per net, and the global-router margin makes the repair target stricter than the sign-off limit.",
-  "RUN_HEURISTIC_DIODE_INSERTION": true,
+  "//": "Antenna: disable blanket heuristic diode insertion (inserted ~18.3k-23.2k cells / 126k um^2 ahead of repair_antennas) and rely on targeted OpenROAD.RepairAntennas with DIODE_PADDING=4 and GRT_ANTENNA_REPAIR_MARGIN=50.",
+  "RUN_HEURISTIC_DIODE_INSERTION": false,
   "DIODE_PADDING": 4,
   "GRT_ANTENNA_REPAIR_MARGIN": 50,
   "FP_SIZING": "absolute",
