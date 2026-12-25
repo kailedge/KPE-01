@@ -69,7 +69,7 @@ program, and the commits after 7ca15e4 change no source at all.
 | Post-route static timing, three corners (`reports/timing-3corner/`) | ed8cd33 | 50280719374, step 56-openroad-stapostpnr |
 | Gate-level simulation of the hardened netlist (`reports/gatelevel-simulation.log`), 118,225 ns, 0 failures | ed8cd33 | 50280719374, gl_test job |
 | Post-route area: 1,165,280 um2 instance area, 677,219 um2 standard cells, 488,061 um2 fill, 126,315 um2 antenna, on a 1724.16 x 710.64 um die | 7ca15e4 | 50347760832 |
-| Tiny Tapeout precheck, 10 of 10 | 6660c6e | 50450294399, precheck job |
+| Tiny Tapeout precheck, 10 of 10 | bffc94d (also 6660c6e) | 50865725774, all 4 jobs green (prior 50450294399 passed 4/4 design jobs, viewer failed on Pages 404) |
 | Paper `reports/kpe01-paper.pdf`, 6 pages | 6660c6e | built locally from the tree, committed |
 | Formal: 26 SymbiYosys configurations, 26 pass, watchdog trip proved from reset with no depth bound | 5414711 | run locally with sby, no CI job |
 | Simulation suite, ALL PASS (directed 38, model 38, random 300 cases / 61,680 cycles, Verilator vs CXXRTL 338, assembler 6, protocol 14, length sweep 32) | 5414711 | run locally on a clean build, no CI job |

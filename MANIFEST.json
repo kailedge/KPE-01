@@ -25,7 +25,8 @@
     "watchdog_default_counted_cycles": 65535
   },
   "measured_area_um2": {
-    "submission_top_total": 380607.3,
+    "submission_top_total": 383668.9,
+    "submission_top_total_prior_rev": 380607.3,
     "wrapper_tt_um_kpe01": 0.0,
     "kpe01_top_wrapper": 355.6,
     "kpe01_loader": 31454.9,
@@ -34,8 +35,12 @@
     "progmem_128x32_flipflops": 323913.3,
     "sram_macro_RM_IHPSG13_1P_256x32": 49488.5,
     "sram_option_estimated_total": 110834.0,
-    "fraction_of_nominal_8x4_budget": 0.311,
-    "note": "abc mapping against sg13g2_stdcell_typ_1p20V_25C.lib, submission top with debug logic compiled out. Synthesis, not placed and routed. Not comparable to the hardening flow's numbers."
+    "post_route_instance_area_um2": 1165280.0,
+    "post_route_stdcell_um2": 677219.0,
+    "post_route_fill_um2": 488061.0,
+    "post_route_antenna_um2": 126315.0,
+    "fraction_of_nominal_8x4_budget": 0.313,
+    "note": "Synthesis totals measured with abc mapping against sg13g2_stdcell_typ_1p20V_25C.lib (debug logic compiled out); post-route areas from CI run 50347760832 at commit 7ca15e4."
   },
   "verification": {
     "directed_cases": 38,
@@ -51,6 +56,12 @@
     "verilator_vs_cxxrtl_failures": 0,
     "loader_loopback_cxxrtl": "pass",
     "loader_loopback_verilator": "pass",
+    "formal_configs": 26,
+    "formal_passed": 26,
+    "formal_watchdog_proof": "proved from reset with abc pdr (no depth bound)",
+    "precheck_checks_passed": "10/10",
+    "ci_run_all_green": 50865725774,
+    "ci_run_commit": "bffc94d",
     "loader_loopback_checks": [
       "magic frame accepted",
       "short frame reports error 8 and recovers",
@@ -64,27 +75,27 @@
     "seed": 20270118
   },
   "not_done": [
-    "Tiny Tapeout precheck",
-    "GDS",
-    "static timing analysis (no STA tool in this toolchain; no timing closure claimed)",
-    "SRAM macro integration (built behind USE_SRAM but not functionally equivalent without a prefetch; flip-flop store is the default)",
-    "physical loader and board bring-up",
-    "licence choice (file deliberately absent until the author decides)",
-    "AI-use disclosure (draft, awaiting author approval)"
+    "fabricated silicon (shuttle is March 2027)",
+    "60 MHz timing closure at slow corner (rated 40 MHz, 60 ps slow-corner setup margin)",
+    "SRAM macro integration on Rev 0.4 submission (implemented with cycle-exact prefetch on rev0.5 branch)",
+    "hardware bring-up on physical RP2350 demo board (host loader and bring-up scripts added under host/)"
   ],
   "decisions": {
     "commit_starts_program": "COMMIT commits and starts; START restarts from address zero",
     "readback_before_commit": "READBACK reads staged words; the core is held stopped for all of configuration",
     "magic_frame_required": "the magic frame is required in addition to cfg_n so a floating pad cannot wedge the part in configuration mode",
-    "program_store": "128x32 flip-flop store is the default; the SRAM variant builds behind a parameter but the macro is not integrated",
+    "program_store": "128x32 flip-flop store is the default; the SRAM variant builds behind USE_SRAM and prefetch lives on the rev0.5 branch",
     "reply_contract": "a reply is queued on command completion, loaded at the next byte boundary, and read by the host on the following transfer",
-    "error_7_removed": "error 7 cannot occur; a short LOAD frame times out in the data state and reports error 8"
+    "error_7_removed": "error 7 cannot occur; a short LOAD frame times out in the data state and reports error 8",
+    "licence": "Apache-2.0, Copyright 2026 Prasad Gopal",
+    "ai_use_disclosure": "approved by author; see docs/writeup.md section 8"
   },
   "build": {
     "assembler": "make -C ocaml",
     "verification": "python3 verification/run_verification.py --random 300",
     "loopback": "sh verification/build_loopback.sh",
     "synthesis": "sh synthesis/synth.sh",
+    "host_loader_tests": "python3 -m unittest host/test_host_loader.py",
     "debug_ports": "compiled out of the submission top; define KPE_DEBUG_PORTS for the simulation harnesses only",
     "lint": "verilator --lint-only -Wall is clean for both the submission top and the debug build"
   }

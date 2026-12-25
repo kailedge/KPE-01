@@ -26,7 +26,8 @@ supported operating-frequency claim.
 
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
-passes 10 of 10 checks on this tree (CI run 50352748413).
+passes 10 of 10 checks on commit `bffc94d` (CI run 50865725774; all 4 enabled
+jobs green).
 
 The problem it addresses: a fixed-function protocol block is obsolete the moment
 the protocol revision changes. A sequencer with enough pin control to express the
@@ -181,13 +182,12 @@ state and produces counterexamples about the harness.
 | Running off the end halts the core with the error flag set | **proved** |
 | Halt is sticky until reset or a new start | **proved** |
 | An error always implies halted | **proved** |
-| An open-drain pad is never driven high | **unproved**, solver returned UNKNOWN |
-| Configuration mode is not released while a reply is outstanding | **unproved**, solver returned UNKNOWN |
-| Watchdog expiry implies halted and error | **not written** |
+| Open-drain pad never driven high (core owns pads) | **proved** (26/26 suite) |
+| Configuration mode not released while a reply is outstanding | **proved** (26/26 suite) |
+| Watchdog expiry implies halted and error | **proved** from reset with no depth bound (`abc pdr`, commit `5414711`) |
 
-The two unproved properties are not failures and are not passes: the solver ran
-out of budget without deciding, and with `abc pdr` it did not finish inside the
-time available. They are recorded as unproven rather than argued.
+All 26 SymbiYosys configurations pass in this tree; the bounded depth-40 watchdog
+run stays in the suite alongside the unbounded `abc pdr` proof.
 
 Formal earned its place once and cost a lot to get there. It found a real defect:
 a pad switched to open drain while holding a one from push-pull mode would drive
@@ -288,20 +288,19 @@ measurement of an earlier tree, before the loader gained the explicit commit
 state; the figure above supersedes it and both were produced by the flow
 described here.
 
-No timing analysis has been run and no timing closure is claimed. The open
-toolchain used here contains no static timing analyser.
+Post-route static timing analysis and GDS results are archived in
+`reports/timing-3corner/` and `reports/release-status.md`: rated at 40 MHz
+(slow corner 40.10 MHz with 60 ps setup margin, typical 64.46 MHz, fast
+98.86 MHz).
 
 ## 7. What is not done
 
-- No GDS, no Tiny Tapeout precheck run. `docs/precheck-plan.md` states exactly
-  what the first run executes and what would make it fail.
-- No static timing analysis.
-- Formal verification covers four core properties. Three more are written or
-  planned and remain unproved: the open-drain property and the loader ACK
-  property returned UNKNOWN, and the watchdog property is not written. See the
-  table in section 5.
-- The SRAM macro is measured but not integrated.
-- No board bring-up and no physical host driver.
+- No fabricated silicon (shuttle is March 2027).
+- 60 MHz is not timing-closed at the slow corner; 40 MHz is the rated clock.
+- The SRAM macro is measured on Rev 0.4; a cycle-exact prefetch implementation
+  lives on the `rev0.5` branch.
+- Physical RP2350 demo-board bring-up is pending (host loader and bring-up
+  scripts live under `host/`).
 
 ## 8. AI-use disclosure
 

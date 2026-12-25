@@ -22,12 +22,12 @@ exactly. The board's default 60 MHz is above the frequency this part closes at,
 and 60 MHz is not a supported operating frequency.
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
-passes 10 of 10 checks on the exact published commit `6660c6e`, CI run
-50450294399: the gds, precheck, gate-level and docs jobs all ran to completion
-and passed. Every job in the workflow now passes; the pages viewer job was
-disabled because it deploys to GitHub Pages, which is not enabled for this
-repository, and it failed with a 404 at the deploy step rather than in anything
-to do with the design.
+passes 10 of 10 checks on the exact published commit `6660c6e` (CI run
+50450294399: gds, precheck, gate-level and docs passed; viewer failed on GitHub
+Pages 404 before being disabled). On the current head `bffc94d`, CI run
+50865725774 passes all 4 enabled jobs (`gds`, `precheck`, `gl_test`, `docs`)
+green. Every job in the workflow now passes; the pages viewer job was disabled
+because it deploys to GitHub Pages, which is not enabled for this repository.
 
 The part has not been fabricated. The shuttle is March 2027, so nothing here is a
 measurement of silicon: the timing numbers are post-route static analysis and the
@@ -59,7 +59,7 @@ loader and the Tiny Tapeout top level.
 | Core, ISA v3, assembler, reference model | done, verified in two simulators |
 | Serial program loader, full loopback | done, verified in two simulators |
 | Synthesis and placed-and-routed area | measured: synthesis areas in Measured area, P&R instance area below them |
-| Tiny Tapeout precheck, GDS | done: GDS built, precheck 10 of 10, run 50450294399 |
+| Tiny Tapeout precheck, GDS | done: GDS built, precheck 10 of 10, run 50865725774 (all 4 jobs green) |
 | Post-route timing, three corners | done: closed at 40 MHz, 60 ps slow-corner setup margin |
 | Fabricated silicon | not done; the shuttle is March 2027 |
 
@@ -191,8 +191,10 @@ parameter but the macro is not integrated. That decision is open.
   40.10 MHz, so 40 MHz is the rated frequency and 60 MHz is not a supported claim.
 - **The 60 ps slow-corner setup margin is not generous headroom.** It is the
   principal qualification on the 40 MHz claim.
-- **The SRAM macro is not integrated**, only measured.
-- **No physical program loader** (the bit-banged host driver), no board bring-up.
+- **The SRAM macro is not integrated on Rev 0.4**, only measured (a cycle-exact
+  prefetch implementation lives on the `rev0.5` branch).
+- **No physical board bring-up yet.** Host frame loader and RP2350 bring-up
+  scripts live under `host/`.
 
 ## Licence
 

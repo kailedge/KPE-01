@@ -17,7 +17,8 @@ and 60 MHz is not a supported operating frequency.
 
 Status: physically implemented, functionally verified and timing-closed at 40 MHz.
 Antenna cleanup is complete: zero violating nets. The Tiny Tapeout precheck
-passes 10 of 10 checks on commit `6660c6e` (CI run 50450294399).
+passes 10 of 10 checks on commit `bffc94d` (CI run 50865725774; all 4 active
+jobs green).
 
 ## How it works
 
