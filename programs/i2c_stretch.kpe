@@ -57,7 +57,10 @@ sda_done:
                                 ; of loop overhead = the 300-clock low phase
         DRIVE 8, 1              ; release SCL: the slave samples SDA now
         ; ---- wait for the clock to actually rise -------------------------
-        SET R5, 240             ; bound: 240 attempts x 6 clocks = 1440 clocks
+        SET R5, 240             ; bound: 240 attempts x 12 clocks = 2880 clocks
+                                ; (6 instructions at 2 clocks each; effective
+                                ; stretch limit is 2870 clocks past SCL release
+                                ; with SET R5 entry and the 2-FF input sync)
 sclpoll:
         SAMPLE 8, R4            ; bit 0 of R4 = the SCL pad
         AND R4, R4, 1
@@ -83,6 +86,7 @@ ackclk:
         WAIT 158
         DRIVE 8, 0
         WAIT 183
+        BRANCH stop
 
 ; ---- SCL never came back: give up rather than hang -------------------------
 sclstuck:
@@ -93,6 +97,7 @@ sclstuck:
 ; SDA has to be low before the stop, or releasing it produces no edge at all
 ; and the slave sees the bus simply go idle instead of a stop. The acknowledge
 ; clock left SDA released, so pull it low first, while SCL is still low.
+stop:
         DRIVE 9, 0              ; SDA low, with SCL low: a valid data change
         WAIT 183
         DRIVE 8, 1              ; SCL high
