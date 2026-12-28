@@ -59,7 +59,8 @@ void reset_dut() {
   dut->eval();
   for (int i = 0; i < 4; ++i) tick();
   dut->rst_n = 1;
-  tick();
+  // Wait for Rev 0.5's 2-FF cfg_n synchronizer + sample counter (3 cycles).
+  for (int i = 0; i < 4; ++i) tick();
 }
 #else
 cxxrtl_design::p_kpe01__top top;
@@ -83,7 +84,8 @@ void reset_dut() {
   top.step();
   for (int i = 0; i < 4; ++i) tick();
   top.p_rst__n.set<bool>(true);
-  tick();
+  // Wait for Rev 0.5's 2-FF cfg_n synchronizer + sample counter (3 cycles).
+  for (int i = 0; i < 4; ++i) tick();
 }
 #endif
 

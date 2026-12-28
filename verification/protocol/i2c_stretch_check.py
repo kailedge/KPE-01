@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
 """Check that the I2C master waits for a clock it released, and gives up if it never comes.
 
-Three passes, all required:
+Three core passes plus three timeout-boundary passes, all required:
 
   pass 1  the pull-ups are driven high throughout. The transfer must complete
-          normally: the byte on SDA, the acknowledge slot released, the STOP, and
-          a bit period of 600 clocks.
-  pass 2  SCL is held low for 600 clocks after the master releases it at the
-          third clock. The master must wait: the bit period that contains the
-          stretch must grow by at least 500 clocks, and the byte must still be
-          right. A master that does not sample the line produces exactly 600
-          clocks here and fails.
-  pass 3  SCL is held low forever from the same point. The master must stop
-          rather than hang: the stuck-clock flag on uo_out[1] goes high and the
-          program halts within its bound.
+          normally: the byte on SDA, the acknowledge slot released, a valid
+          STOP, error flag clear, and a bit period of 400 clocks.
+  pass 2  SCL is held low for 600 clocks past the master's release on the third
+          clock. The master must wait: the bit period that contains the stretch
+          must grow by at least 300 clocks, the byte must still be right, a
+          valid STOP must follow, and the error flag must stay clear.
+  pass 3  timeout - 1 (2870 clocks past release): must succeed with valid STOP
+          and error flag clear.
+  pass 4  timeout (2871 clocks past release): must abort at bit 2, raise the
+          stuck-clock flag on uo_out[1], emit no STOP, and halt.
+  pass 5  timeout + 1 (2872 clocks past release): must abort at bit 2, raise
+          the stuck-clock flag on uo_out[1], emit no STOP, and halt.
+  pass 6  SCL is held low forever from the same point. The master must stop
+          rather than hang: the stuck-clock flag on uo_out[1] goes high, no
+          STOP is emitted, and the program halts within its bound.
 
 The capture harness drives the pad inputs directly, so the line level the master
 samples is exactly what this script drives. That is what makes a stretch
@@ -30,8 +35,9 @@ SDA_PAD = 1
 ERROR_BIT = 1
 CLOCK_HZ = 40_000_000
 I2C_HZ = 100_000
-PERIOD = -(-CLOCK_HZ // I2C_HZ)          # 600
+PERIOD = -(-CLOCK_HZ // I2C_HZ)          # 400
 STRETCH = 600
+TIMEOUT_STRETCH = 2871                   # first hold duration past release that trips sclstuck
 TOLERANCE = 2
 
 
